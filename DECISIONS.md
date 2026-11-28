@@ -929,3 +929,20 @@ the decisions that are currently locked; this file explains why they exist and h
   is tried (at most 4 voicings a run) and a failed kit is marked taken; (3) voice.yml now marks its kit taken
   (state/kept_used.json) and state/*.jsonl merge with union (two voice runs collided on claude_usage.jsonl).
   Guarded by: tests/test_kept_reels.py (fails-then-next on the real Onset case, tests never reach George).
+
+## D-93 (2026-11-29): the guide pool beyond Google / OpenAI, and a picture chain when the company page has none
+- **The user** asked (11-29): "rehber için reel ya da karusel fark etmeksizin neden sadece en bilindik o iki isimle
+  besleniyor ya da direkt sayfasından kaynak olarak sabit kalıyor". Shown the three causes (5 help centres, 4 of them
+  Google; the ranker's "known product" examples are only big tech, 11-28: ElevenLabs 0/15, Apple 0/5, GitHub 0/5
+  fit; the help pages have no pictures, D-90 refuses them) and three fixes A / B / C. The user: "a b c", with C
+  "biz denedik olmasın, kullanıcı tarafından denendi olsun ya da kullanıcılar tarafından denendi olsun"; to the
+  three picture sources: "sunmuş olduğun seçeneklerin hepsi olsun, yani biri olmazsa bulunmazsa diğerine geçer".
+- **A:** more products' official help / blog pages in the guide pool (each measured from the cloud first).
+- **B:** the ranker's guide concept counts any AI product people in Turkey use, not only big tech; one company
+  doesn't take the guide slots day after day.
+- **C (picture chain, in this order, each tried only when the one before found nothing usable):** (1) the company's
+  own page (as before); (2) a screen the system captures itself from the product's public page, labelled neutrally,
+  never "denedik"; (3) real users' public screenshots, the source named on the picture and in the caption (the user's
+  explicit exception to §1.9 for guide posts only); (4) real users' experiences in words (summarised, source named,
+  as #15) on a text-led post (carousel style G).
+- **Built / guarded by:** branch rehber-kaynak, filled in as it is built.
