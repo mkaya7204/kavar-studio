@@ -134,6 +134,46 @@ def feed_published(item: dict, page_date: str) -> str:
     return page_date
 
 
+def _guide_picture_chain(item: dict, article: dict, folder: Path) -> str:
+    """D-93 (user 11-29: "biri olmazsa bulunmazsa diğerine geçer"): a guide page with no picture of its own takes
+    screens of the product's public page captured by us, then real users' public screenshots (credited), then the
+    product's own name / logo picture with users' reports in words. Sets the article's cover / figures; returns the
+    caption's credit line (step 3) or ""."""
+    import guide_pictures as gp
+
+    topic = item.get("title", "")
+    company = (item.get("rank") or {}).get("company", "")
+    home = gp.product_home(company, item.get("source", ""), topic, article.get("publisher", ""))
+    product = company or article.get("publisher") or item.get("source", "")
+    if home and (files := gp.own_screens(home, folder / "chain")):
+        article["cover_path"] = files[0]
+        article["figures"] += [{"path": f, "n": len(article["figures"]) + i + 1} for i, f in enumerate(files[1:])]
+        article["chain_note"] = (f"\n\nNOTE ON THE PICTURES (D-93): screens of {gp.host(home)} captured by KAVAR; "
+                                 "never write that we tried it.")
+        print(f"   [pictures] step 2: our own capture of {gp.host(home)}: {len(files)} screens")
+        return ""
+    if users := gp.user_screens(product, topic, folder / "chain"):
+        article["cover_path"] = users[0]["path"]
+        article["figures"] += [{"path": u["path"], "n": len(article["figures"]) + i + 1, "credit": u["source"]}
+                               for i, u in enumerate(users[1:])]
+        article["cover_credit"] = users[0]["source"]
+        article["chain_note"] = ("\n\nNOTE ON THE PICTURES (D-93): real users' public screenshots, their source on "
+                                 "each picture; say 'kullanıcıların paylaştığı ekran', never that we tried it.")
+        print(f"   [pictures] step 3: users' screenshots ({', '.join(u['source'] for u in users)})")
+        return gp.credit_line(users)
+    found = gp.experiences(product, topic, item["url"])
+    if found and home:
+        from brand_picture import brand_picture
+
+        if proof := brand_picture(home, folder / "brand"):
+            article["cover_path"] = proof
+            article["chain_note"] = ("\n\nNOTE ON THE PICTURES (D-93): no screen exists, the cover is the product's "
+                                     "own name / logo. WHAT REAL USERS REPORTED (name the source when you use one; "
+                                     "never 'denedik'):\n" + "\n".join(f"- {e['source']}: {e['finding']}" for e in found))
+            print(f"   [pictures] step 4: {len(found)} users' reports, the product's own name / logo picture")
+    return ""
+
+
 def produce_news(item: dict) -> Path:
     """News mode: article -> capture -> Claude news carousel -> render."""
     t0 = time.perf_counter()
@@ -150,11 +190,14 @@ def produce_news(item: dict) -> Path:
         if cover := company_cover(item["url"], out / "article", article.get("page_path")):
             article["cover_path"] = cover
             print(f"   no picture on the page: the company's own picture is the cover ({cover})")
+    guide = item.get("concept") == "guide"  # D-72: the 18:00 guide carousel teaches a feature, no model trial
+    credit = ""
+    if guide and not article["cover_path"] and len(article["text"]) >= 600:
+        credit = _guide_picture_chain(item, article, out / "article")  # D-93: the next source, never "denedik"
     if not article["cover_path"] or len(article["text"]) < 600:
         raise CaptureError("article has no cover image or too little text")
-    guide = item.get("concept") == "guide"  # D-72: the 18:00 guide carousel teaches a feature, no model trial
     if guide:
-        article["guide_note"] = GUIDE_NOTE
+        article["guide_note"] = GUIDE_NOTE + article.pop("chain_note", "")
     else:
         print("▶ Can we run the new model ourselves? (Biz denedik)", flush=True)
     if not guide and (trial := run_trial(article, out / "article" / "trial")):
@@ -182,6 +225,8 @@ def produce_news(item: dict) -> Path:
     if script is None:
         raise CaptureError("no Claude source wrote a valid news carousel (news mode has no mock)")
     print(f"   source={script['source']}, {len(script['slides'])} slides, headline: \"{script['slides'][0]['title']}\"")
+    if credit and "caption" in script:  # D-93 step 3: users' screenshots are credited in the caption
+        script["caption"] = f"{script['caption'].rstrip()}\n\n{credit}"
     script, result = _render_with_revisions(script, article, out, brand,
                                             lambda sc, probs: revise_news(sc, probs, article))
     mark_used(item["url"], item.get("title", ""))

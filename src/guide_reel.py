@@ -225,6 +225,69 @@ def _frames_from(capture: dict, first: int, folder: Path) -> dict:
     return {**capture, "pictures": pictures, "menu": menu}
 
 
+CHAIN_KINDS = {  # D-93: what the editor and the writer must know about where the pictures came from
+    "company": "the pictures are the company's own.",
+    "own": "the pictures are screens of the product's public page captured by KAVAR (never say 'denedik').",
+    "users": "the pictures are real users' public screenshots, their source written on each picture and in the caption "
+             "(the user's D-93 exception for guide posts).",
+    "experiences": "no screen exists: the picture is the product's own name / logo (D-77 brand), the post leads with "
+                   "what real users reported (summarised, source named).",
+}
+
+
+def chain_note(chain: dict) -> str:
+    """D-93: the writer's note on the pictures' source (never 'denedik'), with the users' findings for step 4."""
+    step = chain["step"]
+    if step == "company":
+        return ""
+    note = "\n\nNOTE ON THE PICTURES: " + CHAIN_KINDS[step]
+    if step in ("own", "users"):
+        note += (" Never write that we (KAVAR) tried it. You may say 'kullanıcıların paylaştığı ekran' only for "
+                 "users' screenshots.") if step == "users" else " Never write that we (KAVAR) tried it."
+    if found := chain.get("experiences"):
+        note += ("\nWHAT REAL USERS REPORTED (summarised; name the source when you use one, e.g. 'Reddit'te "
+                 "kullananlar ... diyor'; never 'denedik'):\n"
+                 + "\n".join(f"- {e['source']}: {e['finding']}" for e in found))
+    return note
+
+
+def picture_chain(c: dict, page: dict, product: str) -> tuple[dict | None, dict]:
+    """D-93 (user 11-29: "biri olmazsa bulunmazsa diğerine geçer"): the company's page, then our own capture of the
+    product's public page, then real users' public screenshots, then users' words with the product's own name /
+    logo picture. Every picture still goes through picture_gate (D-90)."""
+    import guide_pictures as gp
+
+    folder, topic = TEMP_DIR / "guide_frames", c.get("title", "")
+    if capture := _frames(page, folder, topic):
+        return capture, {"step": "company"}
+    print("   [pictures] no usable picture on the company's page: trying the next source (D-93)")
+    home = gp.product_home((c.get("rank") or {}).get("company", ""), c.get("source", ""), topic, product)
+    if home and (files := gp.own_screens(home, WORK / "chain")):
+        if capture := _frames({"url": home, "figures": [{"path": f} for f in files]}, folder, topic):
+            print(f"   [pictures] step 2: our own capture of {gp.host(home)}")
+            return capture, {"step": "own", "home": home}
+    users = gp.user_screens(product, topic, WORK / "chain")
+    if users and (capture := _frames({"url": users[0]["post_url"], "figures": [{"path": u["path"]} for u in users]},
+                                     folder, topic)):
+        kept = [u for u in users if u["path"] in capture["pictures"]]
+        print(f"   [pictures] step 3: users' screenshots ({', '.join(u['source'] for u in kept)})")
+        return capture, {"step": "users", "users": kept, "credit": gp.credit_line(kept)}
+    found = gp.experiences(product, topic, page["url"])
+    if found and home:
+        from brand_picture import brand_picture
+
+        if proof := brand_picture(home, folder / "brand"):
+            _place([proof], folder)
+            print(f"   [pictures] step 4: {len(found)} users' reports, the product's own name / logo picture")
+            return ({"screenshot_path": str(folder / SHOT_NAMES[0]), "fullpage_path": str(folder / SHOT_NAMES[1]),
+                     "proof_path": str(folder / "proof.png"), "logo_path": None, "domain_label": gp.host(home),
+                     "pictures": [proof], "picture_check": [], "menu": []},
+                    {"step": "experiences", "experiences": found, "home": home})
+    print(f"   [pictures] nothing usable: own capture {'none' if not home else 'refused'}, users' screenshots "
+          f"{len(users)}, users' reports {len(found)}")
+    return None, {}
+
+
 def _gated_script(product: str, page: dict, tool: dict, capture: dict) -> dict | None:
     """D-90 layer 4: write, judge the hook, then check it against the pictures and the source; the problems go back to
     the writer once. Still failing = None: the topic is dropped before George, a render or the editor are spent."""
@@ -333,24 +396,30 @@ def _make_from(candidates: list[dict]) -> int:
         except CaptureError as exc:
             print(f"   capture failed: {exc}")
             continue
-        capture = _frames(page, TEMP_DIR / "guide_frames", c.get("title", ""))
-        if capture is None:
-            print("   no usable picture on the company's page (none, or only video stills / photos / logos / "
-                  "blank / money, D-90): skipped before writing")
-            continue
         # a guide_url remake has no ranking: the page's own site name ("Meta"), never the host (about.fb.com)
         # ...and without "Newsroom" / "Blog": "Meta Newsroom" made the writer explain the site in the voiceover
         site = re.sub(r"\s+(Newsroom|News|Blog|Press|Stories)$", "", page.get("publisher") or "", flags=re.I)
         product = (c.get("rank") or {}).get("company") or site or c["source"]
+        capture, chain = picture_chain(c, page, product)
+        if capture is None:
+            print("   no usable picture anywhere (company page, our own capture, users' screenshots, users' words; "
+                  "D-90 / D-93): skipped before writing")
+            continue
+        page = {**page, "text": page["text"] + chain_note(chain)}
         tool = {"tool_name": product, "website_url": page["url"],
                 "kind": "07:30 GUIDE Reel (D-31): how to use a feature of a known AI product the right way. "
-                        "Facts, steps and pictures come only from the company's own page (article).",
+                        "Facts and steps come only from the company's own page (article); " + CHAIN_KINDS[chain["step"]],
                 "article": page["text"][:6000],
                 "post_url": c["url"], "post_title": c.get("title", ""),  # daily.py: one second chance (11-27)
-                "post_source": c.get("source", "")}  # D-91: the 18:00 guide carousel takes the same topic first
+                "post_source": c.get("source", ""),  # D-91: the 18:00 guide carousel takes the same topic first
+                "picture_source": chain["step"],  # D-93
+                **({"proof_kind": "brand"} if chain["step"] == "experiences" else {}),
+                **({"experiences": chain["experiences"]} if chain.get("experiences") else {})}
         script = _gated_script(product, page, tool, capture)
         if script is None:
             continue
+        if credit := chain.get("credit"):  # D-93 step 3: the users' screenshots are credited in the caption
+            script["caption"] = f"{script.get('caption', '').rstrip()}\n\n{credit}"
         if capture["menu"] and script.get("_proof") and script["_proof"] < len(capture["menu"]):
             capture = _frames_from(capture, script.pop("_proof"), TEMP_DIR / "guide_frames")
         script.pop("_proof", None)

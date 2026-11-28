@@ -945,4 +945,12 @@ the decisions that are currently locked; this file explains why they exist and h
   never "denedik"; (3) real users' public screenshots, the source named on the picture and in the caption (the user's
   explicit exception to §1.9 for guide posts only); (4) real users' experiences in words (summarised, source named,
   as #15) on a text-led post (carousel style G).
-- **Built / guarded by:** branch rehber-kaynak, filled in as it is built.
+- **Built:** src/help_centres.py (Google / Intercom / Zendesk link shapes; probe.yml measures every help centre from the
+  cloud: Claude Help and Gamma Help joined, ElevenLabs / Midjourney / DeepL / Canva answer 403, Perplexity / Duolingo /
+  Notion / Copilot give no links); content_ranker GUIDE_PRODUCTS (any AI product, never how famous) and a doubled
+  brand penalty in the guide slots; src/guide_pictures.py + guide_reel.picture_chain (07:30) and
+  carousel._guide_picture_chain (18:00): company page -> our own capture of the product's public page -> users' public
+  screenshots (source stamped on the picture, credit line in the caption) -> users' words + the product's name / logo
+  (D-77 brand); the writer is told never to say we tried it; article_capture reads a refused page with a plain
+  request when the reader fails (help.openai.com, 11-28).
+- **Guarded by:** tests/test_d93_guide_chain.py (12 tests on the 11-28 cases).

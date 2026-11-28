@@ -99,15 +99,27 @@ def _reader_html(url: str) -> str | None:
             r = requests.get(READER + url, headers={"X-Return-Format": "html"}, timeout=90)
         except requests.RequestException as exc:
             print(f"[article] reader failed ({type(exc).__name__})")
-            return None
+            return _plain_html(url)  # D-93
         if r.status_code == 429 and attempt == 1:  # the free reader limits requests per minute
             time.sleep(20)
             continue
         if r.status_code != 200:
             print(f"[article] reader answered HTTP {r.status_code}: {r.text[:150]!r}")
-            return None
+            return _plain_html(url)  # D-93
         break
-    return r.text if len(r.text) > 5000 and "<html" in r.text[:2000].lower() else None
+    return r.text if len(r.text) > 5000 and "<html" in r.text[:2000].lower() else _plain_html(url)
+
+
+def _plain_html(url: str) -> str | None:
+    """D-93: help.openai.com refused the browser (403, 11-28 18:00 guide carousel) and the reader failed, while a plain
+    request from the same cloud machine got the page (probe 46196939302: 200, 65 910 bytes)."""
+    try:
+        r = requests.get(url, headers=HEADERS, timeout=30)
+    except requests.RequestException:
+        return None
+    ok = r.status_code == 200 and len(r.text) > 5000 and "<html" in r.text[:2000].lower()
+    print(f"[article] plain request: HTTP {r.status_code}" + ("" if ok else ", not usable"))
+    return r.text if ok else None
 
 
 def _download(url: str, out: Path, max_mb: float) -> Path | None:
