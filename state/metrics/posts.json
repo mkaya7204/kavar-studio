@@ -1997,5 +1997,19 @@
     "folder": "2026-11-22_altercontacts",
     "reach": 42,
     "views": 50
+  },
+  {
+    "published": "2026-11-27 20:30",
+    "kind": "reel",
+    "title": "openset-llm",
+    "folder": "2026-11-26_openset-llm",
+    "reach": 1226,
+    "views": 1419,
+    "follows": 1,
+    "likes": 13,
+    "comments": 2,
+    "shares": 8,
+    "saves": 35,
+    "avg_watch_sec": 8
   }
 ]
