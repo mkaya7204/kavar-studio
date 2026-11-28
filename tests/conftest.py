@@ -40,6 +40,22 @@ def _ledger_in_tmp(monkeypatch, tmp_path):
     monkeypatch.setattr(fetcher, "HN_TOOLS", 0)
     monkeypatch.setattr(recent_posts, "PATH", tmp_path / "_ledger" / "recent_posts.json")
     monkeypatch.setattr(recent_posts, "QUEUE_DIR", tmp_path / "_ledger" / "queue")
+    # 11-28: test_d56 reached the real kept-Reel step, downloaded the ChatGPT kit and voiced it with George in the
+    # cloud (D-46). No test lists the kept-reels release or runs src/voice_kept.py.
+    import kept_reels
+
+    def _no_george(kit):
+        raise AssertionError("a test tried to voice a kept Reel with George (D-46)")
+
+    monkeypatch.setattr(kept_reels, "_assets", lambda: [])
+    monkeypatch.setattr(kept_reels, "voice", _no_george)
+    monkeypatch.setattr(kept_reels, "USED", tmp_path / "_ledger" / "kept_used.json")
+    import tts_engine  # and no test reaches ElevenLabs unless it mocks the call itself
+
+    def _no_network(*a, **k):
+        raise AssertionError("a test tried to call ElevenLabs (D-46)")
+
+    monkeypatch.setattr(tts_engine.requests, "post", _no_network)
 
 
 @pytest.fixture

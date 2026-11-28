@@ -70,3 +70,47 @@ def test_an_empty_slot_takes_a_kept_reel_and_a_test_run_never_voices(monkeypatch
     assert daily._open_reel_slots(slots, reels, None) == (True, 1)
     src = (ROOT / "daily.py").read_text(encoding="utf-8")
     assert "morning = _fill_from_kept(slots, reels, morning)" in src
+
+
+def test_a_kept_reel_that_fails_does_not_stop_the_others(monkeypatch, tmp_path):
+    """11-28 production: Onset failed its checks after voicing, the step said 'no more tries' with 4 kits left, 11:45
+    stayed empty. Now the next kit is tried, and the failed one is never voiced again."""
+    slots = [{"time": "11:45", "kind": "reel"}, {"time": "20:30", "kind": "reel"}]
+    names = ["2026-11-27_onset", "2026-11-27_openai", "2026-11-27_woomool"]
+    kits = {}
+    for name in names:
+        kit = tmp_path / name
+        (kit / "_voice").mkdir(parents=True)
+        (kit / "_voice" / "tool.json").write_text(json.dumps({"tool_name": name.split("_")[1]}))
+        (kit / "_voice" / "script.json").write_text(json.dumps({"tool_name": name.split("_")[1]}))
+        kits[name] = kit
+    monkeypatch.setattr(kept_reels, "candidates", lambda assets: [
+        {"asset": f"keep-{n}.tgz", "name": n, "made": "2026-11-27", "tool_slug": n.split("_")[1]} for n in names])
+    monkeypatch.setattr(kept_reels, "download", lambda c: kits[c["name"]])
+    tried = []
+    monkeypatch.setattr(kept_reels, "voice", lambda kit: tried.append(kit.name) or kit.name != "2026-11-27_onset")
+    monkeypatch.setattr(kept_reels, "into_today", lambda kit, new: kit)
+    monkeypatch.setattr(kept_reels, "USED", tmp_path / "kept_used.json")
+    monkeypatch.setattr(daily, "_time_for_a_reel", lambda: True)
+    monkeypatch.setattr(daily, "_new_reel_folder", lambda name: tmp_path / "new" / name)
+    monkeypatch.setattr(daily, "_rel", lambda p: str(p))
+    monkeypatch.setattr(daily, "log", lambda line: None)
+    import script_writer
+    monkeypatch.setattr(script_writer, "remember_tool", lambda name: None)
+    monkeypatch.delenv(daily.DRY_ENV, raising=False)
+    reels: list = []
+    daily._fill_from_kept(slots, reels, None)
+    assert tried == names[:3] and [r["kept_from"] for r in reels] == names[1:]
+    assert "2026-11-27_onset" in kept_reels.load_used()["reels"]
+
+
+
+def test_tests_never_reach_george(monkeypatch, tmp_path):
+    """D-46: a test that doesn't mock ElevenLabs itself can't call it, even with the cloud's keys set (11-28)."""
+    import pytest
+    import tts_engine
+    monkeypatch.setenv("ELEVENLABS_API_KEY", "x")
+    with pytest.raises(Exception):
+        tts_engine._elevenlabs_sync("merhaba", 0, tmp_path / "a.mp3")
+    with pytest.raises(AssertionError):
+        kept_reels.voice(tmp_path)

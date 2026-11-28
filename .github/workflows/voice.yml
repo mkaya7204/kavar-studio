@@ -111,8 +111,10 @@ jobs:
       - name: Remember the tool (production never makes it again)
         run: |
           python -c "import json,sys; sys.path.insert(0,'src'); import script_writer as s; s.remember_tool(json.load(open(sys.argv[1], encoding='utf-8')).get('tool_name',''))" "output/reels/${{ github.event.inputs.reel }}/post.json"
+          # 11-28: a Reel voiced here was not marked taken, so production could voice the same kept kit again
+          python -c "import json,sys; sys.path.insert(0,'src'); import kept_reels as k; k.mark_taken(sys.argv[2], json.load(open(sys.argv[1], encoding='utf-8')).get('tool_name',''))" "output/reels/${{ github.event.inputs.reel }}/post.json" "${{ github.event.inputs.reel }}"
           git config user.name "kavar-bot"
           git config user.email "kavar-bot@users.noreply.github.com"
           git checkout -- .claude/settings.json
-          git add state/used_tools.json state/pronunciations.json state/claude_usage.jsonl
+          git add state/used_tools.json state/pronunciations.json state/claude_usage.jsonl state/kept_used.json
           git diff --cached --quiet || (git commit -q -m "state: used tool from voice.yml (${{ github.event.inputs.reel }})" && git pull --rebase --autostash -q && git push -q)

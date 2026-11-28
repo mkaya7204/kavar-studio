@@ -1,0 +1,2 @@
+# 11-28: two voice runs collided on the append-only usage log (rebase conflict, the second lost its state push)
+state/*.jsonl merge=union

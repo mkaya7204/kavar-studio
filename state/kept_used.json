@@ -4,13 +4,19 @@
   "2026-11-25_elevenlabs",
   "2026-11-25_astor",
   "2026-11-27_chatgpt",
-  "2026-11-27_mika"
+  "2026-11-27_mika",
+  "2026-11-27_openai",
+  "2026-11-24_chat-with-work",
+  "2026-11-27_onset"
  ],
  "tools": [
   "figma",
   "elevenlabs",
   "astor",
   "chatgpt",
-  "mika"
+  "mika",
+  "openai",
+  "chat-with-work",
+  "onset"
  ]
 }

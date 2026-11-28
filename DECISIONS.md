@@ -922,3 +922,10 @@ the decisions that are currently locked; this file explains why they exist and h
   kit for the 07:30 guide slot, any kit for the others; voiced once with George (src/voice_kept.py checks), copied
   into today's folder without its _voice kit. A test run only logs which kit it would take (D-46).
 - **Guarded by:** tests/test_kept_reels.py.
+- **11-29 fix (11-28 production run 46102112300, 2 of 5 slots):** (1) the pre-production test test_d56 reached the
+  real kept-Reel step, voiced the ChatGPT kit with George in the cloud (D-46 broken) and crashed; tests/conftest.py
+  now stubs the kept-reels release, kept_reels.voice and the ElevenLabs call for every test; (2) Onset failed its
+  checks after voicing and the step stopped ("no more tries") with 4 kits left, so 11:45 stayed empty: the next kit
+  is tried (at most 4 voicings a run) and a failed kit is marked taken; (3) voice.yml now marks its kit taken
+  (state/kept_used.json) and state/*.jsonl merge with union (two voice runs collided on claude_usage.jsonl).
+  Guarded by: tests/test_kept_reels.py (fails-then-next on the real Onset case, tests never reach George).

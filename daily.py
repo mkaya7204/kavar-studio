@@ -914,6 +914,9 @@ def _open_reel_slots(slots: list[dict], reels: list[dict], morning: dict | None)
     return has_guide_slot and morning is None, max(0, others)
 
 
+KEPT_VOICINGS = 4  # George runs at most this many times for kept Reels in one production run
+
+
 def _fill_from_kept(slots: list[dict], reels: list[dict], morning: dict | None) -> dict | None:
     """User 11-27 ("Bunu öyle sözle falan değil gerçek kodla davranışla yap"): a Reel slot still empty takes an
     approved Reel that never went out (src/kept_reels.py), voiced once with George; a test run only says which.
@@ -926,6 +929,7 @@ def _fill_from_kept(slots: list[dict], reels: list[dict], morning: dict | None) 
     found = kept_reels.candidates(kept_reels._assets())
     log(f"kept Reels: {len(found)} approved, never posted, made in the last {kept_reels.KEEP_DAYS} days"
         + (f" ({', '.join(c['name'] for c in found[:6])})" if found else ""))
+    voicings = 0
     for c in found:
         if not (guide_open or others):
             break
@@ -939,11 +943,14 @@ def _fill_from_kept(slots: list[dict], reels: list[dict], morning: dict | None) 
         if os.getenv(DRY_ENV):
             log(f"   kept Reel for the {slot} slot: {c['name']} (test run: not voiced, D-46)")
         else:
-            if not _time_for_a_reel():
+            if not _time_for_a_reel() or voicings >= KEPT_VOICINGS:
                 break
+            voicings += 1
             if not kept_reels.voice(kit):
-                log(f"   kept Reel {c['name']}: George failed or the voiced Reel failed its checks; no more tries")
-                break
+                # 11-28: Onset failed its checks and the step stopped with 4 candidates left; 11:45 stayed empty
+                log(f"   kept Reel {c['name']}: George failed or the voiced Reel failed its checks; trying the next")
+                kept_reels.mark_taken(c["name"], c["tool_slug"])  # never voiced again on a later day
+                continue
             script = json.loads((kit / "_voice" / "script.json").read_text(encoding="utf-8"))
             out = kept_reels.into_today(kit, _new_reel_folder(script["tool_name"]))
             kept_reels.mark_taken(c["name"], c["tool_slug"])
