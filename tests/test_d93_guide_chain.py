@@ -53,7 +53,7 @@ def test_the_source_is_written_on_a_users_screenshot(tmp_path):
     assert "Reddit r/GeminiAI kullanıcısı (https://reddit.com/r/x/1)" in line and "denedik" not in line
 
 
-def _chain(monkeypatch, tmp_path, own=(), users=(), found=()):
+def _chain(monkeypatch, tmp_path, own=(), users=(), found=(), store=()):
     capture = {"pictures": [], "menu": [{"path": "x"}]}
 
     def frames(page, folder, topic=""):
@@ -64,6 +64,7 @@ def _chain(monkeypatch, tmp_path, own=(), users=(), found=()):
     monkeypatch.setattr(guide_reel, "_place", lambda pictures, folder: None)
     monkeypatch.setattr(guide_reel, "WORK", tmp_path)
     monkeypatch.setattr(gp, "own_screens", lambda home, folder: list(own))
+    monkeypatch.setattr(gp, "app_store_screens", lambda names, folder: list(store))
     monkeypatch.setattr(gp, "user_screens", lambda product, topic, folder: list(users))
     monkeypatch.setattr(gp, "experiences", lambda product, topic, url: list(found))
     import brand_picture
@@ -122,3 +123,41 @@ def test_a_refused_page_is_read_with_a_plain_request_when_the_reader_fails():
 def test_claude_and_gamma_help_joined_the_guide_pool():
     cfg = json.loads((ROOT / "news_sources.json").read_text(encoding="utf-8"))
     assert {"Claude Help", "Gamma Help"} <= {p["name"] for p in cfg["guide_pages"]}
+
+
+def test_the_app_store_screens_come_before_our_own_capture(monkeypatch, tmp_path):
+    """probe 46198910626: the App Store gives 8-9 of the company's own screens for ChatGPT / Gemini / Claude."""
+    capture, chain = _chain(monkeypatch, tmp_path, store=["store_0.png"], own=["a.png"])
+    assert chain["step"] == "own" and capture["pictures"] == ["store_0.png"]
+
+
+def test_feature_words_of_a_help_title():
+    assert gp.keywords(TOPIC, "Google Gemini") == "calls send messages"
+    assert gp.keywords("ChatGPT Record Capture and summarize meetings", "ChatGPT") == "record capture summarize"
+
+
+class _Resp:
+    def __init__(self, data):
+        self.ok, self._data = True, data
+
+    def json(self):
+        return self._data
+
+
+def test_users_image_posts_from_the_reddit_archive_and_bluesky(monkeypatch):
+    """reddit.com answers the cloud 403; Arctic Shift and Bluesky answered 200 with image posts (probe 46198910626)."""
+    import requests
+
+    def get(url, params=None, **kw):
+        if "arctic-shift" in url:
+            assert params["subreddit"] == "GeminiAI"
+            return _Resp({"data": [{"url": "https://i.redd.it/kkusqecu5jvh1.png", "permalink": "/r/GeminiAI/c/1/x/"},
+                                   {"url": "https://www.youtube.com/watch?v=1", "permalink": "/r/GeminiAI/c/2/"}]})
+        return _Resp({"posts": [{"author": {"handle": "ayse.bsky.social"}, "uri": "at://did/app.bsky.feed.post/3k",
+                                 "embed": {"images": [{"fullsize": "https://cdn.bsky.app/img/1.jpg"}]}}]})
+
+    monkeypatch.setattr(requests, "get", get)
+    posts = gp.public_posts("Google Gemini", TOPIC)
+    assert [p["source"] for p in posts] == ["Reddit r/GeminiAI kullanıcısı", "Bluesky kullanıcısı @ayse.bsky.social"]
+    assert posts[0]["post_url"] == "https://www.reddit.com/r/GeminiAI/c/1/x/"
+    assert posts[1]["post_url"] == "https://bsky.app/profile/ayse.bsky.social/post/3k"
