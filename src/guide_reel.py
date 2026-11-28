@@ -262,6 +262,12 @@ def picture_chain(c: dict, page: dict, product: str) -> tuple[dict | None, dict]
         return capture, {"step": "company"}
     print("   [pictures] no usable picture on the company's page: trying the next source (D-93)")
     home = gp.product_home((c.get("rank") or {}).get("company", ""), c.get("source", ""), topic, product)
+    # 2a: the company's own screens on its App Store page (no sign-in; probe 46198910626: 8-9 for each AI app)
+    if files := gp.app_store_screens([c.get("source", ""), product], WORK / "chain"):
+        if capture := _frames({"url": "https://apps.apple.com/", "figures": [{"path": f} for f in files]}, folder,
+                              topic):
+            print("   [pictures] step 2a: the company's own App Store screens")
+            return capture, {"step": "own", "home": home or "https://apps.apple.com/"}
     if home and (files := gp.own_screens(home, WORK / "chain")):
         if capture := _frames({"url": home, "figures": [{"path": f} for f in files]}, folder, topic):
             print(f"   [pictures] step 2: our own capture of {gp.host(home)}")
