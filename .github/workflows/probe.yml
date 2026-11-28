@@ -27,6 +27,28 @@ jobs:
             echo "redirect $r -> $(curl -s -o /dev/null -w '%{http_code} %{redirect_url}' -A "$UA" --max-time 20 "$r")"
             echo "followed -> $(curl -s -o /dev/null -L -w '%{http_code} %{url_effective}' -A "$UA" --max-time 20 "$r")"
           done
+      - uses: actions/checkout@v7
+      - name: Help centres for the guide pool (D-93) - status, article links found, first titles
+        run: |
+          pip install -q requests
+          python3 - <<'PY'
+          import json, sys, requests
+          sys.path.insert(0, "src")
+          from help_centres import HELP_HEADERS, help_links
+          cfg = json.load(open("news_sources.json", encoding="utf-8"))
+          for page in cfg.get("guide_pages", []) + cfg.get("guide_pages_candidates", []):
+              try:
+                  r = requests.get(page["url"], headers=HELP_HEADERS, timeout=20)
+                  links = help_links(r.text, page["url"]) if r.ok else []
+                  print(f"{r.status_code} {len(links):3d} links  {page['name']:22s} {page['url']}")
+                  for u, t in links[:3]:
+                      print(f"        {t[:70]}  {u}")
+                  if links:  # one article page too: the guide capture opens it from the cloud
+                      a = requests.get(links[0][0], headers=HELP_HEADERS, timeout=20)
+                      print(f"        article -> {a.status_code}, {len(a.text)} bytes, {a.text.count('<img')} <img>")
+              except Exception as exc:
+                  print(f"ERR   {page['name']:22s} {type(exc).__name__}")
+          PY
       - name: ElevenLabs accounts (credits left and refill date; George speaks only with voice=yes)
         env:
           SPEAK: ${{ inputs.voice }}

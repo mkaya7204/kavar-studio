@@ -122,27 +122,7 @@ def fetch_guide(limit: int = POOL) -> list[dict]:
 
 
 HELP_PER_PAGE = 12  # unused how-to pages per help centre offered each morning, in the centre's own order
-HELP_HEADERS = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) "
-                              "Chrome/130 Safari/537.36"}
-HELP_LINK = re.compile(r'<a[^>]+href="((?:https://[a-z.]+)?/(?:[a-z]+/answer/\d+|en/articles/\d+[^"?#]*)[^"]*)"[^>]*>'
-                       r'(.*?)</a>', re.S)
-
-
-def help_links(html_text: str, index_url: str) -> list[tuple[str, str]]:
-    """(url, text) of the articles an official help centre's page lists, cleaned and once each."""
-    import html as html_lib
-    from urllib.parse import urljoin
-
-    out: dict[str, str] = {}
-    for href, inner in HELP_LINK.findall(html_text):
-        url = urljoin(index_url, html_lib.unescape(href))
-        parts = urlsplit(url)
-        lang = re.search(r"(?:^|&)hl=([a-z-]+)", parts.query or "")
-        url = f"{parts.scheme}://{parts.netloc}{parts.path}" + (f"?hl={lang.group(1)}" if lang else "")
-        text = re.sub(r"\s+", " ", html_lib.unescape(re.sub(r"<[^>]+>", " ", inner))).strip()
-        if text and url not in out:
-            out[url] = text
-    return list(out.items())
+from help_centres import HELP_HEADERS, HELP_LINK, help_links  # noqa: E402,F401  D-93: shared with probe.yml
 
 
 def help_topics(pages: list[dict], used: set[str], used_titles: list[str]) -> list[dict]:

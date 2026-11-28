@@ -23,10 +23,22 @@ from pydantic import BaseModel
 ROOT = Path(__file__).resolve().parent.parent
 METRICS = ROOT / "state" / "metrics" / "posts.json"
 
+MAX_GUIDE_PENALTY = 9  # D-93: the guide slots' brand penalty is twice the news one
+
 CATEGORIES = ("everyday_ai_product", "model_release", "ai_tool", "research_science", "enterprise_customer",
               "chips_infrastructure", "gaming_hardware", "policy_business", "turkey_tech")
 Category = Literal["everyday_ai_product", "model_release", "ai_tool", "research_science", "enterprise_customer",
                    "chips_infrastructure", "gaming_hardware", "policy_business", "turkey_tech"]
+
+# D-93 (user 11-29: "neden sadece en bilindik o iki isimle besleniyor"): the guide concept named only big tech as
+# examples, and the ranker put every other company's AI feature off concept (11-28: ElevenLabs 0/15, Apple 0/5,
+# GitHub 0/5 fit; Gemini Help 12/12). Any AI product people use counts; fame is the audience score, not the concept.
+GUIDE_PRODUCTS = (" - the big assistants (ChatGPT, Gemini, Claude, Copilot, Meta AI, Perplexity, Grok) AND the AI in "
+                  "the apps people work and create with (ElevenLabs, Canva, CapCut, Figma, Notion, Grammarly, "
+                  "Duolingo, Adobe Firefly, Photoshop, Suno, Midjourney, Gamma, DeepL, Cursor, the AI in YouTube, "
+                  "Android, iPhone, Samsung Galaxy, WhatsApp, Google Search, Workspace...). A smaller product's AI "
+                  "feature fits the concept exactly as well as a big one's: judge whether the feature is AI and "
+                  "a viewer can try it, never how famous the company is -")
 
 CONCEPTS = {
     "news_carousel": "12:30 / 18:00 news carousel: a fresh AI news story, explained for Turkish readers (what "
@@ -37,17 +49,15 @@ CONCEPTS = {
                  "use AI (a model, an assistant, generation, AI transcription or search). Off concept: tools with no "
                  "AI in them (git clients, meeting launchers, menu-bar utilities, plain note or mail apps), "
                  "developer-only infrastructure, and anything a viewer cannot try.",
-    "guide_reel": "07:30 guide Reel (D-31): an AI feature of a known product (ChatGPT, Gemini, Claude, Copilot, "
-                  "the AI in YouTube, Android, WhatsApp, Google Search, Workspace...) that a Turkish viewer can use "
-                  "today, and how to use it right: where it is, what to ask, which mode fits which job. The feature "
+    "guide_reel": "07:30 guide Reel (D-31): an AI feature of an AI product people in Turkey use" + GUIDE_PRODUCTS
+                  + " that a Turkish viewer can use today, and how to use it right: where it is, what to ask, which mode fits which job. The feature "
                   "itself must be AI (a model, an assistant, generation, AI search, AI editing). Off concept: "
                   "features with no AI in them (calls, links, settings), research papers, company or business news, "
                   "partnerships, events, chips and data centres, enterprise-only or developer-only APIs, anything "
                   "the viewer cannot try themselves. A model or feature arriving in an app people use (e.g. a "
                   "new model in the Gemini or ChatGPT app) fits: the Reel shows how to use it.",
-    "guide_carousel": "18:00 guide carousel (D-72): a saveable, step-by-step guide to an AI feature of a known product "
-                      "(ChatGPT, Gemini, Claude, Copilot, the AI in YouTube, Android, WhatsApp, Google Search, "
-                      "Workspace...) that a Turkish viewer can use today: what it is for, where it is, the steps, "
+    "guide_carousel": "18:00 guide carousel (D-72): a saveable, step-by-step guide to an AI feature of an AI product "
+                      "people in Turkey use" + GUIDE_PRODUCTS + " that a Turkish viewer can use today: what it is for, where it is, the steps, "
                       "which mode fits which job, the limits. Score highest what a viewer would SAVE to use later "
                       "(how-to, settings, prompts, modes), not what is merely new. Off concept: the same as the guide "
                       "Reel (no AI in it, research, business news, events, chips, enterprise- or developer-only APIs, "
@@ -155,6 +165,8 @@ def rank(candidates: list[dict], concept: str, kind_prefix: str = "carousel") ->
         if it:
             brand = brand_of(c["title"], it["company"])
             off = brand_penalty(brand, brands)  # D-75: the same brand family again loses points
+            if concept.startswith("guide"):  # D-93: no company takes the guide slots day after day
+                off = min(2 * MAX_GUIDE_PENALTY, 2 * off)
             repeat = it["repeats_recent"] or any(same_story(c["title"], t) for t in recent)
             c = {**c, "rank": {"score": score(it, bonus) - off, "category": it["category"], "company": it["company"],
                                "reason": it["reason"], "fits": it["fits_concept"], "repeat": repeat,
