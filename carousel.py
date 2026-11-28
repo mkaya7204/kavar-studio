@@ -134,47 +134,68 @@ def feed_published(item: dict, page_date: str) -> str:
     return page_date
 
 
-def _guide_picture_chain(item: dict, article: dict, folder: Path) -> str:
-    """D-93 (user 11-29: "biri olmazsa bulunmazsa diğerine geçer"): a guide page with no picture of its own takes
-    screens of the product's public page captured by us, then real users' public screenshots (credited), then the
-    product's own name / logo picture with users' reports in words. Sets the article's cover / figures; returns the
-    caption's credit line (step 3) or ""."""
+def _fig(path: str, n: int, credit: str = "") -> dict:
+    """A figure the news writer can list (it reads size, alt and caption of every figure)."""
+    from PIL import Image
+
+    with Image.open(path) as im:
+        size = im.size
+    return {"path": path, "n": n, "size": list(size), "alt": "", "caption": credit, **({"credit": credit} if credit else {})}
+
+
+def _picture_chain(item: dict, article: dict, folder: Path, guide: bool) -> str:
+    """D-93 / D-94: a story with no picture of its own. A guide page first takes the product's own screens (App Store,
+    its public page), then real users' public screenshots (credited); every story then takes a picture MADE for it
+    (D-94, the user's order: FLUX, Claude's drawing, our own model, a free-licence photo ...; "Temsili görsel" on it);
+    a guide page last takes the product's name / logo with users' reports in words. Sets the article's cover /
+    figures / picture_note; returns the caption's credit line (users' screenshots) or ""."""
     import guide_pictures as gp
+    import made_pictures
 
     topic = item.get("title", "")
     company = (item.get("rank") or {}).get("company", "")
     home = gp.product_home(company, item.get("source", ""), topic, article.get("publisher", ""))
     product = company or article.get("publisher") or item.get("source", "")
-    files = gp.app_store_screens([item.get("source", ""), product], folder / "chain")  # 2a: the company's own
-    if not files and home:
-        files = gp.own_screens(home, folder / "chain")
-    if files:
-        article["cover_path"] = files[0]
-        article["figures"] += [{"path": f, "n": len(article["figures"]) + i + 1} for i, f in enumerate(files[1:])]
-        where = "the App Store" if "appstore" in files[0] else gp.host(home or "")
-        article["chain_note"] = (f"\n\nNOTE ON THE PICTURES (D-93): the product's own screens from {where}; "
-                                 "never write that we tried it.")
-        print(f"   [pictures] step 2: the product's own screens from {where}: {len(files)}")
+    if guide:
+        files = gp.app_store_screens([item.get("source", ""), product], folder / "chain")  # the company's own
+        if not files and home:
+            files = gp.own_screens(home, folder / "chain")
+        if files:
+            article["cover_path"] = files[0]
+            article["figures"] += [_fig(f, len(article["figures"]) + i + 1) for i, f in enumerate(files[1:])]
+            where = "the App Store" if "appstore" in files[0] else gp.host(home or "")
+            article["picture_note"] = (f"NOTE ON THE PICTURES (D-93): the product's own screens from {where}; never "
+                                       "write that we tried it.")
+            print(f"   [pictures] the product's own screens from {where}: {len(files)}")
+            return ""
+        if users := gp.user_screens(product, topic, folder / "chain"):
+            article["cover_path"] = users[0]["path"]
+            article["figures"] += [_fig(u["path"], len(article["figures"]) + i + 1, u["source"])
+                                   for i, u in enumerate(users[1:])]
+            article["cover_credit"] = users[0]["source"]
+            article["picture_note"] = ("NOTE ON THE PICTURES (D-93): real users' public screenshots, their source on "
+                                       "each picture; say 'kullanıcıların paylaştığı ekran', never that we tried it.")
+            print(f"   [pictures] users' screenshots ({', '.join(u['source'] for u in users)})")
+            return gp.credit_line(users)
+    if made := made_pictures.make(f"{product}: {topic}" if product else topic, folder / "made"):
+        article["cover_path"] = made[0]["path"]
+        article["cover_credit"] = made[0]["label"]
+        article["proof_kind"] = "illustration"
+        article["picture_note"] = ("NOTE ON THE PICTURES (D-94): the cover was MADE for this story (it says "
+                                   f"'{made[0]['label']}' on it); it is not the product's or company's real picture: "
+                                   "never describe it as a real screen or photo of the product.")
+        print(f"   [pictures] a picture made for the story ({made[0]['route']})")
         return ""
-    if users := gp.user_screens(product, topic, folder / "chain"):
-        article["cover_path"] = users[0]["path"]
-        article["figures"] += [{"path": u["path"], "n": len(article["figures"]) + i + 1, "credit": u["source"]}
-                               for i, u in enumerate(users[1:])]
-        article["cover_credit"] = users[0]["source"]
-        article["chain_note"] = ("\n\nNOTE ON THE PICTURES (D-93): real users' public screenshots, their source on "
-                                 "each picture; say 'kullanıcıların paylaştığı ekran', never that we tried it.")
-        print(f"   [pictures] step 3: users' screenshots ({', '.join(u['source'] for u in users)})")
-        return gp.credit_line(users)
-    found = gp.experiences(product, topic, item["url"])
+    found = gp.experiences(product, topic, item["url"]) if guide else []
     if found and home:
         from brand_picture import brand_picture
 
         if proof := brand_picture(home, folder / "brand"):
             article["cover_path"] = proof
-            article["chain_note"] = ("\n\nNOTE ON THE PICTURES (D-93): no screen exists, the cover is the product's "
-                                     "own name / logo. WHAT REAL USERS REPORTED (name the source when you use one; "
-                                     "never 'denedik'):\n" + "\n".join(f"- {e['source']}: {e['finding']}" for e in found))
-            print(f"   [pictures] step 4: {len(found)} users' reports, the product's own name / logo picture")
+            article["picture_note"] = ("NOTE ON THE PICTURES (D-93): no screen exists, the cover is the product's "
+                                       "own name / logo. WHAT REAL USERS REPORTED (name the source when you use one; "
+                                       "never 'denedik'):\n" + "\n".join(f"- {e['source']}: {e['finding']}" for e in found))
+            print(f"   [pictures] {len(found)} users' reports, the product's own name / logo picture")
     return ""
 
 
@@ -196,12 +217,12 @@ def produce_news(item: dict) -> Path:
             print(f"   no picture on the page: the company's own picture is the cover ({cover})")
     guide = item.get("concept") == "guide"  # D-72: the 18:00 guide carousel teaches a feature, no model trial
     credit = ""
-    if guide and not article["cover_path"] and len(article["text"]) >= 600:
-        credit = _guide_picture_chain(item, article, out / "article")  # D-93: the next source, never "denedik"
+    if not article["cover_path"] and len(article["text"]) >= 600:  # D-93 / D-94: the next source, never "denedik"
+        credit = _picture_chain(item, article, out / "article", guide)
     if not article["cover_path"] or len(article["text"]) < 600:
         raise CaptureError("article has no cover image or too little text")
     if guide:
-        article["guide_note"] = GUIDE_NOTE + article.pop("chain_note", "")
+        article["guide_note"] = GUIDE_NOTE
     else:
         print("▶ Can we run the new model ourselves? (Biz denedik)", flush=True)
     if not guide and (trial := run_trial(article, out / "article" / "trial")):

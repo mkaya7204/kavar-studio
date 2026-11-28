@@ -123,10 +123,12 @@ def test_the_fixer_sees_the_product_screens_first(monkeypatch, tmp_path):
 
 def test_a_live_tool_without_product_screens_is_skipped_before_any_script(monkeypatch, tmp_path):
     """D-38: 18 of 23 rejected Reels had no proof of the promise; tool sites showed slogans, mascots and
-    sign-up buttons. No product screen = no Reel, before a script, a proof pick or a voice is spent (D-77: except
-    on the day's last attempt)."""
+    sign-up buttons. D-94 (user 11-29, changing D-38: "kendilerinin bizzat görselleri yoksa ... görsel oluştursun"):
+    with no product screen a picture is MADE first; only when no route gives one is the tool skipped, still before a
+    script, a proof pick or a voice is spent (D-77: the name / logo only on the day's last attempt)."""
     import pytest
 
+    import made_pictures
     import main
 
     monkeypatch.delenv("KAVAR_BRAND_OK", raising=False)
@@ -135,8 +137,11 @@ def test_a_live_tool_without_product_screens_is_skipped_before_any_script(monkey
     monkeypatch.setattr(main, "collect_product_images", lambda media, out: [])
     monkeypatch.setattr(main, "best_proof_crop", lambda *a, **k: pytest.fail("no proof pick without screens"))
     monkeypatch.setattr(main, "brand_picture", lambda *a: pytest.fail("the name / logo is the last resort only"))
-    with pytest.raises(main.CaptureError, match="no product screens"):
+    tried = []
+    monkeypatch.setattr(made_pictures, "make", lambda topic, folder: tried.append(topic) or [])
+    with pytest.raises(main.CaptureError, match="no clean proof image"):
         main.produce_video({"tool_name": "T", "website_url": "https://t.example"})
+    assert tried == ["T: "]  # D-94: a picture was asked for before giving up
 
 
 def test_the_last_attempt_may_use_the_products_own_name_and_logo(monkeypatch, tmp_path):

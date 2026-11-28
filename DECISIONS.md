@@ -969,4 +969,17 @@ the decisions that are currently locked; this file explains why they exist and h
   public screenshots (D-93) -> ready pictures with a free licence (source and licence named) -> pictures made for the
   post (our own designed cards from the content, or a free AI image route), always labelled as illustrative and never
   presented as the product's real screen; (3) shown to the user on a dry run before main.
-- **Built / guarded by:** filled in as it is built (branch rehber-kaynak).
+- **Picture order (the user, 11-29, after seeing the same three topics made with every route, probe 46201532906, one
+  by one):** "flux, Claude çizimi, kendi modelimiz, hazır görsel, sonrası kafana göre" -> src/made_pictures.py ROUTES:
+  FLUX.1-schnell official Space (5 s), Claude's SVG drawing (~23 s), SD-Turbo on the runner CPU (~20 s), Openverse
+  free-licence photo (photographer + licence on it), then SD 3.5 Space, Pollinations (402 on 2 of 3). No account, no key.
+- **Changes D-38's "no product screen = skipped":** the tool Reel now makes a picture first and is skipped
+  only when no route gives one (still before a script or a voice).
+- **Built:** sources: Product Hunt AI feed (interleaved with the front page), Hugging Face trending Spaces (no face
+  swap / nsfw) in src/fetcher.py; src/made_pictures.py (picture_gate refuses logos / money, 'Temsili görsel' on a strip
+  under the picture, proof_kind 'illustration'); wired into the tool Reel, guide_reel.picture_chain (after users'
+  screenshots, before the logo) and the carousel picture chain (every carousel with no picture); the Reel and carousel
+  editors never reject an illustration for not being the real screen, still for logos, fake text, faces, prices or
+  being called real.
+- **Guarded by:** tests/test_d94_sources.py, tests/test_d94_made_pictures.py, tests/test_product_images.py (updated to
+  the user's change), tests/conftest.py (no test makes a picture or asks the network for one).
