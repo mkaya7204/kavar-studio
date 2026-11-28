@@ -109,6 +109,50 @@ jobs:
           get("reader -> reddit", "https://r.jina.ai/https://www.reddit.com/r/GeminiAI/")
           get("reader -> x.com", "https://r.jina.ai/https://x.com/GeminiApp")
           PY
+      - name: More AI tool sources and picture routes (D-94) - status, items, a sample
+        run: |
+          python3 - <<'PY'
+          import json, re, requests, urllib.parse
+          UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0 Safari/537.36"}
+          def get(name, url, **kw):
+              try:
+                  r = requests.get(url, headers=UA, timeout=40, **kw)
+                  print(f"{r.status_code} {len(r.content):9d} bytes  {r.headers.get('content-type','')[:24]:24s} {name}")
+                  return r
+              except Exception as exc:
+                  print(f"ERR {name} {type(exc).__name__}")
+          print("== tool sources")
+          r = get("HF trending Spaces", "https://huggingface.co/api/spaces", params={"sort": "trendingScore", "limit": 20})
+          if r is not None and r.ok: print("     ", [s.get("id") for s in r.json()[:6]])
+          r = get("HF daily papers", "https://huggingface.co/api/daily_papers")
+          if r is not None and r.ok: print("     ", [p.get("title", "")[:50] for p in r.json()[:3]])
+          r = get("HN Algolia Show HN AI", "https://hn.algolia.com/api/v1/search_by_date", params={"query": "AI", "tags": "show_hn", "hitsPerPage": 20})
+          if r is not None and r.ok: print("     ", [h.get("title", "")[:50] for h in r.json().get("hits", [])[:4]])
+          get("Product Hunt AI topic feed", "https://www.producthunt.com/feed?category=artificial-intelligence")
+          get("GitHub trending page", "https://github.com/trending?since=daily")
+          for name, url in (("BetaList", "https://betalist.com/feed"), ("There's An AI For That new", "https://theresanaiforthat.com/new/"),
+                            ("Futurepedia new", "https://www.futurepedia.io/ai-tools/new"), ("Toolify new", "https://www.toolify.ai/new"),
+                            ("Uneed", "https://www.uneed.best/"), ("Fazier", "https://fazier.com/"), ("Peerlist launchpad", "https://peerlist.io/launchpad"),
+                            ("AlternativeTo new AI", "https://alternativeto.net/category/ai-tools/"), ("Ben's Bites", "https://www.bensbites.com/feed"),
+                            ("TLDR AI", "https://tldr.tech/api/rss/ai"), ("Product Hunt newsletter", "https://www.producthunt.com/newsletters/feed")):
+              get(name, url)
+          r = get("Arctic Shift r/SideProject AI", "https://arctic-shift.photon-reddit.com/api/posts/search", params={"subreddit": "SideProject", "query": "AI", "limit": 10})
+          if r is not None and r.ok: print("     ", [p.get("title", "")[:50] for p in r.json().get("data", [])[:3]])
+          r = get("Arctic Shift r/aitools", "https://arctic-shift.photon-reddit.com/api/posts/search", params={"subreddit": "AItools", "limit": 10})
+          if r is not None and r.ok: print("      posts", len(r.json().get("data", [])))
+          print("== ready pictures (free licence)")
+          r = get("Openverse images", "https://api.openverse.org/v1/images/", params={"q": "smartphone chat", "license_type": "commercial", "page_size": 5})
+          if r is not None and r.ok:
+              for x in r.json().get("results", [])[:2]: print("     ", x.get("license"), x.get("creator"), x.get("url"))
+          r = get("Wikimedia Commons", "https://commons.wikimedia.org/w/api.php", params={"action": "query", "list": "search", "srsearch": "artificial intelligence", "srnamespace": 6, "format": "json", "srlimit": 3})
+          if r is not None and r.ok: print("     ", [s["title"] for s in r.json().get("query", {}).get("search", [])])
+          get("Unsplash (no key)", "https://api.unsplash.com/search/photos?query=ai")
+          get("Pexels (no key)", "https://api.pexels.com/v1/search?query=ai")
+          print("== made pictures (free, no key)")
+          prompt = urllib.parse.quote("flat editorial illustration, a phone screen with a chat assistant sending a message, clean, no text")
+          r = get("Pollinations image", f"https://image.pollinations.ai/prompt/{prompt}", params={"width": 1080, "height": 1350, "nologo": "true", "seed": 7})
+          get("HF inference FLUX (no token)", "https://router.huggingface.co/hf-inference/models/black-forest-labs/FLUX.1-schnell")
+          PY
       - name: ElevenLabs accounts (credits left and refill date; George speaks only with voice=yes)
         env:
           SPEAK: ${{ inputs.voice }}
