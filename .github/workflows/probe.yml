@@ -28,6 +28,8 @@ jobs:
             echo "followed -> $(curl -s -o /dev/null -L -w '%{http_code} %{url_effective}' -A "$UA" --max-time 20 "$r")"
           done
       - uses: actions/checkout@v7
+      - name: Cloud runner (drop the PC-only hook, D-49)
+        run: rm -f .claude/settings.json
       - name: Help centres for the guide pool (D-93) - status, article links found, first titles
         run: |
           pip install -q requests
@@ -183,6 +185,8 @@ jobs:
       CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
       PROMPT: "flat editorial illustration of a smartphone where an AI assistant sends a WhatsApp message for the user, clean shapes, soft colours, no text, no logos, no people's faces"
     steps:
+      - name: Cloud runner (drop the PC-only hook, D-49)
+        run: rm -f .claude/settings.json
       - uses: actions/setup-python@v7
         with:
           python-version: "3.13"
