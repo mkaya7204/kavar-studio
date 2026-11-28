@@ -49,6 +49,66 @@ jobs:
               except Exception as exc:
                   print(f"ERR   {page['name']:22s} {type(exc).__name__}")
           PY
+      - name: Other ways to real screens (D-93 limits) - app stores, Reddit archives, Bluesky
+        run: |
+          pip install -q requests google-play-scraper
+          python3 - <<'PY'
+          import json, requests
+          UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0 Safari/537.36"}
+          def get(name, url, **kw):
+              try:
+                  r = requests.get(url, headers=UA, timeout=25, **kw)
+                  print(f"{r.status_code} {len(r.content):8d} bytes  {name}")
+                  return r
+              except Exception as exc:
+                  print(f"ERR {name} {type(exc).__name__}")
+          # 1. App Store: the company's own product screens (iTunes lookup)
+          for name, app in (("ChatGPT iOS", 6448311069), ("Gemini iOS", 6477489729), ("Claude iOS", 6473753684),
+                            ("Perplexity iOS", 1668000334), ("CapCut iOS", 1500855883)):
+              r = get(f"App Store {name}", f"https://itunes.apple.com/lookup?id={app}&country=us&entity=software")
+              if r is not None and r.ok:
+                  res = (r.json().get("results") or [{}])[0]
+                  shots = res.get("screenshotUrls") or []
+                  print(f"      {res.get('trackName')}: {len(shots)} screenshots {shots[:1]}")
+          # 2. Google Play: the company's own product screens
+          try:
+              from google_play_scraper import app as gp_app
+              for pkg in ("com.openai.chatgpt", "com.google.android.apps.bard", "com.anthropic.claude",
+                          "com.lemon.lvoverseas"):
+                  try:
+                      d = gp_app(pkg, lang="en", country="us")
+                      print(f"Play {pkg}: {d.get('title')} {len(d.get('screenshots') or [])} screenshots")
+                  except Exception as exc:
+                      print(f"Play {pkg}: ERR {type(exc).__name__}")
+          except Exception as exc:
+              print("google-play-scraper ERR", exc)
+          # 3. Reddit itself from the cloud
+          get("reddit search.json", "https://www.reddit.com/r/GeminiAI/search.json?q=whatsapp&restrict_sr=1&limit=5")
+          get("old.reddit search.json", "https://old.reddit.com/r/GeminiAI/search.json?q=whatsapp&restrict_sr=1&limit=5")
+          # 4. Arctic Shift (open-source Reddit archive) and PullPush
+          r = get("Arctic Shift posts", "https://arctic-shift.photon-reddit.com/api/posts/search",
+                  params={"subreddit": "GeminiAI", "query": "whatsapp", "limit": 10})
+          imgs = []
+          if r is not None and r.ok:
+              for p in r.json().get("data") or []:
+                  u = p.get("url") or ""
+                  if "i.redd.it" in u or "preview.redd.it" in u:
+                      imgs.append(u)
+              print(f"      posts {len(r.json().get('data') or [])}, image posts {len(imgs)} {imgs[:2]}")
+          for u in imgs[:2]:
+              get(f"  download {u}", u)
+          get("PullPush", "https://api.pullpush.io/reddit/search/submission/?q=gemini%20whatsapp&size=5")
+          # 5. Bluesky public search (posts with images)
+          for host in ("api.bsky.app", "public.api.bsky.app"):
+              r = get(f"Bluesky {host}", f"https://{host}/xrpc/app.bsky.feed.searchPosts", params={"q": "gemini whatsapp", "limit": 10})
+              if r is not None and r.ok:
+                  posts = r.json().get("posts") or []
+                  withimg = [p for p in posts if "images" in json.dumps(p.get("embed") or {})]
+                  print(f"      posts {len(posts)}, with images {len(withimg)}")
+          # 6. the reader service on Reddit and X
+          get("reader -> reddit", "https://r.jina.ai/https://www.reddit.com/r/GeminiAI/")
+          get("reader -> x.com", "https://r.jina.ai/https://x.com/GeminiApp")
+          PY
       - name: ElevenLabs accounts (credits left and refill date; George speaks only with voice=yes)
         env:
           SPEAK: ${{ inputs.voice }}
