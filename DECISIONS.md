@@ -954,3 +954,19 @@ the decisions that are currently locked; this file explains why they exist and h
   (D-77 brand); the writer is told never to say we tried it; article_capture reads a refused page with a plain
   request when the reader fails (help.openai.com, 11-28).
 - **Guarded by:** tests/test_d93_guide_chain.py (12 tests on the 11-28 cases).
+
+## D-94 (2026-11-29): many more AI tools and projects, and pictures for every post that has none of its own
+- **The user** (11-29, after D-93): "bir sürü AI araçları var, sen sadece birkaç tanesini takibe alıyorsun, üstelik
+  sürekli yeni AI projeleri, yeni AI piyasaya sunuluyor, niş konularda veya özel alanlarda olsun ortaya çıkıyor;
+  kendilerinin bizzat görselleri yoksa hazır görsel alırız ya da bir yerden görsel oluştursun, alakalı olacak veya
+  anlattığın konu içeriğine uygun görseller yapıp hem karusellerde hem de Reel'de kullanılır; bu konuyu sadece
+  rehber konsepti için demiyorum".
+- **Why (records):** tool candidates come from Product Hunt, Show HN (4), GitHub search and news; 11-28 production lost
+  ChickyTutor ("no clean proof image"), snibl ("no product screens") and Woomool before writing, and every guide topic
+  for "no usable picture" (D-93).
+- **Plan:** (1) more tool / project sources, each measured from the cloud first (probe.yml); (2) one picture chain for
+  every producer (tool Reel, news carousel, guide Reel / carousel): own pictures -> App Store / own capture -> users'
+  public screenshots (D-93) -> ready pictures with a free licence (source and licence named) -> pictures made for the
+  post (our own designed cards from the content, or a free AI image route), always labelled as illustrative and never
+  presented as the product's real screen; (3) shown to the user on a dry run before main.
+- **Built / guarded by:** filled in as it is built (branch rehber-kaynak).
