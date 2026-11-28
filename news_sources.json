@@ -356,5 +356,60 @@
       "name": "NotebookLM Help",
       "url": "https://support.google.com/notebooklm/?hl=en"
     }
-  ]
+  ],
+  "guide_pages_candidates": [
+    {
+      "name": "Claude Help",
+      "url": "https://support.claude.com/en/"
+    },
+    {
+      "name": "Perplexity Help",
+      "url": "https://www.perplexity.ai/help-center/en/"
+    },
+    {
+      "name": "ElevenLabs Help",
+      "url": "https://help.elevenlabs.io/hc/en-us"
+    },
+    {
+      "name": "Grammarly Support",
+      "url": "https://support.grammarly.com/hc/en-us"
+    },
+    {
+      "name": "Midjourney Docs",
+      "url": "https://docs.midjourney.com/hc/en-us"
+    },
+    {
+      "name": "DeepL Help",
+      "url": "https://support.deepl.com/hc/en-us"
+    },
+    {
+      "name": "Duolingo Help",
+      "url": "https://support.duolingo.com/hc/en-us"
+    },
+    {
+      "name": "Suno Help",
+      "url": "https://help.suno.com/en/"
+    },
+    {
+      "name": "Gamma Help",
+      "url": "https://help.gamma.app/en/"
+    },
+    {
+      "name": "YouTube Help",
+      "url": "https://support.google.com/youtube/?hl=en"
+    },
+    {
+      "name": "Microsoft Copilot Help",
+      "url": "https://support.microsoft.com/en-us/copilot"
+    },
+    {
+      "name": "Canva Help",
+      "url": "https://www.canva.com/help/"
+    },
+    {
+      "name": "Notion Help",
+      "url": "https://www.notion.com/help/category/notion-ai"
+    }
+  ],
+  "_guide_pages_candidates_help": "D-93 (user 11-29): help centres measured from the cloud (probe.yml) before they join guide_pages."
 }
