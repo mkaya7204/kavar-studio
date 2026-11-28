@@ -355,13 +355,17 @@
     {
       "name": "NotebookLM Help",
       "url": "https://support.google.com/notebooklm/?hl=en"
+    },
+    {
+      "name": "Claude Help",
+      "url": "https://support.claude.com/en/collections/18031719-features-and-capabilities"
+    },
+    {
+      "name": "Gamma Help",
+      "url": "https://help.gamma.app/en/"
     }
   ],
   "guide_pages_candidates": [
-    {
-      "name": "Claude Help",
-      "url": "https://support.claude.com/en/"
-    },
     {
       "name": "Perplexity Help",
       "url": "https://www.perplexity.ai/help-center/en/"
@@ -391,10 +395,6 @@
       "url": "https://help.suno.com/en/"
     },
     {
-      "name": "Gamma Help",
-      "url": "https://help.gamma.app/en/"
-    },
-    {
       "name": "YouTube Help",
       "url": "https://support.google.com/youtube/?hl=en"
     },
@@ -411,5 +411,5 @@
       "url": "https://www.notion.com/help/category/notion-ai"
     }
   ],
-  "_guide_pages_candidates_help": "D-93 (user 11-29): help centres measured from the cloud (probe.yml) before they join guide_pages."
+  "_guide_pages_candidates_help": "D-93 (user 11-29): help centres measured from the cloud (probe.yml) before they join guide_pages. Probe 46196939302 (11-29): Claude Help (articles with 17 pictures) and Gamma Help (8) joined; 403 from the cloud: ElevenLabs Help, Midjourney, DeepL, Canva; 0 article links (JS pages or other link shapes): Perplexity, Duolingo, Notion, Microsoft Copilot; Grammarly and YouTube home pages list only account / policy articles."
 }
