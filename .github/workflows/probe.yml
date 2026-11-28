@@ -179,12 +179,11 @@ jobs:
   # an SVG drawn by Claude. Each picture goes into the artifact.
   imagegen:
     runs-on: ubuntu-24.04
-    timeout-minutes: 45
+    timeout-minutes: 60
     env:
-      OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
       CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
-      PROMPT: "flat editorial illustration of a smartphone where an AI assistant sends a WhatsApp message for the user, clean shapes, soft colours, no text, no logos, no people's faces"
     steps:
+      - uses: actions/checkout@v7
       - name: Cloud runner (drop the PC-only hook, D-49)
         run: rm -f .claude/settings.json
       - uses: actions/setup-python@v7
@@ -193,96 +192,16 @@ jobs:
       - uses: actions/setup-node@v7
         with:
           node-version: "22"
-      - run: mkdir -p out
-      - name: 1. OpenRouter - free models that output images, then one try
-        continue-on-error: true
+      - name: Tools
         run: |
-          pip install -q requests
-          python3 - <<'PY'
-          import base64, json, os, requests, time
-          r = requests.get("https://openrouter.ai/api/v1/models", timeout=30)
-          models = r.json().get("data", [])
-          img = [m for m in models if "image" in (m.get("architecture") or {}).get("output_modalities", [])]
-          free = [m["id"] for m in img if float((m.get("pricing") or {}).get("prompt", 1) or 0) == 0
-                  and float((m.get("pricing") or {}).get("completion", 1) or 0) == 0]
-          print(f"image-output models: {len(img)}; free: {free}")
-          print("all image models:", [m["id"] for m in img][:30])
-          key = os.environ.get("OPENROUTER_API_KEY")
-          for mid in free[:3]:
-              t = time.time()
-              resp = requests.post("https://openrouter.ai/api/v1/chat/completions", timeout=180,
-                                   headers={"Authorization": f"Bearer {key}"},
-                                   json={"model": mid, "modalities": ["image", "text"],
-                                         "messages": [{"role": "user", "content": os.environ["PROMPT"]}]})
-              print(mid, resp.status_code, f"{time.time() - t:.0f}s", resp.text[:200] if resp.status_code != 200 else "")
-              if resp.ok:
-                  for n, im in enumerate((resp.json()["choices"][0]["message"].get("images") or [])[:1]):
-                      url = im["image_url"]["url"]
-                      open(f"out/openrouter_{n}.png", "wb").write(base64.b64decode(url.split(",", 1)[1]))
-                      print("   saved out/openrouter_0.png")
-          PY
-      - name: 2. The official FLUX.1-schnell Space, no token
-        continue-on-error: true
-        run: |
-          pip install -q gradio_client==2.7.2
-          python3 - <<'PY'
-          import os, shutil, time
-          from gradio_client import Client
-          for space, api in (("black-forest-labs/FLUX.1-schnell", "/infer"), ("stabilityai/stable-diffusion-3.5-large-turbo", "/infer")):
-              t = time.time()
-              try:
-                  c = Client(space, verbose=False)
-                  res = c.predict(prompt=os.environ["PROMPT"], api_name=api)
-                  path = res[0] if isinstance(res, (list, tuple)) else res
-                  path = path.get("path") if isinstance(path, dict) else path
-                  shutil.copy(path, f"out/space_{space.split('/')[0]}.webp")
-                  print(f"{space}: OK in {time.time() - t:.0f}s")
-              except Exception as exc:
-                  print(f"{space}: {type(exc).__name__} {str(exc)[:200]} after {time.time() - t:.0f}s")
-          PY
-      - name: 3. Pollinations, no key (503 on 11-29 01:50)
-        continue-on-error: true
-        run: |
-          code=$(curl -s -o out/pollinations.jpg -w "%{http_code}" --max-time 120 "https://image.pollinations.ai/prompt/$(python3 -c 'import os,urllib.parse;print(urllib.parse.quote(os.environ["PROMPT"]))')?width=1080&height=1350&nologo=true&seed=7")
-          echo "pollinations HTTP $code, $(wc -c < out/pollinations.jpg) bytes"
-      - name: 4. A small open model on this machine's CPU (SD-Turbo, 1 step), no account
-        continue-on-error: true
-        run: |
+          pip install -q requests pillow gradio_client==2.7.2 playwright
+          python -m playwright install --with-deps chromium >/dev/null 2>&1
+          npm install -g @anthropic-ai/claude-code@2.1.301 >/dev/null 2>&1 && claude --version
           pip install -q --index-url https://download.pytorch.org/whl/cpu torch
           pip install -q diffusers transformers accelerate
-          python3 - <<'PY'
-          import os, time, torch
-          from diffusers import AutoPipelineForText2Image
-          t = time.time()
-          pipe = AutoPipelineForText2Image.from_pretrained("stabilityai/sd-turbo", torch_dtype=torch.float32)
-          print(f"loaded in {time.time() - t:.0f}s")
-          for n, (w, h) in enumerate(((512, 512), (512, 640))):
-              t = time.time()
-              img = pipe(prompt=os.environ["PROMPT"], num_inference_steps=1, guidance_scale=0.0, width=w, height=h).images[0]
-              img.save(f"out/cpu_sdturbo_{w}x{h}.png")
-              print(f"{w}x{h} in {time.time() - t:.0f}s")
-          PY
-      - name: 5. Claude draws an SVG illustration, rendered by Chromium
+      - name: The same three topics with every route, one sheet (user 11-29 "hepsiyle örnek aynı görsel yap")
         continue-on-error: true
-        run: |
-          npm install -g @anthropic-ai/claude-code@2.1.301 >/dev/null 2>&1 && claude --version
-          pip install -q playwright && python -m playwright install --with-deps chromium >/dev/null 2>&1
-          printf '%s' "Write ONE standalone SVG (viewBox 0 0 1080 1350) that illustrates: an AI assistant on a phone sending a WhatsApp-style message for the user. Flat editorial style, 4-6 soft colours, simple shapes, no text, no real logos, no faces. Answer with the SVG only." | claude -p --output-format text > out/claude.svg || true
-          head -c 300 out/claude.svg; echo
-          python3 - <<'PY'
-          import re
-          from playwright.sync_api import sync_playwright
-          svg = open("out/claude.svg", encoding="utf-8").read()
-          m = re.search(r"<svg.*</svg>", svg, re.S)
-          if m:
-              with sync_playwright() as p:
-                  b = p.chromium.launch(); pg = b.new_page(viewport={"width": 1080, "height": 1350})
-                  pg.set_content(f"<html><body style='margin:0'>{m.group(0)}</body></html>")
-                  pg.screenshot(path="out/claude_svg.png"); b.close()
-              print("rendered out/claude_svg.png")
-          else:
-              print("no SVG in the answer")
-          PY
+        run: python scripts/imagegen_compare.py
       - uses: actions/upload-artifact@v7
         if: always()
         with:
