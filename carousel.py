@@ -145,12 +145,16 @@ def _guide_picture_chain(item: dict, article: dict, folder: Path) -> str:
     company = (item.get("rank") or {}).get("company", "")
     home = gp.product_home(company, item.get("source", ""), topic, article.get("publisher", ""))
     product = company or article.get("publisher") or item.get("source", "")
-    if home and (files := gp.own_screens(home, folder / "chain")):
+    files = gp.app_store_screens([item.get("source", ""), product], folder / "chain")  # 2a: the company's own
+    if not files and home:
+        files = gp.own_screens(home, folder / "chain")
+    if files:
         article["cover_path"] = files[0]
         article["figures"] += [{"path": f, "n": len(article["figures"]) + i + 1} for i, f in enumerate(files[1:])]
-        article["chain_note"] = (f"\n\nNOTE ON THE PICTURES (D-93): screens of {gp.host(home)} captured by KAVAR; "
+        where = "the App Store" if "appstore" in files[0] else gp.host(home or "")
+        article["chain_note"] = (f"\n\nNOTE ON THE PICTURES (D-93): the product's own screens from {where}; "
                                  "never write that we tried it.")
-        print(f"   [pictures] step 2: our own capture of {gp.host(home)}: {len(files)} screens")
+        print(f"   [pictures] step 2: the product's own screens from {where}: {len(files)}")
         return ""
     if users := gp.user_screens(product, topic, folder / "chain"):
         article["cover_path"] = users[0]["path"]
