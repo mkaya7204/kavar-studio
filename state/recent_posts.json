@@ -376,5 +376,26 @@
   "kind": "reel",
   "title": "Mika",
   "brand": ""
+ },
+ {
+  "day": "2026-11-30",
+  "time": "07:30",
+  "kind": "reel",
+  "title": "ChatGPT",
+  "brand": "openai"
+ },
+ {
+  "day": "2026-11-30",
+  "time": "11:45",
+  "kind": "reel",
+  "title": "Gamma",
+  "brand": ""
+ },
+ {
+  "day": "2026-11-30",
+  "time": "20:30",
+  "kind": "reel",
+  "title": "OpenAI",
+  "brand": "openai"
  }
 ]

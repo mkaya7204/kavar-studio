@@ -2339,5 +2339,44 @@
     "duration_sec": 23.9,
     "words": 39,
     "status": "rejected: Kanıt görseli zayıf: sohbet alanı boş, altta alakasız bir manzara resmi var; kancanın vaat ettiği 'hangi paylaşım tutuyor' cevabı hiçbir yerde görünmüyor.; Sağdaki Claude paneli görselde kenardan kesik (yazılar 'Ran 2 comman', 'Behind-the-sce', 'Reply to Clau' diye yarım kalıyor); kesik metin kabul edilemez.; Görsel küçük ve okunaksız: çerçevenin içinde ekran görüntüsü küçük kalıyor, telefonda okunmuyor."
+  },
+  {
+    "id": "2026-11-29_chatgpt",
+    "date": "2026-11-29",
+    "kind": "guide",
+    "tool": "ChatGPT",
+    "hook_pattern": "contrast",
+    "headline": "Kaydı X ile kapat, soru çıkar",
+    "spoken_hook": "Kaydı X ile kapatırsan bir soru çıkıyor.",
+    "cta": "Kaydet, toplantıda lazım olur.",
+    "duration_sec": 22.9,
+    "words": 38,
+    "status": "produced"
+  },
+  {
+    "id": "2026-11-29_opendashboards",
+    "date": "2026-11-29",
+    "kind": "tool",
+    "tool": "opendashboards",
+    "hook_pattern": "curiosity",
+    "headline": "Soru yaz, dashboard gelsin",
+    "spoken_hook": "Soru yazıyorsun, karşına dashboard çıkıyor.",
+    "cta": "Yorumlara yaz: hangi veriyi sorardın?",
+    "duration_sec": 22.5,
+    "words": 39,
+    "status": "rejected: Kapak ve 0-2.5 sn kanıt görselinde para birimi var: 'MRR $121.3K' ve sağda kesik '$3.'. Fiyat/para politikasına aykırı, bu görsel kullanılamaz (ders: görseldeki her rakam ve işaret okunur).; Aynı kanıt görseli sağ kenarda kesik ('Net ne', '$3.') ve alt yarısı boş beyaz; resim bütün gösterilmiyor, okunaksız küçük yazılar var.; Kanıt vaadi göstermiyor: 'Soru yaz, dashboard gelsin' diyor ama görselde yalnızca site başlığı ve küçük kesik bir panel var. Daha iyisi: sitedeki 'Paid conversions by week' çubuk grafiği (para işareti yok) ya da PostHog / PostgreSQL / Stripe bağlantı kartları. Bu görsel kapakta ve girişte kullanılmalı."
+  },
+  {
+    "id": "2026-11-29_openai",
+    "date": "2026-11-29",
+    "kind": "guide",
+    "tool": "OpenAI",
+    "hook_pattern": "question",
+    "headline": "Hep baştan mı yazıyorsun?",
+    "spoken_hook": "Talimatı her sohbette baştan mı yazıyorsun?",
+    "cta": "Sürekli aynı şeyi anlatan arkadaşına gönder.",
+    "duration_sec": 23.1,
+    "words": 38,
+    "status": "produced"
   }
 ]

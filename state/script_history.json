@@ -1,72 +1,72 @@
 [
   {
-    "tool": "Transept AI",
-    "hook": "Çeviriden önce kitabı okuyor",
-    "pattern": "curiosity",
-    "spoken_hook": "Yapay zekâ çevirmeden önce kitabının hepsini okuyor.",
-    "cta": "Kaydet, kitabını çevirirken lazım olur."
-  },
-  {
-    "tool": "iwantmy.app",
-    "hook": "Mobil uygulama tek mesajda",
-    "pattern": "result",
-    "spoken_hook": "Stüdyon için mobil uygulama tek mesajla çıkıyor.",
-    "cta": "Yorumlara yaz: hangi uygulamayı isterdin?"
-  },
-  {
-    "tool": "Onset",
-    "hook": "Kapak görseli tahmin mi?",
-    "pattern": "question",
-    "spoken_hook": "Kapak görselini hâlâ tahminle mi seçiyorsun?",
-    "cta": "YouTube'cu arkadaşına gönder."
-  },
-  {
-    "tool": "Onset",
-    "hook": "Her videonun ikinci bir işi var",
-    "pattern": "pain",
-    "spoken_hook": "Kapak ve başlık işi çekim saatlerini yiyor.",
-    "cta": "Kaydet, liste açılınca lazım olur."
-  },
-  {
-    "tool": "slay",
-    "hook": "Kadrajı gözle mi tutturuyorsun?",
-    "pattern": "question",
-    "spoken_hook": "Kadrajı hâlâ gözle mi tutturuyorsun?",
-    "cta": "Yorumlara yaz: ilk neyi çekerdin?"
-  },
-  {
-    "tool": "slay",
-    "hook": "Kadrajı çekimden önce kuruyorsun",
-    "pattern": "contrast",
-    "spoken_hook": "Fotoğrafı düzeltmek yerine kadrajı çekmeden önce kuruyorsun.",
-    "cta": "Kaydet, yemek çekerken lazım olur."
-  },
-  {
-    "tool": "Woomool",
-    "hook": "Fikirlerin notlarda kayboluyor",
-    "pattern": "pain",
-    "spoken_hook": "Fikirlerin düz notların arasında kayboluyor.",
-    "cta": "Yorumlara yaz: hangi işi burada yapardın?"
-  },
-  {
-    "tool": "Woomool",
-    "hook": "Not defteri değil, tuval",
-    "pattern": "contrast",
-    "spoken_hook": "Bu araçta fikirlerin sayfaya değil tuvale yayılıyor.",
-    "cta": "Ders çalışan arkadaşına gönder."
-  },
-  {
-    "tool": "Depost AI",
-    "hook": "Önce paylaşımlarını okuyor",
-    "pattern": "curiosity",
-    "spoken_hook": "Bu ajan yazmadan önce eski paylaşımlarını okuyor.",
-    "cta": "LinkedIn'de düzenli paylaşan girişimci arkadaşına gönder."
-  },
-  {
     "tool": "Depost AI",
     "hook": "Hangi paylaşım tutuyor?",
     "pattern": "question",
     "spoken_hook": "LinkedIn'de hangi paylaşımın işe yaradığını biliyor musun?",
     "cta": "Yorumlara yaz: hangi konuda paylaşım yapıyorsun?"
+  },
+  {
+    "tool": "ChatGPT",
+    "hook": "Kayıt bitti, ama yüklenmedi",
+    "pattern": "contrast",
+    "spoken_hook": "Kayıt bitse bile hemen yüklenmiyor.",
+    "cta": "Kaydet, toplantıda lazım olur."
+  },
+  {
+    "tool": "AgentRun",
+    "hook": "Ajanın hep sıfırdan mı başlıyor?",
+    "pattern": "question",
+    "spoken_hook": "Ajanın her çalıştırmada hâlâ sıfırdan mı başlıyor?",
+    "cta": "Kaydet, ajan kurarken lazım olur."
+  },
+  {
+    "tool": "AgentRun",
+    "hook": "Ajan ne yapıyor, bilmiyorsun",
+    "pattern": "pain",
+    "spoken_hook": "Ajanın arkada ne yaptığını çoğu zaman göremiyorsun.",
+    "cta": "Yorumlara yaz: hangi işi verirdin?"
+  },
+  {
+    "tool": "WebsiteBench",
+    "hook": "70 görevde en fazla 26 puan",
+    "pattern": "number",
+    "spoken_hook": "Ajanlar 70 görevde en fazla 26 puan aldı.",
+    "cta": "Ajanla site yaptıran yazılımcıya gönder."
+  },
+  {
+    "tool": "WebsiteBench",
+    "hook": "Siteyi hangi model kuruyor?",
+    "pattern": "question",
+    "spoken_hook": "Hangi yapay zekâ bir siteyi yeniden kurabiliyor?",
+    "cta": "Kaydet, ajan seçerken lazım olur."
+  },
+  {
+    "tool": "opendashboards",
+    "hook": "Grafik tek soruyla geliyor",
+    "pattern": "curiosity",
+    "spoken_hook": "Bu grafiği çizen şey tek bir soru.",
+    "cta": "Yorumlara yaz: hangi veriyi sorardın?"
+  },
+  {
+    "tool": "GrayPass",
+    "hook": "Giriş, kontrolü kanıtlamaz",
+    "pattern": "contrast",
+    "spoken_hook": "Giriş yapmak, kontrolün sende olduğunu göstermiyor.",
+    "cta": "Kaydet, ajan kurarken lazım olur."
+  },
+  {
+    "tool": "GrayPass",
+    "hook": "Fare hareketinin ritmi var",
+    "pattern": "curiosity",
+    "spoken_hook": "Fare hareketinin bile bir ritmi var.",
+    "cta": "Yorumlara yaz: hangi işlemi korurdun?"
+  },
+  {
+    "tool": "OpenAI",
+    "hook": "Hep baştan mı yazıyorsun?",
+    "pattern": "question",
+    "spoken_hook": "Talimatı her sohbette baştan mı yazıyorsun?",
+    "cta": "Sürekli aynı şeyi anlatan arkadaşına gönder."
   }
 ]

@@ -788,5 +788,20 @@
   "url": "https://depost.ai/",
   "description": "The LinkedIn AI agent that learns what works for your brand. It scores your posts against your own average, plans the month and writes in your voice.",
   "date": "2026-11-28"
+ },
+ "tano": {
+  "url": "https://www.tanokorean.com/",
+  "description": "Learn Korean vocabulary on iPhone: a short level check, a few new words every day and reviews at the right time. Words for real situations, from ordering coffee to a job interview.",
+  "date": "2026-11-29"
+ },
+ "airoom": {
+  "url": "https://airoom.dev/",
+  "description": "Every project is a room. Every Claude session is a robot at a desk. See everything, steer anything.",
+  "date": "2026-11-29"
+ },
+ "graypass": {
+  "url": "https://graypass.com/",
+  "description": "GrayPass checks whether the expected person is still in control before sensitive digital actions and returns an enforceable decision.",
+  "date": "2026-11-29"
  }
 }
