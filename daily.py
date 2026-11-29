@@ -232,7 +232,11 @@ def produce_news_items(count: int, taken: set[str] | None = None) -> list[dict]:
                 log(f"   skip (no own page of the company, found on {item['source']}): {item['title']}")
                 continue
             log(f"   found on {item['source']} ({item['mentions']} channels); the company's own page: {page['url']}")
-            item = {**item, "url": page["url"], "found_via": item["source"], "source": page["company"] or item["source"]}
+            # the channel's date is ITS article's date, not the company page's (11-29: "Apple 28 Kasım'da iOS 27'yi
+            # duyurdu" from a 9to5-style list on apple.com/os/ios; DeepMind's footer said 28 Kasım, its page 24):
+            # the date comes from the company's page, or none is written
+            item = {**item, "url": page["url"], "found_via": item["source"], "source": page["company"] or item["source"],
+                    "date": None}
             host = urlsplit(item["url"]).hostname or ""
             if host in blocked:
                 continue

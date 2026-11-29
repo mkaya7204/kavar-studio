@@ -109,7 +109,19 @@ def _fit_width(img: Image.Image, width: int = 1080) -> Image.Image:
     return img
 
 
-def _news_assets(assets: Path, article: dict) -> dict:
+def cover_path(script: dict, article: dict) -> str:
+    """The cover slide's picture: the figure the writer chose for it, else the article's own cover image.
+    11-29 Nemotron: the writer put figure 1 (the parsed page) under "eğitim verisini açtı", the template drew the
+    article's cover (a speed chart) instead; the editor rejected the mismatch twice and the slot stayed empty."""
+    slides = script.get("slides") or []
+    first = slides[0] if slides else {}
+    figs = {f.get("n"): f.get("path") for f in article.get("figures") or []}
+    if first.get("role") == "cover" and first.get("visual") == "figure" and figs.get(first.get("visual_index")):
+        return figs[first["visual_index"]]
+    return article["cover_path"]
+
+
+def _news_assets(assets: Path, article: dict, cover: str | None = None) -> dict:
     """Cover, article header and figures for news mode; returns the template's news data."""
     figures = []
     for f in article["figures"]:
@@ -119,7 +131,7 @@ def _news_assets(assets: Path, article: dict) -> dict:
     with Image.open(article["page_path"]) as img:
         img.convert("RGB").resize((1080, round(img.height * 1080 / img.width)), Image.LANCZOS).save(
             assets / "page.jpg", quality=92)
-    with Image.open(article["cover_path"]) as img:
+    with Image.open(cover or article["cover_path"]) as img:
         cover_ratio = img.width / img.height
     return {"publisher": article["publisher"], "date_label": _date_label(article.get("published", "")),
             "figures": figures, "cover_ratio": round(cover_ratio, 3),
@@ -141,8 +153,9 @@ def _prepare(build: Path, script: dict, capture: dict, brand: dict) -> None:
     shutil.copytree(FONTS_DIR, assets / "fonts", dirs_exist_ok=True)
     news = None
     if script.get("kind") == "news":  # capture is an article from article_capture
-        news = _news_assets(assets, capture)
-        with Image.open(capture["cover_path"]) as img:
+        cover = cover_path(script, capture)
+        news = _news_assets(assets, capture, cover)
+        with Image.open(cover) as img:
             _fit_width(img).save(assets / "cover.jpg", quality=92)
         # shared story layouts: "screenshot" shows the cover, "page" the article's header
         capture = {"screenshot_path": capture["cover_path"], "fullpage_path": capture["page_path"]}
