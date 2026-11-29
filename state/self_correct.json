@@ -1,6 +1,4 @@
 {
- "blocked_hosts": {
-  "help.openai.com": "2026-12-06"
- },
+ "blocked_hosts": {},
  "paused_kinds": {}
 }
