@@ -7,7 +7,8 @@
   "2026-11-27_mika",
   "2026-11-27_openai",
   "2026-11-24_chat-with-work",
-  "2026-11-27_onset"
+  "2026-11-27_onset",
+  "2026-11-29_support-google-com"
  ],
  "tools": [
   "figma",
@@ -17,6 +18,7 @@
   "mika",
   "openai",
   "chat-with-work",
-  "onset"
+  "onset",
+  "support-google-com"
  ]
 }
