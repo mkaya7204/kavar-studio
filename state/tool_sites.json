@@ -803,5 +803,30 @@
   "url": "https://graypass.com/",
   "description": "GrayPass checks whether the expected person is still in control before sensitive digital actions and returns an enforceable decision.",
   "date": "2026-11-29"
+ },
+ "mellow": {
+  "url": "https://www.mellowcall.com/en",
+  "description": "Real-time phone calls with AI friends to practise English, Japanese, Chinese, Spanish, Korean, French, German and Portuguese, and a face-to-face translator for travel.",
+  "date": "2026-11-30"
+ },
+ "tscriptorforiphoneipad": {
+  "url": "https://t-scriptor.app/",
+  "description": "On-device lecture and meeting transcription for Mac and iPhone. Transcripts, AI summaries and citations without sending audio to the cloud. Free to start.",
+  "date": "2026-11-30"
+ },
+ "contentinforagents": {
+  "url": "https://contentin.io/",
+  "description": "The AI ghostwriter that writes LinkedIn posts for founders. Bring the substance — we handle the rhythm. Schedule a week of posts in one session, in your voice.",
+  "date": "2026-11-30"
+ },
+ "adsgroom": {
+  "url": "https://adsgroom.pyratz.com/",
+  "description": "Start with your website. AdsGroom plans your Meta and Google Search ads, makes the creatives, and launches campaigns only after you review and approve them.",
+  "date": "2026-11-30"
+ },
+ "glm54": {
+  "url": "",
+  "description": null,
+  "date": "2026-11-30"
  }
 }

@@ -4203,5 +4203,86 @@
   "outcome": "approved",
   "categories": [],
   "detail": ""
+ },
+ {
+  "date": "2026-11-30",
+  "stage": "reel",
+  "kind": "guide",
+  "item": "Google Gemini",
+  "rendered": true,
+  "host": "support.google.com",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-11-30",
+  "stage": "news",
+  "kind": "guide_carousel",
+  "item": "Connect your Google apps to personalize your Gemini experience",
+  "rendered": false,
+  "host": "support.google.com",
+  "outcome": "failed",
+  "categories": [
+   "other"
+  ],
+  "detail": "KeyError: 'size'"
+ },
+ {
+  "date": "2026-11-30",
+  "stage": "news",
+  "kind": "guide_carousel",
+  "item": "Visual and interactive content",
+  "rendered": true,
+  "host": "support.claude.com",
+  "outcome": "failed",
+  "categories": [
+   "price"
+  ],
+  "detail": "Son slayttaki altbilgi 'Kaynak: support.claude.com, 30 Kasım 2026' diyor. Ama 2. slayttaki ekran görüntüsünde ve page.png'de sayfanın tarihi 'March 16, 2026'. Metindeki tarih kaynak sayfanın gösterdiği tarihle uyuşmuyor. Altbilgi tarihi sayfaya değil feed'in 'published' alanına bağlı, bu yüzden şabl"
+ },
+ {
+  "date": "2026-11-30",
+  "stage": "news",
+  "kind": "news",
+  "item": "Hugging Face'teki modellerde Windows zararlısı",
+  "rendered": true,
+  "host": "malspark.com",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-11-30",
+  "stage": "news",
+  "kind": "news",
+  "item": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+  "rendered": true,
+  "host": "huggingface.co",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-11-30",
+  "stage": "reel",
+  "kind": "tool",
+  "item": "T-Scriptor for iPhone & iPad",
+  "rendered": true,
+  "host": "t-scriptor.app",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-11-30",
+  "stage": "reel",
+  "kind": "tool",
+  "item": "llm.asm",
+  "rendered": true,
+  "host": "github.com",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
  }
 ]

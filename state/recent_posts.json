@@ -397,5 +397,40 @@
   "kind": "reel",
   "title": "OpenAI",
   "brand": "openai"
+ },
+ {
+  "day": "2026-12-01",
+  "time": "07:30",
+  "kind": "reel",
+  "title": "Google Gemini",
+  "brand": "google"
+ },
+ {
+  "day": "2026-12-01",
+  "time": "11:45",
+  "kind": "reel",
+  "title": "llm.asm",
+  "brand": ""
+ },
+ {
+  "day": "2026-12-01",
+  "time": "12:30",
+  "kind": "carousel",
+  "title": "Hugging Face'teki modellerde Windows zararlısı",
+  "brand": "microsoft"
+ },
+ {
+  "day": "2026-12-01",
+  "time": "18:00",
+  "kind": "carousel",
+  "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+  "brand": ""
+ },
+ {
+  "day": "2026-12-01",
+  "time": "20:30",
+  "kind": "reel",
+  "title": "T-Scriptor for iPhone & iPad",
+  "brand": "apple"
  }
 ]
