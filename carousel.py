@@ -134,6 +134,20 @@ def feed_published(item: dict, page_date: str) -> str:
     return page_date
 
 
+def chain_figure(path: str, n: int, credit: str | None = None) -> dict:
+    """A picture-chain picture as an article figure with every field a captured figure has (size, alt, caption).
+    11-30 production 46346105226: the Gemini guide carousel took App Store screens without "size" and the writer
+    crashed on KeyError: 'size'; the 18:00 guide slot went to news."""
+    from PIL import Image
+
+    with Image.open(path) as img:
+        size = list(img.size)
+    fig = {"path": path, "n": n, "size": size, "alt": "", "caption": ""}
+    if credit:
+        fig["credit"] = credit
+    return fig
+
+
 def _guide_picture_chain(item: dict, article: dict, folder: Path) -> str:
     """D-93 (user 11-29: "biri olmazsa bulunmazsa diğerine geçer"): a guide page with no picture of its own takes
     screens of the product's public page captured by us, then real users' public screenshots (credited), then the
@@ -150,7 +164,7 @@ def _guide_picture_chain(item: dict, article: dict, folder: Path) -> str:
         files = gp.own_screens(home, folder / "chain")
     if files:
         article["cover_path"] = files[0]
-        article["figures"] += [{"path": f, "n": len(article["figures"]) + i + 1} for i, f in enumerate(files[1:])]
+        article["figures"] += [chain_figure(f, len(article["figures"]) + i + 1) for i, f in enumerate(files[1:])]
         where = "the App Store" if "appstore" in files[0] else gp.host(home or "")
         article["chain_note"] = (f"\n\nNOTE ON THE PICTURES (D-93): the product's own screens from {where}; "
                                  "never write that we tried it.")
@@ -158,7 +172,7 @@ def _guide_picture_chain(item: dict, article: dict, folder: Path) -> str:
         return ""
     if users := gp.user_screens(product, topic, folder / "chain"):
         article["cover_path"] = users[0]["path"]
-        article["figures"] += [{"path": u["path"], "n": len(article["figures"]) + i + 1, "credit": u["source"]}
+        article["figures"] += [chain_figure(u["path"], len(article["figures"]) + i + 1, u["source"])
                                for i, u in enumerate(users[1:])]
         article["cover_credit"] = users[0]["source"]
         article["chain_note"] = ("\n\nNOTE ON THE PICTURES (D-93): real users' public screenshots, their source on "
@@ -195,6 +209,8 @@ def produce_news(item: dict) -> Path:
             article["cover_path"] = cover
             print(f"   no picture on the page: the company's own picture is the cover ({cover})")
     guide = item.get("concept") == "guide"  # D-72: the 18:00 guide carousel teaches a feature, no model trial
+    if guide:  # 11-30: a help page's feed "date" is the day we found it; the footer said "30 Kasım 2026" under a
+        article["published"] = ""  # page dated 16 March, the editor rejected it twice. A guide needs no date.
     credit = ""
     if guide and not article["cover_path"] and len(article["text"]) >= 600:
         credit = _guide_picture_chain(item, article, out / "article")  # D-93: the next source, never "denedik"
