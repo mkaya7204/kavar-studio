@@ -2417,5 +2417,57 @@
     "duration_sec": 13.6,
     "words": 18,
     "status": "produced"
+  },
+  {
+    "id": "2026-12-01_google",
+    "date": "2026-12-01",
+    "kind": "guide",
+    "tool": "Google",
+    "hook_pattern": "question",
+    "headline": "Hâlâ yazarak mı arıyorsun?",
+    "spoken_hook": "Google'da hâlâ yazarak mı arıyorsun?",
+    "cta": "Kaydet, sonra adımlara bakarsın.",
+    "duration_sec": 23.5,
+    "words": 38,
+    "status": "rejected: Kapak ve ekran başlığında 'MI ARIYORSUN?' yazıyor; büyük harfte noktalı İ eksik, doğrusu 'Mİ ARIYORSUN?'. Ekranda yanlış yazım var, Türkçe büyük harf hatası.; Kanıt görseli D-77 marka son çaresi olduğu için kabul edilir: Google'ın 'Explore more with Search' görseli, fiyat yok, kesik değil. Reddetme nedeni değil.; Kart 03 11.8 sn'de boş görünüyor ama 12.8 sn'de doluyor; bu bir giriş animasyonu, sorun değil."
+  },
+  {
+    "id": "2026-12-01_google-gemini",
+    "date": "2026-12-01",
+    "kind": "guide",
+    "tool": "Google Gemini",
+    "hook_pattern": "contrast",
+    "headline": "İnceleme: Gemini SMS okuyamıyor",
+    "spoken_hook": "İncelemeye göre Gemini SMS okuyamıyor.",
+    "cta": "Kaydet, lazım olur.",
+    "duration_sec": 23.9,
+    "words": 39,
+    "status": "produced"
+  },
+  {
+    "id": "2026-12-01_amazon-quick",
+    "date": "2026-12-01",
+    "kind": "tool",
+    "tool": "Amazon Quick",
+    "hook_pattern": "result",
+    "headline": "Sohbet dokümana dönüşüyor",
+    "spoken_hook": "Sohbetin, uygulama değiştirmeden dokümana dönüşüyor.",
+    "cta": "Yorumlara yaz: hangi işi devrederdin?",
+    "duration_sec": 23.8,
+    "words": 39,
+    "status": "produced"
+  },
+  {
+    "id": "2026-12-01_deskfit",
+    "date": "2026-12-01",
+    "kind": "tool",
+    "tool": "DeskFit",
+    "hook_pattern": "contrast",
+    "headline": "Alarm squat yapmadan susmuyor",
+    "spoken_hook": "Bu alarm, squat yapmadan susmuyor.",
+    "cta": "Ofisteki arkadaşına gönder.",
+    "duration_sec": 11.0,
+    "words": 16,
+    "status": "produced"
   }
 ]

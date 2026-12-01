@@ -1,54 +1,5 @@
 [
   {
-    "tool": "GrayPass",
-    "hook": "Giriş, kontrolü kanıtlamaz",
-    "pattern": "contrast",
-    "spoken_hook": "Giriş yapmak, kontrolün sende olduğunu göstermiyor.",
-    "cta": "Kaydet, ajan kurarken lazım olur."
-  },
-  {
-    "tool": "GrayPass",
-    "hook": "Fare hareketinin ritmi var",
-    "pattern": "curiosity",
-    "spoken_hook": "Fare hareketinin bile bir ritmi var.",
-    "cta": "Yorumlara yaz: hangi işlemi korurdun?"
-  },
-  {
-    "tool": "OpenAI",
-    "hook": "Hep baştan mı yazıyorsun?",
-    "pattern": "question",
-    "spoken_hook": "Talimatı her sohbette baştan mı yazıyorsun?",
-    "cta": "Sürekli aynı şeyi anlatan arkadaşına gönder."
-  },
-  {
-    "tool": "Google Gemini",
-    "hook": "Her sohbette baştan anlatma",
-    "pattern": "pain",
-    "spoken_hook": "Yapay zekâya kendini her seferinde baştan mı anlatıyorsun?",
-    "cta": "Yapay zekâya hep baştan anlatan arkadaşına gönder."
-  },
-  {
-    "tool": "T-Scriptor for iPhone & iPad",
-    "hook": "Ders kaydı özete dönüşüyor",
-    "pattern": "result",
-    "spoken_hook": "Ders kaydın, çantanı toplamadan özete dönüşüyor.",
-    "cta": "Yorumlara yaz: hangi dersi kaydederdin?"
-  },
-  {
-    "tool": "ContentIn for Agents",
-    "hook": "LinkedIn'i hâlâ elle mi?",
-    "pattern": "question",
-    "spoken_hook": "LinkedIn gönderilerini hâlâ tek tek mi yazıyorsun?",
-    "cta": "Kurucu arkadaşına gönder."
-  },
-  {
-    "tool": "ContentIn for Agents",
-    "hook": "Haftalık postlar tek oturumda",
-    "pattern": "result",
-    "spoken_hook": "Haftalık LinkedIn postların tek oturumda planlanıyor.",
-    "cta": "Kaydet, lazım olur."
-  },
-  {
     "tool": "AdsGroom",
     "hook": "Onay vermeden harcama yok",
     "pattern": "contrast",
@@ -68,5 +19,54 @@
     "pattern": "result",
     "spoken_hook": "Yapay zekâ kendi işletim sisteminde çalışıyor.",
     "cta": "Geliştirici arkadaşına gönder."
+  },
+  {
+    "tool": "Google",
+    "hook": "Hâlâ yazarak mı arıyorsun?",
+    "pattern": "question",
+    "spoken_hook": "Google'da hâlâ yazarak mı arıyorsun?",
+    "cta": "Kaydet, sonra adımlara bakarsın."
+  },
+  {
+    "tool": "Google Gemini",
+    "hook": "Hızlı ama SMS okuyamıyor",
+    "pattern": "contrast",
+    "spoken_hook": "Mesajlardaki yapay zekâ hızlı, ama bir şeyi yapamıyor.",
+    "cta": "Kaydet, lazım olur."
+  },
+  {
+    "tool": "Nobody Knows My App",
+    "hook": "Uygulamanı ajanlar okuyor",
+    "pattern": "curiosity",
+    "spoken_hook": "Ajanlar uygulamanı okuyup sana fikir getiriyor.",
+    "cta": "Yorumlara yaz: hangi uygulamanın reklamını yaptırırdın?"
+  },
+  {
+    "tool": "Nobody Knows My App",
+    "hook": "Tanıtım videosu vakit yiyor",
+    "pattern": "pain",
+    "spoken_hook": "Uygulaman için video yapmak koca bir iş.",
+    "cta": "Yorumlara yaz: hangi videoyu isterdin?"
+  },
+  {
+    "tool": "Amazon Quick",
+    "hook": "Satış tahmini hâlâ elle mi?",
+    "pattern": "question",
+    "spoken_hook": "Satış tahminini hâlâ elle mi hazırlıyorsun?",
+    "cta": "Kaydet, sonra dönersin."
+  },
+  {
+    "tool": "Amazon Quick",
+    "hook": "Sohbet dokümana dönüşüyor",
+    "pattern": "result",
+    "spoken_hook": "Sohbetin, uygulama değiştirmeden dokümana dönüşüyor.",
+    "cta": "Yorumlara yaz: hangi işi devrederdin?"
+  },
+  {
+    "tool": "DeskFit",
+    "hook": "Alarm squat yapmadan susmuyor",
+    "pattern": "contrast",
+    "spoken_hook": "Bu alarm, squat yapmadan susmuyor.",
+    "cta": "Ofisteki arkadaşına gönder."
   }
 ]

@@ -4284,5 +4284,88 @@
   "outcome": "approved",
   "categories": [],
   "detail": ""
+ },
+ {
+  "date": "2026-12-01",
+  "stage": "reel",
+  "kind": "guide",
+  "item": "Google",
+  "rendered": true,
+  "host": "support.google.com",
+  "outcome": "failed",
+  "categories": [
+   "no_proof",
+   "cut_text",
+   "price"
+  ],
+  "detail": "Kapak ve ekran başlığında 'MI ARIYORSUN?' yazıyor; büyük harfte noktalı İ eksik, doğrusu 'Mİ ARIYORSUN?'. Ekranda yanlış yazım var, Türkçe büyük harf hatası.; Kanıt görseli D-77 marka son çaresi olduğu için kabul edilir: Google'ın 'Explore more with Search' görseli, fiyat yok, kesik değil. Reddetme "
+ },
+ {
+  "date": "2026-12-01",
+  "stage": "reel",
+  "kind": "guide",
+  "item": "Google Gemini",
+  "rendered": true,
+  "host": "support.google.com",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-12-01",
+  "stage": "news",
+  "kind": "guide_carousel",
+  "item": "Use Gemini in Google Messages",
+  "rendered": false,
+  "host": "support.google.com",
+  "outcome": "failed",
+  "categories": [
+   "other"
+  ],
+  "detail": "KeyError: 'size'"
+ },
+ {
+  "date": "2026-12-01",
+  "stage": "news",
+  "kind": "guide_carousel",
+  "item": "Get started with Claude Whiteboards",
+  "rendered": true,
+  "host": "support.claude.com",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-12-01",
+  "stage": "news",
+  "kind": "news",
+  "item": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+  "rendered": true,
+  "host": "allenai.org",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-12-01",
+  "stage": "reel",
+  "kind": "tool",
+  "item": "Amazon Quick",
+  "rendered": true,
+  "host": "aws.amazon.com",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-12-01",
+  "stage": "reel",
+  "kind": "tool",
+  "item": "DeskFit",
+  "rendered": true,
+  "host": "deskfit.ai",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
  }
 ]

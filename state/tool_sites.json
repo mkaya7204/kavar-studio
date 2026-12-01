@@ -828,5 +828,20 @@
   "url": "",
   "description": null,
   "date": "2026-11-30"
+ },
+ "not24getme": {
+  "url": "https://not24get.me/",
+  "description": "A bookmark manager with a memory: a note on why each link was saved, search by any word remembered, link health, EU hosting, export at any time.",
+  "date": "2026-12-01"
+ },
+ "nobodyknowsmyapp": {
+  "url": "https://nobodyknowsmyapp.com/",
+  "description": "nykma is the AI-first video tool for builders who want a launch video, demo or ad for their product, that can be self-hosted. Describe what you want, and a team of agents reads your app, pitches you an idea with a storyboard, then builds the video in code with voiceover, music, stock footage, generated footage or 3D, so every frame can be changed and rendered again.",
+  "date": "2026-12-01"
+ },
+ "deskfit": {
+  "url": "https://www.deskfit.ai/",
+  "description": "DeskFit is an AI movement tracker and accountability app designed for desk workers. Preventing issues from sitting all day, one desk worker at a time.",
+  "date": "2026-12-01"
  }
 }
