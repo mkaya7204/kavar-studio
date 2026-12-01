@@ -843,5 +843,15 @@
   "url": "https://www.deskfit.ai/",
   "description": "DeskFit is an AI movement tracker and accountability app designed for desk workers. Preventing issues from sitting all day, one desk worker at a time.",
   "date": "2026-12-01"
+ },
+ "hopeyoucome": {
+  "url": "https://hopeyoucome.com/",
+  "description": "Create beautiful birthday and party invitations in minutes, with your own photo and animations. Share one link, track who’s coming, and keep guests updated. Free.",
+  "date": "2026-12-02"
+ },
+ "human": {
+  "url": "https://gethumanplus.ai/",
+  "description": "Human+ gives every employee a live practice partner with a real face and voice. Learn, rehearse, get scored and see who is ready, in 70+ languages.",
+  "date": "2026-12-02"
  }
 }

@@ -2469,5 +2469,57 @@
     "duration_sec": 11.0,
     "words": 16,
     "status": "produced"
+  },
+  {
+    "id": "2026-12-02_google",
+    "date": "2026-12-02",
+    "kind": "guide",
+    "tool": "Google",
+    "hook_pattern": "contrast",
+    "headline": "Desteklenen ülkelerde AI Mode",
+    "spoken_hook": "Desteklenen ülkelerde Google uygulamasında AI Mode var.",
+    "cta": "Kaydet, lazım olunca bakarsın.",
+    "duration_sec": 20.8,
+    "words": 36,
+    "status": "rejected: Kanıt görseli yalnızca İngilizce bir tanıtım penceresi (\"Get the full AI Mode experience with the Google app\", Continue düğmesi). Yazma, sesle sorma, görsel/dosya ekleme ya da takip sorusunu göstermiyor. 'Ana ekranda dokunup açıyorsun' sözünü de kanıtlamıyor, çünkü ana ekran görünmüyor. Aynı görsel 0-11 sn boyunca tekrar ediyor.; Kanca zayıf: \"Desteklenen ülkelerde AI Mode\" bir vaat ya da sonuç söylemiyor, sınırlama cümlesi gibi duruyor. Hook seçici 'pain' adayını (indeks 1) seçmiş, ama kullanılan hook ('contrast' / \"Desteklenen ülkelerde AI Mode\") bu adaylardan hiçbiri değil. Kanca ile seçim tutarsız.; Görseldeki yazılar küçük ve İngilizce. Telefonda zor okunuyor. Ekranın alt yarısı büyük ölçüde boş."
+  },
+  {
+    "id": "2026-12-02_hope-you-come",
+    "date": "2026-12-02",
+    "kind": "tool",
+    "tool": "Hope You Come",
+    "hook_pattern": "result",
+    "headline": "Davetiye bir dakikada hazır",
+    "spoken_hook": "Davetiyen, isim, tarih ve yerle bir dakikada hazır.",
+    "cta": "Doğum günü planlayan arkadaşına gönder.",
+    "duration_sec": 24.0,
+    "words": 39,
+    "status": "produced"
+  },
+  {
+    "id": "2026-12-02_human",
+    "date": "2026-12-02",
+    "kind": "tool",
+    "tool": "Human+",
+    "hook_pattern": "question",
+    "headline": "Soğuk aramadan randevu alır mı?",
+    "spoken_hook": "Ekibin soğuk aramadan randevu alır mı?",
+    "cta": "Satış ekibine gönder.",
+    "duration_sec": 10.8,
+    "words": 18,
+    "status": "produced"
+  },
+  {
+    "id": "2026-12-02_google-gemini",
+    "date": "2026-12-02",
+    "kind": "guide",
+    "tool": "Google Gemini",
+    "hook_pattern": "question",
+    "headline": "Bu görsel yapay zekâ mı?",
+    "spoken_hook": "Bu görsel yapay zekâ mı, nasıl anlarsın?",
+    "cta": "Kaydet, şüpheli içerikte lazım olur.",
+    "duration_sec": 22.1,
+    "words": 37,
+    "status": "produced"
   }
 ]

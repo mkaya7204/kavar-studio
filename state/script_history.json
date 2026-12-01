@@ -1,47 +1,5 @@
 [
   {
-    "tool": "AdsGroom",
-    "hook": "Onay vermeden harcama yok",
-    "pattern": "contrast",
-    "spoken_hook": "Yapay zekâ reklam kurar ama onayını bekler.",
-    "cta": "Reklamcı arkadaşına gönder."
-  },
-  {
-    "tool": "AdsGroom",
-    "hook": "Siteden reklam özeti çıkıyor",
-    "pattern": "result",
-    "spoken_hook": "Siteni yapıştırıyorsun, reklam özeti çıkıyor.",
-    "cta": "Reklam veren arkadaşına gönder."
-  },
-  {
-    "tool": "llm.asm",
-    "hook": "Yapay zekâ kendi OS'inde",
-    "pattern": "result",
-    "spoken_hook": "Yapay zekâ kendi işletim sisteminde çalışıyor.",
-    "cta": "Geliştirici arkadaşına gönder."
-  },
-  {
-    "tool": "Google",
-    "hook": "Hâlâ yazarak mı arıyorsun?",
-    "pattern": "question",
-    "spoken_hook": "Google'da hâlâ yazarak mı arıyorsun?",
-    "cta": "Kaydet, sonra adımlara bakarsın."
-  },
-  {
-    "tool": "Google Gemini",
-    "hook": "Hızlı ama SMS okuyamıyor",
-    "pattern": "contrast",
-    "spoken_hook": "Mesajlardaki yapay zekâ hızlı, ama bir şeyi yapamıyor.",
-    "cta": "Kaydet, lazım olur."
-  },
-  {
-    "tool": "Nobody Knows My App",
-    "hook": "Uygulamanı ajanlar okuyor",
-    "pattern": "curiosity",
-    "spoken_hook": "Ajanlar uygulamanı okuyup sana fikir getiriyor.",
-    "cta": "Yorumlara yaz: hangi uygulamanın reklamını yaptırırdın?"
-  },
-  {
     "tool": "Nobody Knows My App",
     "hook": "Tanıtım videosu vakit yiyor",
     "pattern": "pain",
@@ -68,5 +26,47 @@
     "pattern": "contrast",
     "spoken_hook": "Bu alarm, squat yapmadan susmuyor.",
     "cta": "Ofisteki arkadaşına gönder."
+  },
+  {
+    "tool": "Google",
+    "hook": "Aramayı yapay zekâyla yap",
+    "pattern": "contrast",
+    "spoken_hook": "Aramayı yapay zekâyla yapmak istiyorsan, bak.",
+    "cta": "Kaydet, lazım olunca bakarsın."
+  },
+  {
+    "tool": "Hope You Come",
+    "hook": "Kim geliyor, kim gelmiyor?",
+    "pattern": "pain",
+    "spoken_hook": "Davete kimin geleceğini hâlâ tek tek mi soruyorsun?",
+    "cta": "Yorumlara yaz: hangi davet için kullanırdın?"
+  },
+  {
+    "tool": "Hope You Come",
+    "hook": "Davetiye bir dakikada hazır",
+    "pattern": "result",
+    "spoken_hook": "Davetiyen, isim, tarih ve yerle bir dakikada hazır.",
+    "cta": "Doğum günü planlayan arkadaşına gönder."
+  },
+  {
+    "tool": "Human+",
+    "hook": "Prova artık karşılıklı konuşuyor",
+    "pattern": "contrast",
+    "spoken_hook": "Satış provası artık sana cevap veriyor.",
+    "cta": "Satış ekibine gönder."
+  },
+  {
+    "tool": "Human+",
+    "hook": "Soğuk aramadan randevu alır mı?",
+    "pattern": "question",
+    "spoken_hook": "Ekibin soğuk aramadan randevu alır mı?",
+    "cta": "Satış ekibine gönder."
+  },
+  {
+    "tool": "Google Gemini",
+    "hook": "Bu görsel yapay zekâ mı?",
+    "pattern": "question",
+    "spoken_hook": "Bu görsel yapay zekâ mı, nasıl anlarsın?",
+    "cta": "Kaydet, şüpheli içerikte lazım olur."
   }
 ]

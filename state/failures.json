@@ -4367,5 +4367,87 @@
   "outcome": "approved",
   "categories": [],
   "detail": ""
+ },
+ {
+  "date": "2026-12-02",
+  "stage": "reel",
+  "kind": "guide",
+  "item": "Google",
+  "rendered": true,
+  "host": "support.google.com",
+  "outcome": "failed",
+  "categories": [
+   "no_proof",
+   "facts"
+  ],
+  "detail": "Kanıt görseli yalnızca İngilizce bir tanıtım penceresi (\"Get the full AI Mode experience with the Google app\", Continue düğmesi). Yazma, sesle sorma, görsel/dosya ekleme ya da takip sorusunu göstermiyor. 'Ana ekranda dokunup açıyorsun' sözünü de kanıtlamıyor, çünkü ana ekran görünmüyor. Aynı görsel "
+ },
+ {
+  "date": "2026-12-02",
+  "stage": "reel",
+  "kind": "guide",
+  "item": "-",
+  "rendered": false,
+  "host": "",
+  "outcome": "failed",
+  "categories": [
+   "off_concept"
+  ],
+  "detail": "them.    [gate] script 2 refused before voicing: the headline 'Galerin cümleni anlıyor' promises something no picture shows. Write the headline and spoken hook about what picture 0 shows (0: Google Photos Magic Eraser on a phone, showing a dog photo with a selected object being erased and an Erase b"
+ },
+ {
+  "date": "2026-12-02",
+  "stage": "news",
+  "kind": "guide_carousel",
+  "item": "Characteristics in ChatGPT Adjust ChatGPT characteristics to personalize response warmth, enthusiasm, formatti",
+  "rendered": true,
+  "host": "help.openai.com",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-12-02",
+  "stage": "news",
+  "kind": "news",
+  "item": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+  "rendered": true,
+  "host": "allenai.org",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-12-02",
+  "stage": "reel",
+  "kind": "tool",
+  "item": "Hope You Come",
+  "rendered": true,
+  "host": "hopeyoucome.com",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-12-02",
+  "stage": "reel",
+  "kind": "tool",
+  "item": "Human+",
+  "rendered": true,
+  "host": "gethumanplus.ai",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-12-02",
+  "stage": "reel",
+  "kind": "guide",
+  "item": "Google Gemini",
+  "rendered": true,
+  "host": "support.google.com",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
  }
 ]
