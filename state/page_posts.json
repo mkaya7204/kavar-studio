@@ -681,5 +681,10 @@
   "title": "How FLUX holds a garment's detail: announcing TEXTUR 1 with Graswald AI",
   "date": "2026-12-02T11:00:00+00:00",
   "summary": "TEXTUR 1 is Graswald AI's product for on-model fashion imagery, powered by FLUX 3 Image."
+ },
+ "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography": {
+  "title": "Joint statement on transition to post-quantum cryptography",
+  "date": "2026-12-02T00:00:00+00:00",
+  "summary": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems."
  }
 }
