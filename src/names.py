@@ -64,7 +64,7 @@ def foreign_words(text: str, known: dict[str, str] | None = None) -> list[str]:
 
 # spoken forms that are also ordinary Turkish words ("kod yaz", "oto", "slayt"): never a wrong spelling of a name
 TURKISH_WORDS = {"bay", "dek", "eposta", "fil", "ked", "kod", "kraft", "lama", "mit", "nora", "oto", "parametrik",
-                 "slayt", "stela", "veb", "vit", "yor", "zum", "mek", "plas", "sora", "meta", "siri", "grok"}
+                 "slayt", "stela", "veb", "vit", "yor", "zum", "mek", "plas", "sora", "meta", "siri", "grok", "tek"}
 
 
 def _spoken_forms(lex: dict[str, str]) -> dict[str, str]:
