@@ -4462,5 +4462,75 @@
    "off_concept"
   ],
   "detail": "' screenshots 0, users' reports 0 [article] 'networkidle' not reached; continuing    [pictures] no usable picture on the company's page: trying the next source (D-93)    [pictures] App Store: no app named like ['OpenAI', 'OpenAI']    [pictures] own capture of https://chatgpt.com/features/: 0 screens"
+ },
+ {
+  "date": "2026-12-03",
+  "stage": "reel",
+  "kind": "guide",
+  "item": "Google Photos",
+  "rendered": true,
+  "host": "blog.google",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-12-03",
+  "stage": "news",
+  "kind": "guide_carousel",
+  "item": "Create polished videos out of your everyday clips in Google Photos.",
+  "rendered": true,
+  "host": "blog.google",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-12-03",
+  "stage": "news",
+  "kind": "news",
+  "item": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+  "rendered": true,
+  "host": "huggingface.co",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-12-03",
+  "stage": "reel",
+  "kind": "tool",
+  "item": "mobile-agent-testers",
+  "rendered": true,
+  "host": "github.com",
+  "outcome": "failed",
+  "categories": [
+   "no_proof",
+   "cut_text",
+   "price"
+  ],
+  "detail": "13.3 s karesindeki README paneli \"GitHub's free runners\" yazıyor: ücretsiz/free ifadesi ekranda, sayfa politikasına aykırı. Bu görsel kullanılmamalı.; 13.3 s panelinin üstündeki metin kesik (\"parallel, on GitHub's free runners...\" cümlesi ortadan başlıyor) ve panel çoğunlukla etiket (topic) listesi;"
+ },
+ {
+  "date": "2026-12-03",
+  "stage": "reel",
+  "kind": "tool",
+  "item": "athletedata MCP",
+  "rendered": true,
+  "host": "athletedata.health",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-12-03",
+  "stage": "reel",
+  "kind": "tool",
+  "item": "Aera",
+  "rendered": true,
+  "host": "getaera.app",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
  }
 ]

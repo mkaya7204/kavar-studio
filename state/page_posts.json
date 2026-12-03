@@ -686,5 +686,15 @@
   "title": "Joint statement on transition to post-quantum cryptography",
   "date": "2026-12-02T00:00:00+00:00",
   "summary": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems."
+ },
+ "https://www.minimax.io/blog/m4": {
+  "title": "MiniMax M4: The Intelligence Frontier Under Compute Constraints",
+  "date": "2026-12-04T12:00:00+00:00",
+  "summary": "Allow us to introduce MiniMax M4. Natively multimodal with 2.74 trillion total parameters, 66 billion active parameters per token, and a 1-million-token context window, it is the most intelligent model we have ever trained."
+ },
+ "https://bfl.ai/blog/flux-3-1": {
+  "title": "Introducing FLUX 3.1 Image",
+  "date": "2026-12-03T00:00:00+00:00",
+  "summary": "FLUX 3.1 Image is the fastest frontier image model in the world."
  }
 }

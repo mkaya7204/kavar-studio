@@ -2521,5 +2521,57 @@
     "duration_sec": 22.1,
     "words": 37,
     "status": "produced"
+  },
+  {
+    "id": "2026-12-03_google-photos",
+    "date": "2026-12-03",
+    "kind": "guide",
+    "tool": "Google Photos",
+    "hook_pattern": "result",
+    "headline": "Videonun havasını şablonla seç",
+    "spoken_hook": "Videonun havasını hazır şablonla seçebilirsin.",
+    "cta": "Kaydet, klipler birikince lazım olur.",
+    "duration_sec": 21.4,
+    "words": 36,
+    "status": "produced"
+  },
+  {
+    "id": "2026-12-03_mobile-agent-testers",
+    "date": "2026-12-03",
+    "kind": "tool",
+    "tool": "mobile-agent-testers",
+    "hook_pattern": "number",
+    "headline": "20 telefonda aynı anda test",
+    "spoken_hook": "Uygulaman aynı anda yirmi telefonda test edilebiliyor.",
+    "cta": "Mobil uygulama geliştiren arkadaşına gönder.",
+    "duration_sec": 26.7,
+    "words": 43,
+    "status": "rejected: 13.3 s karesindeki README paneli \"GitHub's free runners\" yazıyor: ücretsiz/free ifadesi ekranda, sayfa politikasına aykırı. Bu görsel kullanılmamalı.; 13.3 s panelinin üstündeki metin kesik (\"parallel, on GitHub's free runners...\" cümlesi ortadan başlıyor) ve panel çoğunlukla etiket (topic) listesi; okunaksız/kesik görsel.; Kanıt görseli yerine daha iyisi: 20 telefon ızgarası ya da 'What the demo run finds' / rapor ekranı gibi fiyat ve 'free' içermeyen bir bölüm kullanılmalı."
+  },
+  {
+    "id": "2026-12-03_athletedata-mcp",
+    "date": "2026-12-03",
+    "kind": "tool",
+    "tool": "athletedata MCP",
+    "hook_pattern": "result",
+    "headline": "Uykun kısaysa koşu hafifliyor",
+    "spoken_hook": "Uykun kısaysa planındaki koşu kendiliğinden hafifliyor.",
+    "cta": "Maraton hazırlığındaki arkadaşına gönder.",
+    "duration_sec": 24.5,
+    "words": 41,
+    "status": "produced"
+  },
+  {
+    "id": "2026-12-03_aera",
+    "date": "2026-12-03",
+    "kind": "tool",
+    "tool": "Aera",
+    "hook_pattern": "curiosity",
+    "headline": "Yönetici de yapay zekâ",
+    "spoken_hook": "Ekibini kuran yönetici bir yapay zekâ.",
+    "cta": "Kendi işini kuranlara gönder.",
+    "duration_sec": 10.5,
+    "words": 18,
+    "status": "produced"
   }
 ]

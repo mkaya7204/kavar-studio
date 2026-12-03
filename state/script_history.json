@@ -1,72 +1,72 @@
 [
   {
-    "tool": "Nobody Knows My App",
-    "hook": "Tanıtım videosu vakit yiyor",
+    "tool": "Eevi",
+    "hook": "Hatanı kimse düzeltmiyor",
     "pattern": "pain",
-    "spoken_hook": "Uygulaman için video yapmak koca bir iş.",
-    "cta": "Yorumlara yaz: hangi videoyu isterdin?"
+    "spoken_hook": "Konuşurken yaptığın hatayı kimse düzeltmiyor, değil mi?",
+    "cta": "Kaydet, dil çalışırken lazım olur."
   },
   {
-    "tool": "Amazon Quick",
-    "hook": "Satış tahmini hâlâ elle mi?",
-    "pattern": "question",
-    "spoken_hook": "Satış tahminini hâlâ elle mi hazırlıyorsun?",
-    "cta": "Kaydet, sonra dönersin."
+    "tool": "Dark Studio",
+    "hook": "10:39 çekim, 2:21 taslak",
+    "pattern": "number",
+    "spoken_hook": "On dakikalık ham çekimden iki dakikalık taslak çıkıyor.",
+    "cta": "Yorumlara yaz: hangi videoyu kurdururdun?"
   },
   {
-    "tool": "Amazon Quick",
-    "hook": "Sohbet dokümana dönüşüyor",
+    "tool": "Dark Studio",
+    "hook": "Timeline açmadan video kurgusu",
+    "pattern": "contrast",
+    "spoken_hook": "Video kurgusu için timeline açman gerekmiyor.",
+    "cta": "Yorumlara yaz: hangi çekimi ona verirdin?"
+  },
+  {
+    "tool": "poki",
+    "hook": "Sepeti senin yerine dolduruyor",
     "pattern": "result",
-    "spoken_hook": "Sohbetin, uygulama değiştirmeden dokümana dönüşüyor.",
-    "cta": "Yorumlara yaz: hangi işi devrederdin?"
+    "spoken_hook": "iPhone'unda sepeti senin yerine dolduran bir ajan var.",
+    "cta": "Kaydet, iPhone ajanı arayınca lazım olur."
   },
   {
-    "tool": "DeskFit",
-    "hook": "Alarm squat yapmadan susmuyor",
-    "pattern": "contrast",
-    "spoken_hook": "Bu alarm, squat yapmadan susmuyor.",
-    "cta": "Ofisteki arkadaşına gönder."
+    "tool": "poki",
+    "hook": "iPhone'una dokunan bir ajan",
+    "pattern": "curiosity",
+    "spoken_hook": "iPhone'una dokunan, yazan, kaydıran bir ajan var.",
+    "cta": "Yorumlara yaz: ona hangi işi verirdin?"
   },
   {
-    "tool": "Google",
-    "hook": "Aramayı yapay zekâyla yap",
-    "pattern": "contrast",
-    "spoken_hook": "Aramayı yapay zekâyla yapmak istiyorsan, bak.",
-    "cta": "Kaydet, lazım olunca bakarsın."
+    "tool": "mobile-agent-testers",
+    "hook": "20 telefonda aynı anda test",
+    "pattern": "number",
+    "spoken_hook": "Uygulaman aynı anda yirmi telefonda test edilebiliyor.",
+    "cta": "Mobil uygulama geliştiren arkadaşına gönder."
   },
   {
-    "tool": "Hope You Come",
-    "hook": "Kim geliyor, kim gelmiyor?",
-    "pattern": "pain",
-    "spoken_hook": "Davete kimin geleceğini hâlâ tek tek mi soruyorsun?",
-    "cta": "Yorumlara yaz: hangi davet için kullanırdın?"
-  },
-  {
-    "tool": "Hope You Come",
-    "hook": "Davetiye bir dakikada hazır",
+    "tool": "athletedata MCP",
+    "hook": "Uykun kısaysa koşu hafifliyor",
     "pattern": "result",
-    "spoken_hook": "Davetiyen, isim, tarih ve yerle bir dakikada hazır.",
-    "cta": "Doğum günü planlayan arkadaşına gönder."
+    "spoken_hook": "Uykun kısaysa planındaki koşu kendiliğinden hafifliyor.",
+    "cta": "Maraton hazırlığındaki arkadaşına gönder."
   },
   {
-    "tool": "Human+",
-    "hook": "Prova artık karşılıklı konuşuyor",
-    "pattern": "contrast",
-    "spoken_hook": "Satış provası artık sana cevap veriyor.",
-    "cta": "Satış ekibine gönder."
-  },
-  {
-    "tool": "Human+",
-    "hook": "Soğuk aramadan randevu alır mı?",
+    "tool": "Backdrop",
+    "hook": "Ekibin sorulara yetişiyor mu?",
     "pattern": "question",
-    "spoken_hook": "Ekibin soğuk aramadan randevu alır mı?",
-    "cta": "Satış ekibine gönder."
+    "spoken_hook": "Ekibin gelen sorulara hâlâ elle mi yetişiyor?",
+    "cta": "Ekibine gönder."
   },
   {
-    "tool": "Google Gemini",
-    "hook": "Bu görsel yapay zekâ mı?",
-    "pattern": "question",
-    "spoken_hook": "Bu görsel yapay zekâ mı, nasıl anlarsın?",
-    "cta": "Kaydet, şüpheli içerikte lazım olur."
+    "tool": "Backdrop",
+    "hook": "Ekipte bir çalışan yapay zekâ",
+    "pattern": "curiosity",
+    "spoken_hook": "Ekibindeki yeni çalışan aslında yapay zekâ olabilir.",
+    "cta": "Kaydet, lazım olur."
+  },
+  {
+    "tool": "Aera",
+    "hook": "Yönetici de yapay zekâ",
+    "pattern": "curiosity",
+    "spoken_hook": "Ekibini kuran yönetici bir yapay zekâ.",
+    "cta": "Kendi işini kuranlara gönder."
   }
 ]
