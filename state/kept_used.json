@@ -9,7 +9,8 @@
   "2026-11-24_chat-with-work",
   "2026-11-27_onset",
   "2026-11-29_support-google-com",
-  "2026-11-29_gamma"
+  "2026-11-29_gamma",
+  "2026-11-29_minimax-h3-ref2va-revamped"
  ],
  "tools": [
   "figma",
@@ -21,6 +22,7 @@
   "chat-with-work",
   "onset",
   "support-google-com",
-  "gamma"
+  "gamma",
+  "minimax-h3-ref2va-revamped"
  ]
 }

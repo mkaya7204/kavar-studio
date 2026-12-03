@@ -2902,3 +2902,17 @@
 {"at": "2026-12-02T00:44:52", "stage": "hook_judge", "seconds": 8.7, "turns": 2, "tokens": 13035, "output_tokens": 923, "cost_usd": 0.0479, "ok": true, "test": false}
 {"at": "2026-12-02T00:46:44", "stage": "editor", "seconds": 11.7, "turns": 5, "tokens": 44730, "output_tokens": 1431, "cost_usd": 0.0861, "ok": true, "test": false}
 {"at": "2026-12-02T00:46:48", "stage": "pronunciation", "seconds": 3.1, "turns": 2, "tokens": 11599, "output_tokens": 196, "cost_usd": 0.0371, "ok": true, "test": false}
+{"at": "2026-12-03T05:15:35", "stage": "ask/carousel_writer", "seconds": 0.7, "turns": 1, "tokens": 0, "output_tokens": 0, "cost_usd": 0.0, "ok": false, "test": false}
+{"at": "2026-12-03T05:17:15", "stage": "picture_check", "seconds": 0.4, "turns": 1, "tokens": 0, "output_tokens": 0, "cost_usd": 0.0, "ok": false, "test": false}
+{"at": "2026-12-03T05:17:17", "stage": "ask/carousel_writer", "seconds": 0.3, "turns": 1, "tokens": 0, "output_tokens": 0, "cost_usd": 0.0, "ok": false, "test": false}
+{"at": "2026-12-03T05:17:22", "stage": "picture_check", "seconds": 0.3, "turns": 1, "tokens": 0, "output_tokens": 0, "cost_usd": 0.0, "ok": false, "test": false}
+{"at": "2026-12-03T05:17:24", "stage": "ask/carousel_writer", "seconds": 0.3, "turns": 1, "tokens": 0, "output_tokens": 0, "cost_usd": 0.0, "ok": false, "test": false}
+{"at": "2026-12-03T05:17:28", "stage": "guide_user_screens", "seconds": 0.3, "turns": 1, "tokens": 0, "output_tokens": 0, "cost_usd": 0.0, "ok": false, "test": false}
+{"at": "2026-12-03T05:17:29", "stage": "tool_experiences", "seconds": 0.3, "turns": 1, "tokens": 0, "output_tokens": 0, "cost_usd": 0.0, "ok": false, "test": false}
+{"at": "2026-12-03T05:17:54", "stage": "guide_user_screens", "seconds": 0.4, "turns": 1, "tokens": 0, "output_tokens": 0, "cost_usd": 0.0, "ok": false, "test": false}
+{"at": "2026-12-03T05:17:55", "stage": "tool_experiences", "seconds": 0.3, "turns": 1, "tokens": 0, "output_tokens": 0, "cost_usd": 0.0, "ok": false, "test": false}
+{"at": "2026-12-03T05:18:12", "stage": "ask/carousel_writer", "seconds": 0.4, "turns": 1, "tokens": 0, "output_tokens": 0, "cost_usd": 0.0, "ok": false, "test": false}
+{"at": "2026-12-03T05:18:33", "stage": "ask/carousel_writer", "seconds": 0.5, "turns": 1, "tokens": 0, "output_tokens": 0, "cost_usd": 0.0, "ok": false, "test": false}
+{"at": "2026-12-03T05:18:34", "stage": "ask/carousel_writer", "seconds": 0.3, "turns": 1, "tokens": 0, "output_tokens": 0, "cost_usd": 0.0, "ok": false, "test": false}
+{"at": "2026-12-03T05:18:37", "stage": "pronunciation", "seconds": 0.3, "turns": 1, "tokens": 0, "output_tokens": 0, "cost_usd": 0.0, "ok": false, "test": false}
+{"at": "2026-12-03T05:18:38", "stage": "pronunciation", "seconds": 0.3, "turns": 1, "tokens": 0, "output_tokens": 0, "cost_usd": 0.0, "ok": false, "test": false}

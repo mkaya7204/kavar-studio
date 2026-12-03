@@ -4449,5 +4449,18 @@
   "outcome": "approved",
   "categories": [],
   "detail": ""
+ },
+ {
+  "date": "2026-12-03",
+  "stage": "reel",
+  "kind": "guide",
+  "item": "-",
+  "rendered": false,
+  "host": "",
+  "outcome": "failed",
+  "categories": [
+   "off_concept"
+  ],
+  "detail": "' screenshots 0, users' reports 0 [article] 'networkidle' not reached; continuing    [pictures] no usable picture on the company's page: trying the next source (D-93)    [pictures] App Store: no app named like ['OpenAI', 'OpenAI']    [pictures] own capture of https://chatgpt.com/features/: 0 screens"
  }
 ]

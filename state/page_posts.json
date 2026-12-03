@@ -676,5 +676,10 @@
   "title": "MiniMax M3: Frontier Coding, 1M Context, Native Multimodality — All in One Model",
   "date": "2026-05-31T17:31:18+00:00",
   "summary": "M3 reaches frontier capability on coding and agentic tasks, introduces the brand-new MSA (MiniMax Sparse Attention) supporting up to 1M context, and is a natively multimodal model. It is the only domestic model combining all three Frontier essentials and will be the only open-source one in this class."
+ },
+ "https://bfl.ai/blog/textur1-graswald": {
+  "title": "How FLUX holds a garment's detail: announcing TEXTUR 1 with Graswald AI",
+  "date": "2026-12-02T11:00:00+00:00",
+  "summary": "TEXTUR 1 is Graswald AI's product for on-model fashion imagery, powered by FLUX 3 Image."
  }
 }
