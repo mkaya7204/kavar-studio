@@ -295,8 +295,12 @@ steps it doesn't state. If the page gives no steps, explain the modes / uses it 
 
 
 def _user_message(article: dict) -> str:
-    figs = "\n".join(f"  figure {f['n']}: {f['size'][0]}x{f['size'][1]}, alt: {f['alt'] or '-'}, "
-                     f"caption: {f['caption'] or '-'}" for f in article["figures"]) or "  none"
+    def size(f: dict) -> str:  # 11-30: picture-chain figures came without "size" and crashed the writer
+        s = f.get("size") or ()
+        return f"{s[0]}x{s[1]}" if len(s) == 2 else "size unknown"
+
+    figs = "\n".join(f"  figure {f['n']}: {size(f)}, alt: {f.get('alt') or '-'}, "
+                     f"caption: {f.get('caption') or '-'}" for f in article["figures"]) or "  none"
     page = ("The article's headline area (\"page\") is NOT available: its screenshot shows nothing. Use no "
             "\"page\" visual on slides or story frames.\n" if article.get("page_blank") else "")
     return (f"Source: {article['publisher']} ({article['domain']}), published {article['published'] or 'unknown'}\n"
