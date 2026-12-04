@@ -3224,3 +3224,4 @@
 {"at": "2026-12-04T07:25:23", "stage": "editor", "seconds": 12.8, "turns": 5, "tokens": 44033, "output_tokens": 1610, "cost_usd": 0.0849, "ok": true, "test": false}
 {"at": "2026-12-04T07:25:25", "stage": "pronunciation", "seconds": 1.5, "turns": 2, "tokens": 11544, "output_tokens": 73, "cost_usd": 0.0466, "ok": true, "test": false}
 {"at": "2026-12-04T07:27:22", "stage": "learning", "seconds": 1.7, "turns": 2, "tokens": 20043, "output_tokens": 149, "cost_usd": 0.0704, "ok": true, "test": false}
+{"at": "2026-12-04T22:57:06", "stage": "pronunciation", "seconds": 1.2, "turns": 2, "tokens": 11356, "output_tokens": 71, "cost_usd": 0.0458, "ok": true, "test": false}
