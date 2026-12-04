@@ -11,7 +11,8 @@
   "2026-11-29_support-google-com",
   "2026-11-29_gamma",
   "2026-11-29_minimax-h3-ref2va-revamped",
-  "2026-12-04_openai"
+  "2026-12-04_openai",
+  "2026-12-04_otari-by-mozilla-ai"
  ],
  "tools": [
   "figma",
@@ -25,6 +26,7 @@
   "support-google-com",
   "gamma",
   "minimax-h3-ref2va-revamped",
-  "openai"
+  "openai",
+  "otari-by-mozilla-ai"
  ]
 }
