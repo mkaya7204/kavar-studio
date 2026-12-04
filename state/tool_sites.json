@@ -888,5 +888,15 @@
   "url": "https://getaera.app/",
   "description": "Aera takes ongoing work off your plate. Describe the job once, and a Manager builds the team and the schedule, works in the accounts you already use and reports back.",
   "date": "2026-12-03"
+ },
+ "voxfusioncommandmode": {
+  "url": "",
+  "description": null,
+  "date": "2026-12-04"
+ },
+ "altasec": {
+  "url": "https://alta-sec.com/",
+  "description": "AltaSec proves your chat and voice AI agents are ready before launch, catches failures before customers feel them, and keeps every market sounding like you.",
+  "date": "2026-12-04"
  }
 }

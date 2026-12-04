@@ -2573,5 +2573,57 @@
     "duration_sec": 10.5,
     "words": 18,
     "status": "produced"
+  },
+  {
+    "id": "2026-12-04_suno",
+    "date": "2026-12-04",
+    "kind": "guide",
+    "tool": "Suno",
+    "hook_pattern": "contrast",
+    "headline": "Dinleme, şarkıyı sen düzenle",
+    "spoken_hook": "Şarkıyı sadece dinlemek zorunda değilsin.",
+    "cta": "Kaydet, tatil şarkısı yaparken lazım olur.",
+    "duration_sec": 21.4,
+    "words": 33,
+    "status": "rejected: Kanıt görseli vaadi kanıtlamıyor: ekranda Auto Split / Advanced Split / Extract (enstrüman ayırma) paneli var. Kaynak makale tatil klasiklerinin remiksini anlatıyor, enstrüman ayırmadan söz etmiyor. Görsel 'şarkıyı sen düzenle' ve 'Uzat, kes, tersine çevir' ile eşleşmiyor. Daha iyisi: Suno'nun remiks / Create ekranı ya da blog sayfasındaki klasik listesi.; Görselin yanlış özelliği gösterdiği hâlde 40'tan fazla tatil klasiği ve 'tarz, söz' kartlarında aynı panel tekrar kullanılıyor. Her kartın yeni ve konuyla ilgili bir şey göstermesi gerekir.; Kapak vaadi 'Dinleme, şarkıyı sen düzenle' belirsiz. Ekranda stem ayırma görünüyor, makaledeki tatil klasiklerini remikslemek görünmüyor. Konu, kapakta hiç anlaşılmıyor."
+  },
+  {
+    "id": "2026-12-04_gamma",
+    "date": "2026-12-04",
+    "kind": "guide",
+    "tool": "Gamma",
+    "hook_pattern": "pain",
+    "headline": "Sunuma nereden başlayacaksın?",
+    "spoken_hook": "Sunuma nereden başlayacağını bilmiyor musun?",
+    "cta": "Kaydet, sunum haftasında lazım olur.",
+    "duration_sec": 22.4,
+    "words": 36,
+    "status": "rejected: Kanıt görseli kesik: 'Create with AI' başlığı üstten, soldaki üçüncü kart soldan kırpılmış; fare imleci 'Import file or URL' yazısını kapatıyor. Kesik kartlı yakalama kanıt sayılmaz.; Aynı Generate/Import ekranı 0, 1, 2.5 ve ~12 sn karelerinde tekrar ediyor. Her çekim yeni ve sesle eşleşen bir şey göstermeli.; Nokta 3 ('Sunum, belge ya da web sayfası seç') için hiçbir görsel yok. Kart 03 kutusunun alt yarısı boş ve ölü görünüyor. Kapak sorusu 'Sunuma nereden başlayacaksın?' ve sunum/web sayfası seçimi ekranda gösterilmiyor."
+  },
+  {
+    "id": "2026-12-04_claude",
+    "date": "2026-12-04",
+    "kind": "guide",
+    "tool": "Claude",
+    "hook_pattern": "curiosity",
+    "headline": "Sohbet artık araştırma yapıyor",
+    "spoken_hook": "Sohbet uygulaman senin yerine araştırma yapabiliyor, biliyor muydun?",
+    "cta": "Kaydet, lazım olacak.",
+    "duration_sec": 23.9,
+    "words": 37,
+    "status": "rejected: 5. saniyede 01 kartı boş cam kutu: sesteki 'sol altındaki artıya bas' adımını gösteren hiçbir şey yok, yalnızca 'CLAUDE'DA WEB' etiketi var. Sonraki kare de boş değil ama giriş geçişinde yarım kesik metin görünüyor (11.9 s: 'stemle aramayı / ste' kesik).; Kanıt görseli Claude'un kendi sitesinden/yardım sayfasından değil, App Store sayfasından (etiket: apps.apple.com) bir tanıtım ekranı. Web search düğmesini, artı menüsünü veya kaynak bağlantılarını göstermiyor; yalnızca Miami restoran cevabı ve harita var. Anlatılan adımları ve 'kaynak bağlantıları' iddiasını kanıtlamıyor. Daha iyisi: yardım makalesindeki artı menüsü / Web search seçimi ya da atıflı cevap ekranı.; 'Kaynak' kartı (son sahne) kaynak bağlantısı göstermiyor; harita kartı kaynak değil, cevap kartı. 'Cevaptaki kaynak bağlantıları' iddiası görselle desteklenmiyor."
+  },
+  {
+    "id": "2026-12-04_google",
+    "date": "2026-12-04",
+    "kind": "guide",
+    "tool": "Google",
+    "hook_pattern": "question",
+    "headline": "Belgeni dinleyebilir misin?",
+    "spoken_hook": "Yüklediğin belgeyi dinleyebileceğini biliyor muydun?",
+    "cta": "Yorumlara yaz: hangi kaynağı dinletirdin?",
+    "duration_sec": 24.6,
+    "words": 35,
+    "status": "produced"
   }
 ]

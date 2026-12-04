@@ -1,40 +1,5 @@
 [
  {
-  "day": "2026-11-20",
-  "time": "07:30",
-  "kind": "reel",
-  "title": "Opera",
-  "brand": ""
- },
- {
-  "day": "2026-11-20",
-  "time": "11:45",
-  "kind": "reel",
-  "title": "Impractical",
-  "brand": ""
- },
- {
-  "day": "2026-11-20",
-  "time": "12:30",
-  "kind": "carousel",
-  "title": "Introducing Gemini 4 Neon",
-  "brand": "google"
- },
- {
-  "day": "2026-11-20",
-  "time": "18:00",
-  "kind": "carousel",
-  "title": "The Gemini app is now available on lower-memory Android devices.",
-  "brand": "google"
- },
- {
-  "day": "2026-11-20",
-  "time": "20:30",
-  "kind": "reel",
-  "title": "HeyGen Avatar 6",
-  "brand": ""
- },
- {
   "day": "2026-11-21",
   "time": "07:30",
   "kind": "reel",
@@ -453,5 +418,26 @@
   "kind": "reel",
   "title": "athletedata MCP",
   "brand": ""
+ },
+ {
+  "day": "2026-12-05",
+  "time": "12:30",
+  "kind": "carousel",
+  "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+  "brand": "microsoft"
+ },
+ {
+  "day": "2026-12-05",
+  "time": "18:00",
+  "kind": "carousel",
+  "title": "ChatGPT for PowerPoint Use ChatGPT in PowerPoint to create, edit, understand, and polish presentations.",
+  "brand": "openai"
+ },
+ {
+  "day": "2026-12-05",
+  "time": "20:30",
+  "kind": "reel",
+  "title": "Google",
+  "brand": "google"
  }
 ]

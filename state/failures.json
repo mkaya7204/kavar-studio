@@ -4532,5 +4532,110 @@
   "outcome": "approved",
   "categories": [],
   "detail": ""
+ },
+ {
+  "date": "2026-12-04",
+  "stage": "reel",
+  "kind": "guide",
+  "item": "Suno",
+  "rendered": true,
+  "host": "suno.com",
+  "outcome": "failed",
+  "categories": [
+   "no_proof"
+  ],
+  "detail": "Kanıt görseli vaadi kanıtlamıyor: ekranda Auto Split / Advanced Split / Extract (enstrüman ayırma) paneli var. Kaynak makale tatil klasiklerinin remiksini anlatıyor, enstrüman ayırmadan söz etmiyor. Görsel 'şarkıyı sen düzenle' ve 'Uzat, kes, tersine çevir' ile eşleşmiyor. Daha iyisi: Suno'nun remik"
+ },
+ {
+  "date": "2026-12-04",
+  "stage": "reel",
+  "kind": "guide",
+  "item": "Gamma",
+  "rendered": true,
+  "host": "help.gamma.app",
+  "outcome": "failed",
+  "categories": [
+   "no_proof",
+   "cut_text",
+   "facts"
+  ],
+  "detail": "Kanıt görseli kesik: 'Create with AI' başlığı üstten, soldaki üçüncü kart soldan kırpılmış; fare imleci 'Import file or URL' yazısını kapatıyor. Kesik kartlı yakalama kanıt sayılmaz.; Aynı Generate/Import ekranı 0, 1, 2.5 ve ~12 sn karelerinde tekrar ediyor. Her çekim yeni ve sesle eşleşen bir şey g"
+ },
+ {
+  "date": "2026-12-04",
+  "stage": "news",
+  "kind": "guide_carousel",
+  "item": "ChatGPT for PowerPoint Use ChatGPT in PowerPoint to create, edit, understand, and polish presentations.",
+  "rendered": true,
+  "host": "help.openai.com",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-12-04",
+  "stage": "news",
+  "kind": "news",
+  "item": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+  "rendered": true,
+  "host": "huggingface.co",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-12-04",
+  "stage": "reel",
+  "kind": "tool",
+  "item": "-",
+  "rendered": false,
+  "host": "",
+  "outcome": "failed",
+  "categories": [
+   "no_proof",
+   "off_concept",
+   "facts",
+   "price"
+  ],
+  "detail": "ar daha belirsiz, ya da başlıkla seslendirme uyuşmuyor ya da özne belirsiz.    [gate] script 2 refused before voicing: 'Dil kalitesine puan veriyor' is not in the source: remove it or use the source's own words ✖ [3/5] Writing script for AltaSec failed after 89.7s: the script still promises what the"
+ },
+ {
+  "date": "2026-12-04",
+  "stage": "reel",
+  "kind": "guide",
+  "item": "Claude",
+  "rendered": true,
+  "host": "support.claude.com",
+  "outcome": "failed",
+  "categories": [
+   "no_proof",
+   "cut_text",
+   "facts"
+  ],
+  "detail": "5. saniyede 01 kartı boş cam kutu: sesteki 'sol altındaki artıya bas' adımını gösteren hiçbir şey yok, yalnızca 'CLAUDE'DA WEB' etiketi var. Sonraki kare de boş değil ama giriş geçişinde yarım kesik metin görünüyor (11.9 s: 'stemle aramayı / ste' kesik).; Kanıt görseli Claude'un kendi sitesinden/yar"
+ },
+ {
+  "date": "2026-12-04",
+  "stage": "reel",
+  "kind": "guide",
+  "item": "-",
+  "rendered": false,
+  "host": "",
+  "outcome": "failed",
+  "categories": [
+   "off_concept"
+  ],
+  "detail": "refused pictures: store_0.png: header_photo, unreadable; store_1.png: header_photo, money '$45, $65', unreadable; store_2.png: product_ui, unreadable; store_3.png: product_ui, unreadable    [pictures] own capture of https://gemini.google/overview/: 1 screens    [gate] refused pictures: product_0.png"
+ },
+ {
+  "date": "2026-12-04",
+  "stage": "reel",
+  "kind": "guide",
+  "item": "Google",
+  "rendered": true,
+  "host": "support.google.com",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
  }
 ]

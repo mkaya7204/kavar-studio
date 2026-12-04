@@ -1,47 +1,5 @@
 [
   {
-    "tool": "Eevi",
-    "hook": "Hatanı kimse düzeltmiyor",
-    "pattern": "pain",
-    "spoken_hook": "Konuşurken yaptığın hatayı kimse düzeltmiyor, değil mi?",
-    "cta": "Kaydet, dil çalışırken lazım olur."
-  },
-  {
-    "tool": "Dark Studio",
-    "hook": "10:39 çekim, 2:21 taslak",
-    "pattern": "number",
-    "spoken_hook": "On dakikalık ham çekimden iki dakikalık taslak çıkıyor.",
-    "cta": "Yorumlara yaz: hangi videoyu kurdururdun?"
-  },
-  {
-    "tool": "Dark Studio",
-    "hook": "Timeline açmadan video kurgusu",
-    "pattern": "contrast",
-    "spoken_hook": "Video kurgusu için timeline açman gerekmiyor.",
-    "cta": "Yorumlara yaz: hangi çekimi ona verirdin?"
-  },
-  {
-    "tool": "poki",
-    "hook": "Sepeti senin yerine dolduruyor",
-    "pattern": "result",
-    "spoken_hook": "iPhone'unda sepeti senin yerine dolduran bir ajan var.",
-    "cta": "Kaydet, iPhone ajanı arayınca lazım olur."
-  },
-  {
-    "tool": "poki",
-    "hook": "iPhone'una dokunan bir ajan",
-    "pattern": "curiosity",
-    "spoken_hook": "iPhone'una dokunan, yazan, kaydıran bir ajan var.",
-    "cta": "Yorumlara yaz: ona hangi işi verirdin?"
-  },
-  {
-    "tool": "mobile-agent-testers",
-    "hook": "20 telefonda aynı anda test",
-    "pattern": "number",
-    "spoken_hook": "Uygulaman aynı anda yirmi telefonda test edilebiliyor.",
-    "cta": "Mobil uygulama geliştiren arkadaşına gönder."
-  },
-  {
     "tool": "athletedata MCP",
     "hook": "Uykun kısaysa koşu hafifliyor",
     "pattern": "result",
@@ -68,5 +26,47 @@
     "pattern": "curiosity",
     "spoken_hook": "Ekibini kuran yönetici bir yapay zekâ.",
     "cta": "Kendi işini kuranlara gönder."
+  },
+  {
+    "tool": "Suno",
+    "hook": "Dinleme, şarkıyı sen düzenle",
+    "pattern": "contrast",
+    "spoken_hook": "Şarkıyı sadece dinlemek zorunda değilsin.",
+    "cta": "Kaydet, tatil şarkısı yaparken lazım olur."
+  },
+  {
+    "tool": "Gamma",
+    "hook": "Sunuma nereden başlayacaksın?",
+    "pattern": "pain",
+    "spoken_hook": "Sunuma nereden başlayacağını bilmiyor musun?",
+    "cta": "Kaydet, sunum haftasında lazım olur."
+  },
+  {
+    "tool": "AltaSec",
+    "hook": "Hatayı ilk müşteri fark ediyor",
+    "pattern": "risk",
+    "spoken_hook": "Test etmezsen ajanının hatasını ilk müşteri fark eder.",
+    "cta": "Yorumlara yaz: hangi botun cevabından şüphedesin?"
+  },
+  {
+    "tool": "AltaSec",
+    "hook": "Ajanın cevabı otomatik sınanıyor",
+    "pattern": "result",
+    "spoken_hook": "Yapay zekâ ajanının cevabı müşteriye gitmeden sınanıyor.",
+    "cta": "Yorumlara yaz: hangi botun cevabını sınardın?"
+  },
+  {
+    "tool": "Claude",
+    "hook": "Sohbet artık araştırma yapıyor",
+    "pattern": "curiosity",
+    "spoken_hook": "Sohbet uygulaman senin yerine araştırma yapabiliyor, biliyor muydun?",
+    "cta": "Kaydet, lazım olacak."
+  },
+  {
+    "tool": "Google",
+    "hook": "Belgeni dinleyebilir misin?",
+    "pattern": "question",
+    "spoken_hook": "Yüklediğin belgeyi dinleyebileceğini biliyor muydun?",
+    "cta": "Yorumlara yaz: hangi kaynağı dinletirdin?"
   }
 ]
