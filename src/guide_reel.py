@@ -443,6 +443,14 @@ def _make_from(candidates: list[dict]) -> int:
         if capture["menu"] and script.get("_proof") and script["_proof"] < len(capture["menu"]):
             capture = _frames_from(capture, script.pop("_proof"), TEMP_DIR / "guide_frames")
         script.pop("_proof", None)
+        if chain["step"] == "made":  # #60: each sentence under a picture gets the picture of what it says
+            import made_pictures
+
+            if pics := made_pictures.for_lines(made_pictures.reel_lines(script), WORK / "chain" / "lines", product,
+                                               c.get("summary", "")):
+                made_pictures.place_reel(pics, capture["proof_path"])
+                capture = {**capture, "pictures": pics}
+                print(f"   [pictures] a picture for each sentence: {len(pics)}")
         TEMP_DIR.mkdir(parents=True, exist_ok=True)
         (TEMP_DIR / "script.json").write_text(json.dumps(script, indent=2, ensure_ascii=False), encoding="utf-8")
         (TEMP_DIR / "tool.json").write_text(json.dumps(tool, indent=2, ensure_ascii=False), encoding="utf-8")

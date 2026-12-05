@@ -1006,3 +1006,14 @@ the decisions that are currently locked; this file explains why they exist and h
   probe.yml images=kaggle runs the #52 old-vs-idea-first sheet this way.
 - Not in production yet: first a probe must show the pictures; then production gets one batch per day.
 - Tests: tests/test_kaggle_draw.py (kernel filled and valid, private + GPU, status words, nothing faked without keys).
+
+## #60 made pictures only as the last step, a picture per sentence — 2026-12-05 21:20 TRT (branch rehber-kaynak)
+- The user (12-05): "konuyla o sürede adı geçen birşeyi ... görseller üretip koymalısın", "onay veriyorum"; then
+  "reelde ve carouselde sadece eğer konu bulunupta uygun görsel bulunmadığı zaman bu yöntem devreye girecekti normal
+  sistemi bozma"; after reviewing why D-94 began (posts lost for having no picture): "doğru olan şekilde yap".
+- Built: Cloudflare Workers AI FLUX first in made_pictures.ROUTES (probe 47533414296: 5/5, 3-5 s). Only when the
+  chain found no real picture (guide Reel step "made", tool Reel proof_kind "illustration", carousel article
+  proof_kind "illustration"): the hook, point1 and point2 of a Reel and each news slide with no picture get the
+  picture of what they say (made_pictures.for_lines / reel_lines / place_reel, carousel._slide_pictures). A post with
+  its own pictures is untouched. produce.yml / news-test.yml pass CLOUDFLARE_ACCOUNT_ID / CLOUDFLARE_API_TOKEN.
+- Tests: tests/test_d94_made_pictures.py (#60 part: order, per sentence, a story with its own pictures left alone).

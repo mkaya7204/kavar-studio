@@ -21,7 +21,8 @@ import sys
 import time
 from pathlib import Path
 
-ROUTES = ("flux", "claude", "cpu", "openverse", "sd35", "pollinations")  # the user's order, 11-29
+# the user's order, 11-29; #60 (user 12-05 "onay veriyorum"): Cloudflare first (5/5 in 3-5 s, probe 47533414296)
+ROUTES = ("cloudflare", "flux", "claude", "cpu", "openverse", "sd35", "pollinations")
 # #52 (user 12-04 "başla", after 11-29: "okuyucunun kafasında canlanması için ... gerçek örnekler inceleyip"): one fixed
 # style block at the END of every prompt, so the pictures read as one series (BFL prompting guide: a fixed style tag
 # keeps a series together; hex colours hold the palette) in the carousels' own colours (paper / ink / accent)
@@ -257,3 +258,38 @@ def make(topic: str, folder: Path | str, routes: tuple[str, ...] = ROUTES, conte
         return [{"path": str(out), "route": route, "label": label, "idea": idea.get("idea", "")}]
     print("   [made] no route gave a usable picture")
     return []
+
+
+def for_lines(lines: list[str], folder: Path | str, topic: str = "", context: str = "") -> list[str]:
+    """#60 (user 12-05: "o sürede adı geçen birşeyi ... görseller üretip koymalısın"): one picture per spoken sentence /
+    slide, drawn from that sentence. A sentence with no picture takes the one before it; [] when none was made."""
+    paths: list[str] = []
+    for i, line in enumerate(lines, 1):
+        got = make(line.replace("**", "")[:300], Path(folder) / f"line{i}",
+                   context=f"Topic: {topic}. {context}"[:900])
+        paths.append(got[0]["path"] if got else (paths[-1] if paths else ""))
+    if not any(paths):
+        return []
+    first = next(p for p in paths if p)
+    return [p or first for p in paths]
+
+
+def reel_lines(script: dict) -> list[str]:
+    """What is said while a Reel shows a picture: the hook (proof), point1 (shot1), point2 (shot2)."""
+    points = script.get("key_points") or []
+    return [script.get("hook", "")] + [f"{p.get('title', '')}. {p.get('detail', '')}" for p in points[:2]]
+
+
+def place_reel(pictures: list[str], proof: Path | str) -> None:
+    """The hook's picture as proof, the next ones as shot1 / shot2 next to it (hyperframes_builder reads them there)."""
+    from PIL import Image
+
+    from hyperframes_builder import SHOT_NAMES, _fit_whole, _shot_frame
+
+    proof = Path(proof)
+    _fit_whole(pictures[0]).save(proof)
+    for i, name in enumerate(SHOT_NAMES, 1):
+        with Image.open(pictures[i % len(pictures)]) as img:
+            img = img.convert("RGB")
+            img.thumbnail((960, 1300), Image.LANCZOS)
+            _shot_frame(img, proof.with_name(name))

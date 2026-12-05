@@ -205,6 +205,27 @@ def _picture_chain(item: dict, article: dict, folder: Path, guide: bool = True) 
     return ""
 
 
+def _slide_pictures(script: dict | None, article: dict, folder: Path) -> dict | None:
+    """#60 (user 12-05): in a story whose pictures are made, each news slide with no picture gets the picture of what
+    that slide says ("Temsili görsel" on it), instead of the crow alone."""
+    if not script or article.get("proof_kind") != "illustration":
+        return script
+    import made_pictures
+
+    empty = [s for s in script["slides"] if s.get("role") == "news" and s.get("visual") == "none"]
+    if not empty:
+        return script
+    topic = article.get("title") or article.get("publisher", "")
+    pics = made_pictures.for_lines([f"{s.get('title', '')} {s.get('body', '')}".strip() for s in empty],
+                                   folder / f"slides{len(article['figures'])}", topic, article.get("description", ""))
+    for s, path in zip(empty, pics):
+        n = len(article["figures"]) + 1
+        article["figures"].append(chain_figure(path, n, made_pictures.LABEL))
+        s.update(visual="figure", visual_index=n, visual_quote="")
+    print(f"   [pictures] a picture for each slide: {len(pics)}")
+    return script
+
+
 def produce_news(item: dict) -> Path:
     """News mode: article -> capture -> Claude news carousel -> render."""
     t0 = time.perf_counter()
@@ -258,11 +279,13 @@ def produce_news(item: dict) -> Path:
         script = generate_news(article)
     if script is None:
         raise CaptureError("no Claude source wrote a valid news carousel (news mode has no mock)")
+    script = _slide_pictures(script, article, out / "article")
     print(f"   source={script['source']}, {len(script['slides'])} slides, headline: \"{script['slides'][0]['title']}\"")
     if credit and "caption" in script:  # D-93 step 3: users' screenshots are credited in the caption
         script["caption"] = f"{script['caption'].rstrip()}\n\n{credit}"
     script, result = _render_with_revisions(script, article, out, brand,
-                                            lambda sc, probs: revise_news(sc, probs, article))
+                                            lambda sc, probs: _slide_pictures(revise_news(sc, probs, article), article,
+                                                                              out / "article"))
     mark_used(item["url"], item.get("title", ""))
     return _finish_run(out, script, result, brand, article["publisher"] + ": " + item["title"], t0)
 

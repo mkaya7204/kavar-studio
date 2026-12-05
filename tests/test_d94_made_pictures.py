@@ -10,7 +10,8 @@ ROOT = Path(__file__).resolve().parent.parent
 
 
 def test_the_users_order():
-    assert made_pictures.ROUTES[:4] == ("flux", "claude", "cpu", "openverse")
+    # #60 (user 12-05 "onay veriyorum"): Cloudflare first, then the 11-29 order
+    assert made_pictures.ROUTES[:5] == ("cloudflare", "flux", "claude", "cpu", "openverse")
 
 
 def _png(path, color="white"):
@@ -29,6 +30,7 @@ def test_the_first_route_that_works_wins_and_is_labelled(monkeypatch, tmp_path):
         tried.append("claude")
         return _png(out)
 
+    monkeypatch.setattr(made_pictures, "cloudflare", lambda topic, out: None)
     monkeypatch.setattr(made_pictures, "flux", fails)
     monkeypatch.setattr(made_pictures, "claude", works)
     monkeypatch.setattr(made_pictures, "_usable", lambda path, folder, topic: True)
@@ -46,7 +48,7 @@ def test_a_picture_with_a_logo_or_money_goes_to_the_next_route(monkeypatch, tmp_
 
 
 def test_a_free_licence_photo_names_its_photographer(monkeypatch, tmp_path):
-    for r in ("flux", "claude", "cpu"):
+    for r in ("cloudflare", "flux", "claude", "cpu"):
         monkeypatch.setattr(made_pictures, r, lambda t, out: None)
     monkeypatch.setattr(made_pictures, "openverse", lambda t, out: (_png(out), "Görsel: Debs, BY lisansı"))
     monkeypatch.setattr(made_pictures, "_usable", lambda path, folder, topic: True)
@@ -107,3 +109,47 @@ def test_the_brief_asks_for_one_picture_that_recalls_the_topic():
     p = made_pictures.BRIEF_PROMPT
     assert "ONE simple picture" in p and "No prices" in p and "robots" not in p
     assert "#f7f7f5" in made_pictures.STYLE and "#ff6b3d" in made_pictures.STYLE
+
+
+# #60 (user 12-05: "o sürede adı geçen birşeyi ... görseller üretip koymalısın"): a picture per sentence / slide
+def test_each_sentence_gets_its_own_picture_and_a_missing_one_takes_the_one_before(monkeypatch, tmp_path):
+    drawn = []
+
+    def draw(topic, out):
+        drawn.append(topic)
+        return None if "iki" in topic else _png(out)
+
+    monkeypatch.setattr(made_pictures, "cloudflare", draw)
+    got = made_pictures.for_lines(["bir **belge** dinle", "iki", "üç mikrofon"], tmp_path, "Gemini")
+    assert drawn[0] == "bir belge dinle" and len(got) == 3 and got[1] == got[0] and got[2] != got[0]
+
+
+def test_a_reels_picture_lines_are_the_hook_and_the_two_points():
+    script = {"hook": "H", "key_points": [{"title": "A", "detail": "a"}, {"title": "B", "detail": "b"},
+                                          {"title": "C", "detail": "c"}]}
+    assert made_pictures.reel_lines(script) == ["H", "A. a", "B. b"]
+
+
+def test_every_reel_and_the_carousel_use_the_sentence_pictures():
+    for f in ("main.py", "src/guide_reel.py"):
+        src = (ROOT / f).read_text(encoding="utf-8")
+        assert "made_pictures.for_lines(made_pictures.reel_lines(script)" in src and "place_reel(" in src, f
+    assert "_slide_pictures(" in (ROOT / "carousel.py").read_text(encoding="utf-8")
+
+
+def test_a_made_storys_empty_news_slides_get_their_own_pictures(monkeypatch, tmp_path):
+    from test_guide_carousel_1130 import _carousel_functions
+
+    ns = _carousel_functions("chain_figure", "_slide_pictures")
+    monkeypatch.setattr(made_pictures, "cloudflare", lambda topic, out: _png(out))
+    script = {"slides": [{"role": "cover", "visual": "cover"}, {"role": "news", "title": "T", "body": "b",
+                                                                "visual": "none", "visual_index": 0},
+                         {"role": "news", "title": "U", "body": "c", "visual": "page", "visual_index": 0}]}
+    article = {"figures": [], "title": "x", "proof_kind": "illustration"}
+    ns["_slide_pictures"](script, article, tmp_path)
+    s = script["slides"][1]
+    assert s["visual"] == "figure" and s["visual_index"] == 1 and article["figures"][0]["credit"] == "Temsili görsel"
+    assert script["slides"][2]["visual"] == "page"
+    real = {"slides": [{"role": "news", "visual": "none"}]}
+    ns["_slide_pictures"](real, {"figures": []}, tmp_path)  # a story with its own pictures is left alone
+    assert real["slides"][0]["visual"] == "none"
