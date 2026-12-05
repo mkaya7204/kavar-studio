@@ -103,15 +103,15 @@ def gated_script(tool: dict) -> dict:
 
     source = "\n".join(str(tool.get(k) or "") for k in ("tool_name", "tag_line", "description", "page_text"))
     source += "\n" + "\n".join(e.get("finding", "") for e in tool.get("experiences") or [])
-    if not tool.get("proof_kind") and not picture_gate.AI_WORDS.search(source):
+    if tool.get("proof_kind") != "brand" and not picture_gate.AI_WORDS.search(source):
         raise CaptureError("no AI in the tool's own words (D-90): skipped before writing")
     pictures = [{"shows": tool["proof_shows"]}] if tool.get("proof_shows") else []
     feedback = ""
     for attempt in (1, 2):
         script = generate_script(tool, feedback=feedback) if feedback else generate_script(tool)
         script = picture_gate.drop_ai_tags(script, source)
-        if script.get("source") == "mock" or tool.get("proof_kind") == "brand":
-            return script  # D-77: the name / logo picture proves no promise by design; the editor knows it
+        if script.get("source") == "mock" or tool.get("proof_kind") in ("brand", "illustration"):
+            return script  # D-77 / D-94: a name / logo or a made picture proves no promise by design; the editor knows
         problems, _ = picture_gate.check(script, pictures, source)
         if not problems:
             return script
@@ -139,16 +139,34 @@ def produce_video(tool: dict, script: dict | None = None, renderer: str = "hyper
         # First the real product screens (D-36), and a rejected picture goes to the fixer agent (D-45); only the
         # day's last Reel attempt (BRAND_ENV, set by daily.py) may fall back to the product's own name / logo.
         last_resort = bool(os.getenv(BRAND_ENV))
-        # D-38: a live tool with no real product screen is skipped (a hand-written --script is a person's call)
-        if not capture["product_images"] and script is None and not last_resort:
-            raise CaptureError("no product screens on the site (only marketing pages)")
         proof = None
         if capture["product_images"]:
             # The hook's proof image must come from this site, without prices / logos / badges (the editor rejects
-            # those). No clean crop = skip the tool before spending a script or a voice.
+            # those).
             proof = best_proof_crop(Path(capture.get("fullpage_path") or capture["screenshot_path"]),
                                     TEMP_DIR / "proof.png", f"{tool['tool_name']}: {tool.get('tag_line', '')}",
                                     extra=capture["product_images"])
+        if proof is None and script is None:
+            # D-94 (user 11-29: "kendilerinin bizzat görselleri yoksa ... görsel oluştursun"): until 11-28 a tool with
+            # no clean product screen was skipped (ChickyTutor, snibl); now a picture is made for it in the user's
+            # order (FLUX, Claude's drawing, our own model, a free-licence photo), "Temsili görsel" on it
+            import made_pictures
+            import made_watch
+
+            made_pictures.ATTEMPTS.clear()
+            made_watch.record("start", kind="tool_reel", topic=tool["tool_name"], url=tool.get("website_url", ""),
+                              why=f"no clean product screen ({len(capture.get('product_images') or [])} product "
+                                  "images, page crops refused)")
+            made = made_pictures.make(f"{tool['tool_name']}: {tool.get('tag_line', '')}", TEMP_DIR / "made",
+                                      context=tool.get("description", ""))
+            if not made:
+                made_watch.record("drawn", kind="tool_reel", topic=tool["tool_name"], wanted=1, made=0,
+                                  routes="; ".join(made_pictures.ATTEMPTS),
+                                  next="name / logo on the last attempt, else this tool is skipped")
+            if made:
+                proof = Path(made[0]["path"])
+                tool = {**tool, "proof_kind": "illustration"}
+                print(f"   D-94: no clean product screen, a picture made for it ({made[0]['route']}): {proof}")
         if proof is None and last_resort:
             proof = brand_picture(tool["website_url"], TEMP_DIR / "brand", capture.get("logo_path"),
                                   capture.get("screenshot_path"))
@@ -178,6 +196,20 @@ def produce_video(tool: dict, script: dict | None = None, renderer: str = "hyper
             print(f"   source={script['source']}, hook: \"{script['hook']}\"")
             print(f"   voiceover: {script['voiceover_words']} words, {len(script['shots'])} shots")
             print(f"   opens: \"{script['voiceover'].split('. ')[0]}.\"")
+    if tool.get("proof_kind") == "illustration":  # #60: each sentence under a picture gets the picture of what it says
+        import made_pictures
+
+        pics = made_pictures.for_lines(made_pictures.reel_lines(script), TEMP_DIR / "lines", tool["tool_name"],
+                                       tool.get("description", "")) or [capture["proof_path"]]
+        print(f"   a picture for each sentence: {len(pics)}")
+        # the shots are made pictures too, never the site's refused capture; screenshot / fullpage point at them so
+        # the voiced render (daily._keep_for_voice copies only these paths) and the fixer show the same pictures
+        capture = {**capture, **made_pictures.place_reel(pics, TEMP_DIR / "lines" / "proof.png")}
+        import made_watch
+
+        made_watch.record("drawn", kind="tool_reel", topic=tool["tool_name"],
+                          wanted=len(made_pictures.reel_lines(script)), made=len(set(pics)),
+                          routes="; ".join(made_pictures.ATTEMPTS))
 
     with Step(4, "Generating voiceover (ElevenLabs / Azure / edge-tts)"):
         voice = reel_voice(script["voiceover"], voice=voice_for(LANGUAGE))

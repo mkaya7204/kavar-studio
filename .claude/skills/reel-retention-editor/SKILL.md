@@ -30,6 +30,12 @@ MUST
   the picture is the product's own name / logo / share image ON PURPOSE. Then NEVER reject because the picture does
   not show the interface or the promise; the words and cards carry the information. Still reject it when it is
   another company's, shows prices, is cut / broken / unreadable, or shows a different product.
+- ILLUSTRATION (D-94, the user 2026-11-29: "kendilerinin bizzat görselleri yoksa ... görsel oluştursun, konu içeriğine
+  uygun görseller yapıp hem karusellerde hem Reel'de kullanılır"): when the data says "proof_kind": "illustration",
+  no real screen of the product was found anywhere and the picture was MADE for the post (or is a free-licence photo),
+  labelled "Temsili görsel" on the picture. Never reject because it does not show the real interface or the promise.
+  Reject it when it is off the topic, shows a real company's logo, fake readable text pretending to be the product, a
+  realistic face, prices, or when the words present it as the product's real screen.
 - No first-person experience claims ("denedim", "çevirdim", "kullandım"): the page didn't use it.
 - Length 14-26 s (a KISA Reel, script variant "kisa", D-71: 10-12 s with one point, on purpose), plus KAVAR's own 1.6 s crow sign-off at the very end (sand disc, black crow with a blue shiny thing,
   "YARIN YENİSİNİ GETİRİRİM.", @thekavar.ai + TAKİP ET; D-69, the user's decision): it is in every Reel, it is

@@ -148,38 +148,60 @@ def chain_figure(path: str, n: int, credit: str | None = None) -> dict:
     return fig
 
 
-def _guide_picture_chain(item: dict, article: dict, folder: Path) -> str:
-    """D-93 (user 11-29: "biri olmazsa bulunmazsa diğerine geçer"): a guide page with no picture of its own takes
-    screens of the product's public page captured by us, then real users' public screenshots (credited), then the
-    product's own name / logo picture with users' reports in words. Sets the article's cover / figures; returns the
-    caption's credit line (step 3) or ""."""
+def _picture_chain(item: dict, article: dict, folder: Path, guide: bool = True) -> str:
+    """D-93 / D-94: a story with no picture of its own. A guide page first takes the product's own screens (App Store,
+    its public page), then real users' public screenshots (credited); every story then takes a picture MADE for it
+    (D-94, the user's order: FLUX, Claude's drawing, our own model, a free-licence photo ...; "Temsili görsel" on it);
+    a guide page last takes the product's name / logo with users' reports in words. Sets the article's cover /
+    figures / chain_note; returns the caption's credit line (users' screenshots) or ""."""
     import guide_pictures as gp
+    import made_pictures
 
     topic = item.get("title", "")
     company = (item.get("rank") or {}).get("company", "")
     home = gp.product_home(company, item.get("source", ""), topic, article.get("publisher", ""))
     product = company or article.get("publisher") or item.get("source", "")
-    files = gp.app_store_screens([item.get("source", ""), product], folder / "chain")  # 2a: the company's own
-    if not files and home:
-        files = gp.own_screens(home, folder / "chain")
-    if files:
-        article["cover_path"] = files[0]
-        article["figures"] += [chain_figure(f, len(article["figures"]) + i + 1) for i, f in enumerate(files[1:])]
-        where = "the App Store" if "appstore" in files[0] else gp.host(home or "")
-        article["chain_note"] = (f"\n\nNOTE ON THE PICTURES (D-93): the product's own screens from {where}; "
-                                 "never write that we tried it.")
-        print(f"   [pictures] step 2: the product's own screens from {where}: {len(files)}")
+    if guide:
+        files = gp.app_store_screens([item.get("source", ""), product], folder / "chain")  # 2a: the company's own
+        if not files and home:
+            files = gp.own_screens(home, folder / "chain")
+        if files:
+            article["cover_path"] = files[0]
+            article["figures"] += [chain_figure(f, len(article["figures"]) + i + 1) for i, f in enumerate(files[1:])]
+            where = "the App Store" if "appstore" in files[0] else gp.host(home or "")
+            article["chain_note"] = (f"\n\nNOTE ON THE PICTURES (D-93): the product's own screens from {where}; "
+                                     "never write that we tried it.")
+            print(f"   [pictures] step 2: the product's own screens from {where}: {len(files)}")
+            return ""
+        if users := gp.user_screens(product, topic, folder / "chain"):
+            article["cover_path"] = users[0]["path"]
+            article["figures"] += [chain_figure(u["path"], len(article["figures"]) + i + 1, u["source"])
+                                   for i, u in enumerate(users[1:])]
+            article["cover_credit"] = users[0]["source"]
+            article["chain_note"] = ("\n\nNOTE ON THE PICTURES (D-93): real users' public screenshots, their source "
+                                     "on each picture; say 'kullanıcıların paylaştığı ekran', never that we tried it.")
+            print(f"   [pictures] step 3: users' screenshots ({', '.join(u['source'] for u in users)})")
+            return gp.credit_line(users)
+    context = item.get("summary") or article.get("description") or (article.get("text") or "")[:600]
+    import made_watch
+
+    made_pictures.ATTEMPTS.clear()
+    made_watch.record("start", kind="guide_carousel" if guide else "news_carousel", topic=topic,
+                      url=item.get("url", ""), why="no picture on the page" + (", App Store / own capture / users' "
+                                                                              "screenshots none usable" if guide else ""))
+    if made := made_pictures.make(f"{product}: {topic}" if product else topic, folder / "made", context=context):
+        article["cover_path"] = made[0]["path"]
+        article["cover_credit"] = made[0]["label"]
+        article["proof_kind"] = "illustration"
+        article["chain_note"] = ("\n\nNOTE ON THE PICTURES (D-94): the cover was MADE for this story (it says "
+                                 f"'{made[0]['label']}' on it) so the screen is not empty; it is not the product's or "
+                                 "company's real picture: never describe it as a real screen or photo of the product.")
+        print(f"   [pictures] a picture made for the story ({made[0]['route']})")
         return ""
-    if users := gp.user_screens(product, topic, folder / "chain"):
-        article["cover_path"] = users[0]["path"]
-        article["figures"] += [chain_figure(u["path"], len(article["figures"]) + i + 1, u["source"])
-                               for i, u in enumerate(users[1:])]
-        article["cover_credit"] = users[0]["source"]
-        article["chain_note"] = ("\n\nNOTE ON THE PICTURES (D-93): real users' public screenshots, their source on "
-                                 "each picture; say 'kullanıcıların paylaştığı ekran', never that we tried it.")
-        print(f"   [pictures] step 3: users' screenshots ({', '.join(u['source'] for u in users)})")
-        return gp.credit_line(users)
-    found = gp.experiences(product, topic, item["url"])
+    made_watch.record("drawn", kind="guide_carousel" if guide else "news_carousel", topic=topic, wanted=1, made=0,
+                      routes="; ".join(made_pictures.ATTEMPTS),
+                      next="users' words + name / logo" if guide else "no cover: this story is skipped")
+    found = gp.experiences(product, topic, item["url"]) if guide else []
     if found and home:
         from brand_picture import brand_picture
 
@@ -190,6 +212,37 @@ def _guide_picture_chain(item: dict, article: dict, folder: Path) -> str:
                                      "never 'denedik'):\n" + "\n".join(f"- {e['source']}: {e['finding']}" for e in found))
             print(f"   [pictures] step 4: {len(found)} users' reports, the product's own name / logo picture")
     return ""
+
+
+def _slide_pictures(script: dict | None, article: dict, folder: Path) -> dict | None:
+    """#60 (user 12-05): in a story whose pictures are made, each news slide with no picture gets the picture of what
+    that slide says ("Temsili görsel" on it), instead of the crow alone."""
+    if not script or article.get("proof_kind") != "illustration":
+        return script
+    import made_pictures
+
+    empty = [s for s in script["slides"] if s.get("role") == "news" and s.get("visual") == "none"]
+    import made_watch
+
+    if not empty:
+        made_watch.record("drawn", kind="carousel", topic=article.get("title", ""), wanted=0, made=0,
+                          note="the cover only: every news slide already had a picture")
+        return script
+    topic = article.get("title") or article.get("publisher", "")
+    pics = made_pictures.for_lines([f"{s.get('title', '')} {s.get('body', '')}".strip() for s in empty],
+                                   folder / f"slides{len(article['figures'])}", topic, article.get("description", ""))
+    for s, path in zip(empty, pics):
+        n = len(article["figures"]) + 1
+        article["figures"].append(chain_figure(path, n, made_pictures.LABEL))
+        s.update(visual="figure", visual_index=n, visual_quote="")
+    print(f"   [pictures] a picture for each slide: {len(pics)}")
+    made_watch.record("drawn", kind="carousel", topic=topic, wanted=len(empty), made=len(set(pics)),
+                      routes="; ".join(made_pictures.ATTEMPTS))
+    if pics:  # a later fix / rerender reads the article from disk: it must list the new figures too
+        import json
+
+        (folder / "article.json").write_text(json.dumps(article, indent=2, ensure_ascii=False), encoding="utf-8")
+    return script
 
 
 def produce_news(item: dict) -> Path:
@@ -212,13 +265,14 @@ def produce_news(item: dict) -> Path:
     if guide:  # 11-30: a help page's feed "date" is the day we found it; the footer said "30 Kasım 2026" under a
         article["published"] = ""  # page dated 16 March, the editor rejected it twice. A guide needs no date.
     credit = ""
-    if guide and not article["cover_path"] and len(article["text"]) >= 600:
-        credit = _guide_picture_chain(item, article, out / "article")  # D-93: the next source, never "denedik"
+    if not article["cover_path"] and len(article["text"]) >= 600:  # D-93 / D-94: the next source, never "denedik"
+        credit = _picture_chain(item, article, out / "article", guide)
     if not article["cover_path"] or len(article["text"]) < 600:
         raise CaptureError("article has no cover image or too little text")
     if guide:
         article["guide_note"] = GUIDE_NOTE + article.pop("chain_note", "")
     else:
+        article["picture_note"] = article.pop("chain_note", "").strip()  # D-94: news_writer reads it
         print("▶ Can we run the new model ourselves? (Biz denedik)", flush=True)
     if not guide and (trial := run_trial(article, out / "article" / "trial")):
         for f in trial["figures"]:  # our outputs become the last figures, credited "KAVAR denemesi"
@@ -244,11 +298,13 @@ def produce_news(item: dict) -> Path:
         script = generate_news(article)
     if script is None:
         raise CaptureError("no Claude source wrote a valid news carousel (news mode has no mock)")
+    script = _slide_pictures(script, article, out / "article")
     print(f"   source={script['source']}, {len(script['slides'])} slides, headline: \"{script['slides'][0]['title']}\"")
     if credit and "caption" in script:  # D-93 step 3: users' screenshots are credited in the caption
         script["caption"] = f"{script['caption'].rstrip()}\n\n{credit}"
     script, result = _render_with_revisions(script, article, out, brand,
-                                            lambda sc, probs: revise_news(sc, probs, article))
+                                            lambda sc, probs: _slide_pictures(revise_news(sc, probs, article), article,
+                                                                              out / "article"))
     mark_used(item["url"], item.get("title", ""))
     return _finish_run(out, script, result, brand, article["publisher"] + ": " + item["title"], t0)
 

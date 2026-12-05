@@ -33,14 +33,14 @@ def _screens(tmp_path, n):
 
 
 def test_app_store_screens_become_full_figures(monkeypatch, tmp_path):
-    ns = _carousel_functions("chain_figure", "_guide_picture_chain")
+    ns = _carousel_functions("chain_figure", "_picture_chain")
     files = _screens(tmp_path, 3)
     monkeypatch.setattr(gp, "product_home", lambda *a: "https://gemini.google/overview/")
     monkeypatch.setattr(gp, "app_store_screens", lambda names, folder: files)
     item = {"title": "Connect your Google apps to personalize your Gemini experience", "source": "Gemini Help",
             "url": "https://support.google.com/gemini/answer/16598406", "rank": {"company": "Google"}}
     article = {"figures": [], "publisher": "Gemini Help"}
-    ns["_guide_picture_chain"](item, article, tmp_path)
+    ns["_picture_chain"](item, article, tmp_path)
     assert article["cover_path"] == files[0] and len(article["figures"]) == 2
     for f in article["figures"]:
         assert f["size"] == [392, 696] and f["alt"] == "" and f["caption"] == ""
@@ -48,14 +48,14 @@ def test_app_store_screens_become_full_figures(monkeypatch, tmp_path):
 
 
 def test_users_screenshots_keep_their_credit(monkeypatch, tmp_path):
-    ns = _carousel_functions("chain_figure", "_guide_picture_chain")
+    ns = _carousel_functions("chain_figure", "_picture_chain")
     files = _screens(tmp_path, 2)
     monkeypatch.setattr(gp, "product_home", lambda *a: None)
     monkeypatch.setattr(gp, "app_store_screens", lambda names, folder: [])
     monkeypatch.setattr(gp, "user_screens", lambda product, topic, folder: [
         {"path": p, "source": "Reddit r/GeminiAI kullanıcısı", "post_url": "https://reddit.com/r/x/1"} for p in files])
     article = {"figures": [], "publisher": "Gemini Help"}
-    ns["_guide_picture_chain"]({"title": "t", "source": "Gemini Help", "url": "u"}, article, tmp_path)
+    ns["_picture_chain"]({"title": "t", "source": "Gemini Help", "url": "u"}, article, tmp_path)
     assert article["figures"][0]["credit"] == "Reddit r/GeminiAI kullanıcısı"
     assert article["figures"][0]["size"] == [392, 696]
 

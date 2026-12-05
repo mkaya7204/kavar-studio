@@ -157,6 +157,10 @@ session hit its usage limit while still analysing. Steps 1 and 4 come before any
    **D-89:** `python daily.py learned`: the rules the system wrote itself from its fixing agent's repeated fixes
    (state/learned_lessons.md). Every report says what the system learned, or that it learned nothing; a wrong rule
    is shown to the user and marked withdrawn, never silently deleted.
+   **#60 / #61 (user 2026-12-06):** `python daily.py made`: every post whose pictures were MADE (no real picture):
+   why, what was drawn, editor verdict, errors. Every report says it, or that none happened. The watch only records;
+   when a case happened and the user postpones talking about it, remind them on the next days. No change to that
+   behaviour until the user decides from the records.
 5. **Mondays (D-38):** one page for the user from `state/metrics/posts.json`: per post reach, views,
    average watch, follows; days with both slots filled. Next week changes only what these numbers show.
    Keep cloud test runs few late in the week: the cloud and this session share one Claude usage limit.

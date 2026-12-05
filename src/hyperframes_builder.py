@@ -614,6 +614,8 @@ def prepare_project(script: dict, capture: dict | None = None, audio_path: Path 
         "total": total,
         "has_proof": has_proof,
         "still": bool(capture.get("still")),  # D-42: rebuilt without the shot zoom after a cut was measured
+        # #60 (user 12-05): a picture made for the story carries no "KAYNAK <site>" tag (it is not the site's picture)
+        "made": bool(capture.get("made")),
         "cta_text": (seg or {}).get("cta") or labels["follow_label"],
     }
     for i, point in enumerate(points[:3], 1):

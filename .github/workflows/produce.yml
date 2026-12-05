@@ -60,6 +60,8 @@ jobs:
       ELEVENLABS_API_KEY_4: ${{ secrets.ELEVENLABS_API_KEY_4 }}  # fourth account, same George (user 2026-11-04)
       OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
       HF_TOKEN: ${{ secrets.HF_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}  # #60 made pictures (user 12-05)
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
       # a late scheduled run must not redo a day already produced by hand (state/last_produce.json)
       KAVAR_FORCE: ${{ github.event_name == 'workflow_dispatch' && github.event.inputs.auto != 'yes' && '1' || '' }}
       KAVAR_GUIDE_URL: ${{ github.event.inputs.guide_url }}  # empty on scheduled runs

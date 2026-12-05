@@ -31,6 +31,9 @@ def _ledger_in_tmp(monkeypatch, tmp_path):
     import claude_usage  # D-48: nor the real usage log
 
     monkeypatch.setattr(claude_usage, "LOG", tmp_path / "_ledger" / "claude_usage.jsonl")
+    import made_watch  # #60: nor the real made-picture watch
+
+    monkeypatch.setattr(made_watch, "LOG", tmp_path / "_ledger" / "made_watch.jsonl")
     # D-74/D-75/D-76: no news channel or Show HN request, and no write to the real record of recent posts
     import discovery
     import fetcher
@@ -56,6 +59,19 @@ def _ledger_in_tmp(monkeypatch, tmp_path):
         raise AssertionError("a test tried to call ElevenLabs (D-46)")
 
     monkeypatch.setattr(tts_engine.requests, "post", _no_network)
+    # D-93 / D-94: no test makes a picture (FLUX Space, Claude, a CPU model) or asks the App Store / Reddit archive /
+    # Bluesky / the web for one; a test that needs a route sets it itself
+    import guide_pictures
+    import made_pictures
+
+    for route in made_pictures.ROUTES:
+        monkeypatch.setattr(made_pictures, route, lambda topic, out: None)
+    monkeypatch.setattr(made_pictures, "_usable", lambda path, folder, topic: True)
+    monkeypatch.setattr(made_pictures, "_ask_claude", lambda prompt: "")  # #52: no test asks Claude for an idea
+    monkeypatch.setattr(guide_pictures, "app_store_screens", lambda names, folder: [])
+    monkeypatch.setattr(guide_pictures, "own_screens", lambda home, folder: [])
+    monkeypatch.setattr(guide_pictures, "user_screens", lambda product, topic, folder: [])
+    monkeypatch.setattr(guide_pictures, "experiences", lambda product, topic, url: [])
 
 
 @pytest.fixture
