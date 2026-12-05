@@ -205,7 +205,7 @@ jobs:
           python -m playwright install --with-deps chromium >/dev/null 2>&1
           npm install -g @anthropic-ai/claude-code@2.1.301 >/dev/null 2>&1 && claude --version
           pip install -q --index-url https://download.pytorch.org/whl/cpu torch
-          pip install -q diffusers transformers accelerate "kaggle>=1.8"
+          pip install -q diffusers transformers accelerate "kaggle>=1.8" six
       - name: The same three topics with every route, one sheet (user 11-29 "hepsiyle örnek aynı görsel yap")
         if: github.event.inputs.images == 'routes'
         continue-on-error: true
