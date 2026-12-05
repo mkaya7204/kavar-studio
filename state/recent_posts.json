@@ -1,159 +1,5 @@
 [
  {
-  "day": "2026-11-17",
-  "time": "12:30",
-  "kind": "carousel",
-  "title": "a",
-  "brand": ""
- },
- {
-  "day": "2026-11-17",
-  "time": "18:00",
-  "kind": "carousel",
-  "title": "b",
-  "brand": ""
- },
- {
-  "day": "2026-11-18",
-  "time": "07:30",
-  "kind": "reel",
-  "title": "Google",
-  "brand": "google"
- },
- {
-  "day": "2026-11-18",
-  "time": "11:45",
-  "kind": "reel",
-  "title": "Pine Drama Studio",
-  "brand": ""
- },
- {
-  "day": "2026-11-18",
-  "time": "12:30",
-  "kind": "carousel",
-  "title": "New Ask Maps features to help with holiday travel and prep",
-  "brand": ""
- },
- {
-  "day": "2026-11-18",
-  "time": "18:00",
-  "kind": "carousel",
-  "title": "Broadening access to AI for scientists",
-  "brand": ""
- },
- {
-  "day": "2026-11-18",
-  "time": "20:30",
-  "kind": "reel",
-  "title": "Freebuff",
-  "brand": ""
- },
- {
-  "day": "2026-11-19",
-  "time": "07:30",
-  "kind": "reel",
-  "title": "Google",
-  "brand": "google"
- },
- {
-  "day": "2026-11-19",
-  "time": "11:45",
-  "kind": "reel",
-  "title": "ai-ref-library-cn",
-  "brand": ""
- },
- {
-  "day": "2026-11-19",
-  "time": "12:30",
-  "kind": "carousel",
-  "title": "Introducing GPT-6.2 Astra and Sol",
-  "brand": "openai"
- },
- {
-  "day": "2026-11-19",
-  "time": "18:00",
-  "kind": "carousel",
-  "title": "Introducing Visuals",
-  "brand": ""
- },
- {
-  "day": "2026-11-19",
-  "time": "20:30",
-  "kind": "reel",
-  "title": "Hako",
-  "brand": ""
- },
- {
-  "day": "2026-11-20",
-  "time": "07:30",
-  "kind": "reel",
-  "title": "Opera",
-  "brand": ""
- },
- {
-  "day": "2026-11-20",
-  "time": "11:45",
-  "kind": "reel",
-  "title": "Impractical",
-  "brand": ""
- },
- {
-  "day": "2026-11-20",
-  "time": "12:30",
-  "kind": "carousel",
-  "title": "Introducing Gemini 4 Neon",
-  "brand": "google"
- },
- {
-  "day": "2026-11-20",
-  "time": "18:00",
-  "kind": "carousel",
-  "title": "The Gemini app is now available on lower-memory Android devices.",
-  "brand": "google"
- },
- {
-  "day": "2026-11-20",
-  "time": "20:30",
-  "kind": "reel",
-  "title": "HeyGen Avatar 6",
-  "brand": ""
- },
- {
-  "day": "2026-11-21",
-  "time": "07:30",
-  "kind": "reel",
-  "title": "Google Gemini",
-  "brand": "google"
- },
- {
-  "day": "2026-11-21",
-  "time": "11:45",
-  "kind": "reel",
-  "title": "Room AI",
-  "brand": ""
- },
- {
-  "day": "2026-11-21",
-  "time": "12:30",
-  "kind": "carousel",
-  "title": "Hybrid intelligence on the Web: Introducing Aion Instruct and Prompt API in Microsoft Edge",
-  "brand": "microsoft"
- },
- {
-  "day": "2026-11-21",
-  "time": "18:00",
-  "kind": "carousel",
-  "title": "Google Pics upgrades to Nano Banana 2.1 for higher-quality image generation and editing",
-  "brand": "google"
- },
- {
-  "day": "2026-11-21",
-  "time": "20:30",
-  "kind": "reel",
-  "title": "CodeDesign v3",
-  "brand": ""
- },
- {
   "day": "2026-11-22",
   "time": "07:30",
   "kind": "reel",
@@ -376,5 +222,222 @@
   "kind": "reel",
   "title": "Mika",
   "brand": ""
+ },
+ {
+  "day": "2026-11-30",
+  "time": "07:30",
+  "kind": "reel",
+  "title": "ChatGPT",
+  "brand": "openai"
+ },
+ {
+  "day": "2026-11-30",
+  "time": "11:45",
+  "kind": "reel",
+  "title": "Gamma",
+  "brand": ""
+ },
+ {
+  "day": "2026-11-30",
+  "time": "20:30",
+  "kind": "reel",
+  "title": "OpenAI",
+  "brand": "openai"
+ },
+ {
+  "day": "2026-12-01",
+  "time": "07:30",
+  "kind": "reel",
+  "title": "Google Gemini",
+  "brand": "google"
+ },
+ {
+  "day": "2026-12-01",
+  "time": "11:45",
+  "kind": "reel",
+  "title": "llm.asm",
+  "brand": ""
+ },
+ {
+  "day": "2026-12-01",
+  "time": "12:30",
+  "kind": "carousel",
+  "title": "Hugging Face'teki modellerde Windows zararlısı",
+  "brand": "microsoft"
+ },
+ {
+  "day": "2026-12-01",
+  "time": "18:00",
+  "kind": "carousel",
+  "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+  "brand": ""
+ },
+ {
+  "day": "2026-12-01",
+  "time": "20:30",
+  "kind": "reel",
+  "title": "T-Scriptor for iPhone & iPad",
+  "brand": "apple"
+ },
+ {
+  "day": "2026-12-02",
+  "time": "07:30",
+  "kind": "reel",
+  "title": "Google Gemini",
+  "brand": "google"
+ },
+ {
+  "day": "2026-12-02",
+  "time": "11:45",
+  "kind": "reel",
+  "title": "DeskFit",
+  "brand": ""
+ },
+ {
+  "day": "2026-12-02",
+  "time": "12:30",
+  "kind": "carousel",
+  "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+  "brand": ""
+ },
+ {
+  "day": "2026-12-02",
+  "time": "18:00",
+  "kind": "carousel",
+  "title": "Get started with Claude Whiteboards",
+  "brand": "anthropic"
+ },
+ {
+  "day": "2026-12-02",
+  "time": "20:30",
+  "kind": "reel",
+  "title": "Amazon Quick",
+  "brand": "amazon"
+ },
+ {
+  "day": "2026-12-03",
+  "time": "07:30",
+  "kind": "reel",
+  "title": "Google Gemini",
+  "brand": "google"
+ },
+ {
+  "day": "2026-12-03",
+  "time": "11:45",
+  "kind": "reel",
+  "title": "Human+",
+  "brand": ""
+ },
+ {
+  "day": "2026-12-03",
+  "time": "12:30",
+  "kind": "carousel",
+  "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+  "brand": ""
+ },
+ {
+  "day": "2026-12-03",
+  "time": "18:00",
+  "kind": "carousel",
+  "title": "Characteristics in ChatGPT Adjust ChatGPT characteristics to personalize response warmth, enthusiasm, formatti",
+  "brand": "openai"
+ },
+ {
+  "day": "2026-12-03",
+  "time": "20:30",
+  "kind": "reel",
+  "title": "Hope You Come",
+  "brand": ""
+ },
+ {
+  "day": "2026-12-04",
+  "time": "07:30",
+  "kind": "reel",
+  "title": "Google Photos",
+  "brand": "google"
+ },
+ {
+  "day": "2026-12-04",
+  "time": "11:45",
+  "kind": "reel",
+  "title": "Aera",
+  "brand": ""
+ },
+ {
+  "day": "2026-12-04",
+  "time": "12:30",
+  "kind": "carousel",
+  "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+  "brand": ""
+ },
+ {
+  "day": "2026-12-04",
+  "time": "18:00",
+  "kind": "carousel",
+  "title": "Create polished videos out of your everyday clips in Google Photos.",
+  "brand": "google"
+ },
+ {
+  "day": "2026-12-04",
+  "time": "20:30",
+  "kind": "reel",
+  "title": "athletedata MCP",
+  "brand": ""
+ },
+ {
+  "day": "2026-12-05",
+  "time": "12:30",
+  "kind": "carousel",
+  "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+  "brand": "microsoft"
+ },
+ {
+  "day": "2026-12-05",
+  "time": "18:00",
+  "kind": "carousel",
+  "title": "ChatGPT for PowerPoint Use ChatGPT in PowerPoint to create, edit, understand, and polish presentations.",
+  "brand": "openai"
+ },
+ {
+  "day": "2026-12-05",
+  "time": "20:30",
+  "kind": "reel",
+  "title": "Google",
+  "brand": "google"
+ },
+ {
+  "day": "2026-12-06",
+  "time": "07:30",
+  "kind": "reel",
+  "title": "Gamma",
+  "brand": ""
+ },
+ {
+  "day": "2026-12-06",
+  "time": "11:45",
+  "kind": "reel",
+  "title": "Google Gemini",
+  "brand": "google"
+ },
+ {
+  "day": "2026-12-06",
+  "time": "12:30",
+  "kind": "carousel",
+  "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+  "brand": ""
+ },
+ {
+  "day": "2026-12-06",
+  "time": "18:00",
+  "kind": "carousel",
+  "title": "How do I create a new presentation, document, or webpage in Gamma?",
+  "brand": ""
+ },
+ {
+  "day": "2026-12-06",
+  "time": "20:30",
+  "kind": "reel",
+  "title": "Google",
+  "brand": "google"
  }
 ]

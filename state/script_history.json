@@ -1,72 +1,72 @@
 [
   {
-    "tool": "Transept AI",
-    "hook": "Çeviriden önce kitabı okuyor",
-    "pattern": "curiosity",
-    "spoken_hook": "Yapay zekâ çevirmeden önce kitabının hepsini okuyor.",
-    "cta": "Kaydet, kitabını çevirirken lazım olur."
+    "tool": "Gamma",
+    "hook": "Sunuma nereden başlayacaksın?",
+    "pattern": "pain",
+    "spoken_hook": "Sunuma nereden başlayacağını bilmiyor musun?",
+    "cta": "Kaydet, sunum haftasında lazım olur."
   },
   {
-    "tool": "iwantmy.app",
-    "hook": "Mobil uygulama tek mesajda",
+    "tool": "AltaSec",
+    "hook": "Hatayı ilk müşteri fark ediyor",
+    "pattern": "risk",
+    "spoken_hook": "Test etmezsen ajanının hatasını ilk müşteri fark eder.",
+    "cta": "Yorumlara yaz: hangi botun cevabından şüphedesin?"
+  },
+  {
+    "tool": "AltaSec",
+    "hook": "Ajanın cevabı otomatik sınanıyor",
     "pattern": "result",
-    "spoken_hook": "Stüdyon için mobil uygulama tek mesajla çıkıyor.",
-    "cta": "Yorumlara yaz: hangi uygulamayı isterdin?"
+    "spoken_hook": "Yapay zekâ ajanının cevabı müşteriye gitmeden sınanıyor.",
+    "cta": "Yorumlara yaz: hangi botun cevabını sınardın?"
   },
   {
-    "tool": "Onset",
-    "hook": "Kapak görseli tahmin mi?",
-    "pattern": "question",
-    "spoken_hook": "Kapak görselini hâlâ tahminle mi seçiyorsun?",
-    "cta": "YouTube'cu arkadaşına gönder."
-  },
-  {
-    "tool": "Onset",
-    "hook": "Her videonun ikinci bir işi var",
-    "pattern": "pain",
-    "spoken_hook": "Kapak ve başlık işi çekim saatlerini yiyor.",
-    "cta": "Kaydet, liste açılınca lazım olur."
-  },
-  {
-    "tool": "slay",
-    "hook": "Kadrajı gözle mi tutturuyorsun?",
-    "pattern": "question",
-    "spoken_hook": "Kadrajı hâlâ gözle mi tutturuyorsun?",
-    "cta": "Yorumlara yaz: ilk neyi çekerdin?"
-  },
-  {
-    "tool": "slay",
-    "hook": "Kadrajı çekimden önce kuruyorsun",
-    "pattern": "contrast",
-    "spoken_hook": "Fotoğrafı düzeltmek yerine kadrajı çekmeden önce kuruyorsun.",
-    "cta": "Kaydet, yemek çekerken lazım olur."
-  },
-  {
-    "tool": "Woomool",
-    "hook": "Fikirlerin notlarda kayboluyor",
-    "pattern": "pain",
-    "spoken_hook": "Fikirlerin düz notların arasında kayboluyor.",
-    "cta": "Yorumlara yaz: hangi işi burada yapardın?"
-  },
-  {
-    "tool": "Woomool",
-    "hook": "Not defteri değil, tuval",
-    "pattern": "contrast",
-    "spoken_hook": "Bu araçta fikirlerin sayfaya değil tuvale yayılıyor.",
-    "cta": "Ders çalışan arkadaşına gönder."
-  },
-  {
-    "tool": "Depost AI",
-    "hook": "Önce paylaşımlarını okuyor",
+    "tool": "Claude",
+    "hook": "Sohbet artık araştırma yapıyor",
     "pattern": "curiosity",
-    "spoken_hook": "Bu ajan yazmadan önce eski paylaşımlarını okuyor.",
-    "cta": "LinkedIn'de düzenli paylaşan girişimci arkadaşına gönder."
+    "spoken_hook": "Sohbet uygulaman senin yerine araştırma yapabiliyor, biliyor muydun?",
+    "cta": "Kaydet, lazım olacak."
   },
   {
-    "tool": "Depost AI",
-    "hook": "Hangi paylaşım tutuyor?",
+    "tool": "Google",
+    "hook": "Belgeni dinleyebilir misin?",
     "pattern": "question",
-    "spoken_hook": "LinkedIn'de hangi paylaşımın işe yaradığını biliyor musun?",
-    "cta": "Yorumlara yaz: hangi konuda paylaşım yapıyorsun?"
+    "spoken_hook": "Yüklediğin belgeyi dinleyebileceğini biliyor muydun?",
+    "cta": "Yorumlara yaz: hangi kaynağı dinletirdin?"
+  },
+  {
+    "tool": "Gamma",
+    "hook": "Konuyu yaz, taslak gelsin",
+    "pattern": "result",
+    "spoken_hook": "Sunum taslağı için konuyu yazman yeter.",
+    "cta": "Yorumlara yaz: hangi konuyla başlardın?"
+  },
+  {
+    "tool": "agentes-chat",
+    "hook": "Tek modele mahkûm kalma",
+    "pattern": "pain",
+    "spoken_hook": "Ekibinin yapay zekâsı tek modele mi bağlı?",
+    "cta": "Ekibine ajan kuracak yazılımcıya gönder."
+  },
+  {
+    "tool": "agentes-chat",
+    "hook": "Ajan tek modele bağlı değil",
+    "pattern": "contrast",
+    "spoken_hook": "Ekip ajanı tek bir modele bağlı kalmak zorunda değil.",
+    "cta": "Ekip kuran girişimci arkadaşına gönder."
+  },
+  {
+    "tool": "Google",
+    "hook": "Çeviriyi beklemek yoruyor mu?",
+    "pattern": "pain",
+    "spoken_hook": "Yabancıyla konuşurken çeviriyi beklemek yoruyor, değil mi?",
+    "cta": "Kaydet, yabancıyla konuşurken lazım olur."
+  },
+  {
+    "tool": "Google Gemini",
+    "hook": "Hikâyen kitap olsa?",
+    "pattern": "question",
+    "spoken_hook": "Yazdığın hikâye resimli kitap olsa ister miydin?",
+    "cta": "Çocuğuna masal uyduran birine gönder."
   }
 ]

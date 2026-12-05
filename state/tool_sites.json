@@ -788,5 +788,135 @@
   "url": "https://depost.ai/",
   "description": "The LinkedIn AI agent that learns what works for your brand. It scores your posts against your own average, plans the month and writes in your voice.",
   "date": "2026-11-28"
+ },
+ "tano": {
+  "url": "https://www.tanokorean.com/",
+  "description": "Learn Korean vocabulary on iPhone: a short level check, a few new words every day and reviews at the right time. Words for real situations, from ordering coffee to a job interview.",
+  "date": "2026-11-29"
+ },
+ "airoom": {
+  "url": "https://airoom.dev/",
+  "description": "Every project is a room. Every Claude session is a robot at a desk. See everything, steer anything.",
+  "date": "2026-11-29"
+ },
+ "graypass": {
+  "url": "https://graypass.com/",
+  "description": "GrayPass checks whether the expected person is still in control before sensitive digital actions and returns an enforceable decision.",
+  "date": "2026-11-29"
+ },
+ "mellow": {
+  "url": "https://www.mellowcall.com/en",
+  "description": "Real-time phone calls with AI friends to practise English, Japanese, Chinese, Spanish, Korean, French, German and Portuguese, and a face-to-face translator for travel.",
+  "date": "2026-11-30"
+ },
+ "tscriptorforiphoneipad": {
+  "url": "https://t-scriptor.app/",
+  "description": "On-device lecture and meeting transcription for Mac and iPhone. Transcripts, AI summaries and citations without sending audio to the cloud. Free to start.",
+  "date": "2026-11-30"
+ },
+ "contentinforagents": {
+  "url": "https://contentin.io/",
+  "description": "The AI ghostwriter that writes LinkedIn posts for founders. Bring the substance — we handle the rhythm. Schedule a week of posts in one session, in your voice.",
+  "date": "2026-11-30"
+ },
+ "adsgroom": {
+  "url": "https://adsgroom.pyratz.com/",
+  "description": "Start with your website. AdsGroom plans your Meta and Google Search ads, makes the creatives, and launches campaigns only after you review and approve them.",
+  "date": "2026-11-30"
+ },
+ "glm54": {
+  "url": "",
+  "description": null,
+  "date": "2026-11-30"
+ },
+ "not24getme": {
+  "url": "https://not24get.me/",
+  "description": "A bookmark manager with a memory: a note on why each link was saved, search by any word remembered, link health, EU hosting, export at any time.",
+  "date": "2026-12-01"
+ },
+ "nobodyknowsmyapp": {
+  "url": "https://nobodyknowsmyapp.com/",
+  "description": "nykma is the AI-first video tool for builders who want a launch video, demo or ad for their product, that can be self-hosted. Describe what you want, and a team of agents reads your app, pitches you an idea with a storyboard, then builds the video in code with voiceover, music, stock footage, generated footage or 3D, so every frame can be changed and rendered again.",
+  "date": "2026-12-01"
+ },
+ "deskfit": {
+  "url": "https://www.deskfit.ai/",
+  "description": "DeskFit is an AI movement tracker and accountability app designed for desk workers. Preventing issues from sitting all day, one desk worker at a time.",
+  "date": "2026-12-01"
+ },
+ "hopeyoucome": {
+  "url": "https://hopeyoucome.com/",
+  "description": "Create beautiful birthday and party invitations in minutes, with your own photo and animations. Share one link, track who’s coming, and keep guests updated. Free.",
+  "date": "2026-12-02"
+ },
+ "human": {
+  "url": "https://gethumanplus.ai/",
+  "description": "Human+ gives every employee a live practice partner with a real face and voice. Learn, rehearse, get scored and see who is ready, in 70+ languages.",
+  "date": "2026-12-02"
+ },
+ "eevi": {
+  "url": "https://eevi.ai/",
+  "description": "Practice real conversations with AI-powered instant feedback. Learn Spanish, French, German, and more languages naturally.",
+  "date": "2026-12-03"
+ },
+ "darkstudio": {
+  "url": "https://darkstud.io/",
+  "description": "Turn raw footage into polished videos with notes, not a timeline. Your own AI agent edits. First project free. Download for Mac.",
+  "date": "2026-12-03"
+ },
+ "wiroai": {
+  "url": "https://wiro.ai/",
+  "description": "Run AI models for image, video, audio and text through one API, plus agents and workflows. Per-run pricing, a browser playground and code for every model.",
+  "date": "2026-12-03"
+ },
+ "wakuagent": {
+  "url": "",
+  "description": null,
+  "date": "2026-12-03"
+ },
+ "athletedatamcp": {
+  "url": "https://www.athletedata.health/",
+  "description": "Reads every workout from your Garmin, Whoop and Strava. Tracks your real fitness and fatigue. Sends the right session to your watch.",
+  "date": "2026-12-03"
+ },
+ "backdrop": {
+  "url": "https://www.backdropagent.com/",
+  "description": "Create AI coworkers for any workflow. Give them access to the right tools and context, and let them research, create, coordinate, follow up, and get work done.",
+  "date": "2026-12-03"
+ },
+ "aera": {
+  "url": "https://getaera.app/",
+  "description": "Aera takes ongoing work off your plate. Describe the job once, and a Manager builds the team and the schedule, works in the accounts you already use and reports back.",
+  "date": "2026-12-03"
+ },
+ "voxfusioncommandmode": {
+  "url": "",
+  "description": null,
+  "date": "2026-12-04"
+ },
+ "altasec": {
+  "url": "https://alta-sec.com/",
+  "description": "AltaSec proves your chat and voice AI agents are ready before launch, catches failures before customers feel them, and keeps every market sounding like you.",
+  "date": "2026-12-04"
+ },
+ "finerdsplit": {
+  "url": "https://finerd.ai/split",
+  "description": "Free, and nothing to install. Add finerd to your iMessage or WhatsApp group and just say what you paid.",
+  "date": "2026-12-05"
+ },
+ "maitranscribe25": {
+  "url": "",
+  "description": null,
+  "date": "2026-12-05"
+ },
+ "soduwork": {
+  "url": "",
+  "description": null,
+  "date": "2026-12-05"
+ },
+ "aimobiletesting": {
+  "url": "",
+  "description": null,
+  "date": "2026-12-05"
  }
 }

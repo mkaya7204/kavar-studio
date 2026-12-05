@@ -676,5 +676,25 @@
   "title": "MiniMax M3: Frontier Coding, 1M Context, Native Multimodality — All in One Model",
   "date": "2026-05-31T17:31:18+00:00",
   "summary": "M3 reaches frontier capability on coding and agentic tasks, introduces the brand-new MSA (MiniMax Sparse Attention) supporting up to 1M context, and is a natively multimodal model. It is the only domestic model combining all three Frontier essentials and will be the only open-source one in this class."
+ },
+ "https://bfl.ai/blog/textur1-graswald": {
+  "title": "How FLUX holds a garment's detail: announcing TEXTUR 1 with Graswald AI",
+  "date": "2026-12-02T11:00:00+00:00",
+  "summary": "TEXTUR 1 is Graswald AI's product for on-model fashion imagery, powered by FLUX 3 Image."
+ },
+ "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography": {
+  "title": "Joint statement on transition to post-quantum cryptography",
+  "date": "2026-12-02T00:00:00+00:00",
+  "summary": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems."
+ },
+ "https://www.minimax.io/blog/m4": {
+  "title": "MiniMax M4: The Intelligence Frontier Under Compute Constraints",
+  "date": "2026-12-04T12:00:00+00:00",
+  "summary": "Allow us to introduce MiniMax M4. Natively multimodal with 2.74 trillion total parameters, 66 billion active parameters per token, and a 1-million-token context window, it is the most intelligent model we have ever trained."
+ },
+ "https://bfl.ai/blog/flux-3-1": {
+  "title": "Introducing FLUX 3.1 Image",
+  "date": "2026-12-03T00:00:00+00:00",
+  "summary": "FLUX 3.1 Image is the fastest frontier image model in the world."
  }
 }
