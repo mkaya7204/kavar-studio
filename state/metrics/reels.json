@@ -2625,5 +2625,44 @@
     "duration_sec": 24.6,
     "words": 35,
     "status": "produced"
+  },
+  {
+    "id": "2026-12-05_gamma",
+    "date": "2026-12-05",
+    "kind": "guide",
+    "tool": "Gamma",
+    "hook_pattern": "result",
+    "headline": "Konuyu yaz, taslak gelsin",
+    "spoken_hook": "Sunum taslağı için konuyu yazman yeter.",
+    "cta": "Yorumlara yaz: hangi konuyla başlardın?",
+    "duration_sec": 22.5,
+    "words": 36,
+    "status": "produced"
+  },
+  {
+    "id": "2026-12-05_google",
+    "date": "2026-12-05",
+    "kind": "guide",
+    "tool": "Google",
+    "hook_pattern": "pain",
+    "headline": "Çeviriyi beklemek yoruyor mu?",
+    "spoken_hook": "Yabancıyla konuşurken çeviriyi beklemek yoruyor, değil mi?",
+    "cta": "Kaydet, lazım olur.",
+    "duration_sec": 23.5,
+    "words": 40,
+    "status": "produced"
+  },
+  {
+    "id": "2026-12-05_google-gemini",
+    "date": "2026-12-05",
+    "kind": "guide",
+    "tool": "Google Gemini",
+    "hook_pattern": "question",
+    "headline": "Hikâyen kitap olsa?",
+    "spoken_hook": "Yazdığın hikâye resimli kitap olsa ister miydin?",
+    "cta": "Çocuğuna masal uyduran birine gönder.",
+    "duration_sec": 25.2,
+    "words": 37,
+    "status": "produced"
   }
 ]

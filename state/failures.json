@@ -4637,5 +4637,74 @@
   "outcome": "approved",
   "categories": [],
   "detail": ""
+ },
+ {
+  "date": "2026-12-05",
+  "stage": "reel",
+  "kind": "guide",
+  "item": "Gamma",
+  "rendered": true,
+  "host": "help.gamma.app",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-12-05",
+  "stage": "news",
+  "kind": "guide_carousel",
+  "item": "How do I create a new presentation, document, or webpage in Gamma?",
+  "rendered": true,
+  "host": "help.gamma.app",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-12-05",
+  "stage": "news",
+  "kind": "news",
+  "item": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+  "rendered": true,
+  "host": "allenai.org",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-12-05",
+  "stage": "reel",
+  "kind": "tool",
+  "item": "-",
+  "rendered": false,
+  "host": "",
+  "outcome": "failed",
+  "categories": [
+   "off_concept",
+   "facts"
+  ],
+  "detail": "ys within the headline length and 5-9 word limits and leaves out the tool name. The others are plainer: the result hook repeats a recent pattern, the number hook is dry, the question is vague, and the Slack-rival line reads like a description.    [gate] script 2 refused before voicing: 'GitHub Discu"
+ },
+ {
+  "date": "2026-12-05",
+  "stage": "reel",
+  "kind": "guide",
+  "item": "Google",
+  "rendered": true,
+  "host": "blog.google",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-12-05",
+  "stage": "reel",
+  "kind": "guide",
+  "item": "Google Gemini",
+  "rendered": true,
+  "host": "support.google.com",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
  }
 ]

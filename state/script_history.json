@@ -1,40 +1,5 @@
 [
   {
-    "tool": "athletedata MCP",
-    "hook": "Uykun kısaysa koşu hafifliyor",
-    "pattern": "result",
-    "spoken_hook": "Uykun kısaysa planındaki koşu kendiliğinden hafifliyor.",
-    "cta": "Maraton hazırlığındaki arkadaşına gönder."
-  },
-  {
-    "tool": "Backdrop",
-    "hook": "Ekibin sorulara yetişiyor mu?",
-    "pattern": "question",
-    "spoken_hook": "Ekibin gelen sorulara hâlâ elle mi yetişiyor?",
-    "cta": "Ekibine gönder."
-  },
-  {
-    "tool": "Backdrop",
-    "hook": "Ekipte bir çalışan yapay zekâ",
-    "pattern": "curiosity",
-    "spoken_hook": "Ekibindeki yeni çalışan aslında yapay zekâ olabilir.",
-    "cta": "Kaydet, lazım olur."
-  },
-  {
-    "tool": "Aera",
-    "hook": "Yönetici de yapay zekâ",
-    "pattern": "curiosity",
-    "spoken_hook": "Ekibini kuran yönetici bir yapay zekâ.",
-    "cta": "Kendi işini kuranlara gönder."
-  },
-  {
-    "tool": "Suno",
-    "hook": "Dinleme, şarkıyı sen düzenle",
-    "pattern": "contrast",
-    "spoken_hook": "Şarkıyı sadece dinlemek zorunda değilsin.",
-    "cta": "Kaydet, tatil şarkısı yaparken lazım olur."
-  },
-  {
     "tool": "Gamma",
     "hook": "Sunuma nereden başlayacaksın?",
     "pattern": "pain",
@@ -68,5 +33,40 @@
     "pattern": "question",
     "spoken_hook": "Yüklediğin belgeyi dinleyebileceğini biliyor muydun?",
     "cta": "Yorumlara yaz: hangi kaynağı dinletirdin?"
+  },
+  {
+    "tool": "Gamma",
+    "hook": "Konuyu yaz, taslak gelsin",
+    "pattern": "result",
+    "spoken_hook": "Sunum taslağı için konuyu yazman yeter.",
+    "cta": "Yorumlara yaz: hangi konuyla başlardın?"
+  },
+  {
+    "tool": "agentes-chat",
+    "hook": "Tek modele mahkûm kalma",
+    "pattern": "pain",
+    "spoken_hook": "Ekibinin yapay zekâsı tek modele mi bağlı?",
+    "cta": "Ekibine ajan kuracak yazılımcıya gönder."
+  },
+  {
+    "tool": "agentes-chat",
+    "hook": "Ajan tek modele bağlı değil",
+    "pattern": "contrast",
+    "spoken_hook": "Ekip ajanı tek bir modele bağlı kalmak zorunda değil.",
+    "cta": "Ekip kuran girişimci arkadaşına gönder."
+  },
+  {
+    "tool": "Google",
+    "hook": "Çeviriyi beklemek yoruyor mu?",
+    "pattern": "pain",
+    "spoken_hook": "Yabancıyla konuşurken çeviriyi beklemek yoruyor, değil mi?",
+    "cta": "Kaydet, yabancıyla konuşurken lazım olur."
+  },
+  {
+    "tool": "Google Gemini",
+    "hook": "Hikâyen kitap olsa?",
+    "pattern": "question",
+    "spoken_hook": "Yazdığın hikâye resimli kitap olsa ister miydin?",
+    "cta": "Çocuğuna masal uyduran birine gönder."
   }
 ]

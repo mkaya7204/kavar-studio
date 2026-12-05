@@ -898,5 +898,25 @@
   "url": "https://alta-sec.com/",
   "description": "AltaSec proves your chat and voice AI agents are ready before launch, catches failures before customers feel them, and keeps every market sounding like you.",
   "date": "2026-12-04"
+ },
+ "finerdsplit": {
+  "url": "https://finerd.ai/split",
+  "description": "Free, and nothing to install. Add finerd to your iMessage or WhatsApp group and just say what you paid.",
+  "date": "2026-12-05"
+ },
+ "maitranscribe25": {
+  "url": "",
+  "description": null,
+  "date": "2026-12-05"
+ },
+ "soduwork": {
+  "url": "",
+  "description": null,
+  "date": "2026-12-05"
+ },
+ "aimobiletesting": {
+  "url": "",
+  "description": null,
+  "date": "2026-12-05"
  }
 }
