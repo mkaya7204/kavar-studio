@@ -230,6 +230,8 @@ CHAIN_KINDS = {  # D-93: what the editor and the writer must know about where th
     "own": "the pictures are screens of the product's public page captured by KAVAR (never say 'denedik').",
     "users": "the pictures are real users' public screenshots, their source written on each picture and in the caption "
              "(the user's D-93 exception for guide posts).",
+    "made": "no real screen exists anywhere: the picture was MADE for the topic and says 'Temsili görsel' on it (D-94); "
+            "never present it as the product's real screen.",
     "experiences": "no screen exists: the picture is the product's own name / logo (D-77 brand), the post leads with "
                    "what real users reported (summarised, source named).",
 }
@@ -278,6 +280,17 @@ def picture_chain(c: dict, page: dict, product: str) -> tuple[dict | None, dict]
         kept = [u for u in users if u["path"] in capture["pictures"]]
         print(f"   [pictures] step 3: users' screenshots ({', '.join(u['source'] for u in kept)})")
         return capture, {"step": "users", "users": kept, "credit": gp.credit_line(kept)}
+    # D-94 (user 11-29): a picture made for the topic, in the user's order (FLUX, Claude's drawing, our own model, a
+    # free-licence photo ...), labelled "Temsili görsel" on the picture; the words carry the facts
+    import made_pictures
+
+    if made := made_pictures.make(f"{product}: {topic}", WORK / "chain" / "made", context=c.get("summary", "")):
+        _place([made[0]["path"]], folder)
+        print(f"   [pictures] step 4: a picture made for the topic ({made[0]['route']})")
+        return ({"screenshot_path": str(folder / SHOT_NAMES[0]), "fullpage_path": str(folder / SHOT_NAMES[1]),
+                 "proof_path": str(folder / "proof.png"), "logo_path": None, "domain_label": "",
+                 "pictures": [made[0]["path"]], "picture_check": [], "menu": []},
+                {"step": "made", "route": made[0]["route"], "home": home})
     found = gp.experiences(product, topic, page["url"])
     if found and home:
         from brand_picture import brand_picture
@@ -420,6 +433,7 @@ def _make_from(candidates: list[dict]) -> int:
                 "post_source": c.get("source", ""),  # D-91: the 18:00 guide carousel takes the same topic first
                 "picture_source": chain["step"],  # D-93
                 **({"proof_kind": "brand"} if chain["step"] == "experiences" else {}),
+                **({"proof_kind": "illustration"} if chain["step"] == "made" else {}),
                 **({"experiences": chain["experiences"]} if chain.get("experiences") else {})}
         script = _gated_script(product, page, tool, capture)
         if script is None:

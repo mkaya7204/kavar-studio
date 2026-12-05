@@ -56,6 +56,19 @@ def _ledger_in_tmp(monkeypatch, tmp_path):
         raise AssertionError("a test tried to call ElevenLabs (D-46)")
 
     monkeypatch.setattr(tts_engine.requests, "post", _no_network)
+    # D-93 / D-94: no test makes a picture (FLUX Space, Claude, a CPU model) or asks the App Store / Reddit archive /
+    # Bluesky / the web for one; a test that needs a route sets it itself
+    import guide_pictures
+    import made_pictures
+
+    for route in made_pictures.ROUTES:
+        monkeypatch.setattr(made_pictures, route, lambda topic, out: None)
+    monkeypatch.setattr(made_pictures, "_usable", lambda path, folder, topic: True)
+    monkeypatch.setattr(made_pictures, "_ask_claude", lambda prompt: "")  # #52: no test asks Claude for an idea
+    monkeypatch.setattr(guide_pictures, "app_store_screens", lambda names, folder: [])
+    monkeypatch.setattr(guide_pictures, "own_screens", lambda home, folder: [])
+    monkeypatch.setattr(guide_pictures, "user_screens", lambda product, topic, folder: [])
+    monkeypatch.setattr(guide_pictures, "experiences", lambda product, topic, url: [])
 
 
 @pytest.fixture

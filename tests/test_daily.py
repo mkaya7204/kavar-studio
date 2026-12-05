@@ -328,6 +328,8 @@ def test_guide_sources_d65_more_company_blogs_each_post_once(tmp_path, monkeypat
     monkeypatch.setattr(guide_reel, "SOURCES_PATH", sources)
     monkeypatch.setattr(guide_reel, "_items", lambda feed: [dict(post, source=feed["name"])])
     monkeypatch.setattr(guide_reel, "load_history", lambda: [])
+    monkeypatch.setattr(guide_reel, "load_titles", lambda: [])  # the real state/used_titles.json grows every day
+    monkeypatch.setattr(guide_reel, "returned_today", lambda: set())
     assert [i["url"] for i in guide_reel.fetch_guide()] == [post["url"]]
 
 

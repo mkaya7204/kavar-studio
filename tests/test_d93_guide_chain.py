@@ -53,7 +53,7 @@ def test_the_source_is_written_on_a_users_screenshot(tmp_path):
     assert "Reddit r/GeminiAI kullanıcısı (https://reddit.com/r/x/1)" in line and "denedik" not in line
 
 
-def _chain(monkeypatch, tmp_path, own=(), users=(), found=(), store=()):
+def _chain(monkeypatch, tmp_path, own=(), users=(), found=(), store=(), made=()):
     capture = {"pictures": [], "menu": [{"path": "x"}]}
 
     def frames(page, folder, topic=""):
@@ -65,6 +65,8 @@ def _chain(monkeypatch, tmp_path, own=(), users=(), found=(), store=()):
     monkeypatch.setattr(guide_reel, "WORK", tmp_path)
     monkeypatch.setattr(gp, "own_screens", lambda home, folder: list(own))
     monkeypatch.setattr(gp, "app_store_screens", lambda names, folder: list(store))
+    import made_pictures
+    monkeypatch.setattr(made_pictures, "make", lambda topic, folder, **k: list(made))
     monkeypatch.setattr(gp, "user_screens", lambda product, topic, folder: list(users))
     monkeypatch.setattr(gp, "experiences", lambda product, topic, url: list(found))
     import brand_picture
@@ -104,7 +106,7 @@ def test_every_producer_takes_the_chain():
     reel = (ROOT / "src" / "guide_reel.py").read_text(encoding="utf-8")
     carousel = (ROOT / "carousel.py").read_text(encoding="utf-8")
     assert "capture, chain = picture_chain(c, page, product)" in reel
-    assert "credit = _guide_picture_chain(item, article" in carousel
+    assert "credit = _picture_chain(item, article, out / \"article\", guide)" in carousel
 
 
 def test_candidate_help_centres_are_measured_before_they_join():
@@ -161,3 +163,12 @@ def test_users_image_posts_from_the_reddit_archive_and_bluesky(monkeypatch):
     assert [p["source"] for p in posts] == ["Reddit r/GeminiAI kullanıcısı", "Bluesky kullanıcısı @ayse.bsky.social"]
     assert posts[0]["post_url"] == "https://www.reddit.com/r/GeminiAI/c/1/x/"
     assert posts[1]["post_url"] == "https://bsky.app/profile/ayse.bsky.social/post/3k"
+
+
+def test_a_made_picture_comes_after_users_screenshots_and_before_the_logo(monkeypatch, tmp_path):
+    """D-94 (user 11-29): the made picture ("Temsili görsel") before the product's name / logo."""
+    found = [{"source": "Reddit", "url": "u", "finding": "f", "tone": "mixed"}]
+    capture, chain = _chain(monkeypatch, tmp_path, found=found,
+                            made=[{"path": "m.png", "route": "flux", "label": "Temsili görsel"}])
+    assert chain["step"] == "made" and capture["pictures"] == ["m.png"] and capture["menu"] == []
+    assert "Temsili görsel" in guide_reel.chain_note(chain)

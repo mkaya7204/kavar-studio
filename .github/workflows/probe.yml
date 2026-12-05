@@ -6,6 +6,9 @@ on:
       voice:
         description: "yes = George says 'Merhaba.' once per key (~8 credits each). D-65: default no, tests never spend voice"
         default: "no"
+      images:
+        description: "routes = every picture route on three topics (11-29); brief = FLUX old way vs idea-first (#52); kaggle = the same on Kaggle's free GPU (12-05); segments = one picture per spoken sentence of a Reel (12-05)"
+        default: "routes"
 jobs:
   probe:
     runs-on: ubuntu-24.04
@@ -28,6 +31,8 @@ jobs:
             echo "followed -> $(curl -s -o /dev/null -L -w '%{http_code} %{url_effective}' -A "$UA" --max-time 20 "$r")"
           done
       - uses: actions/checkout@v7
+      - name: Cloud runner (drop the PC-only hook, D-49)
+        run: rm -f .claude/settings.json
       - name: Help centres for the guide pool (D-93) - status, article links found, first titles
         run: |
           pip install -q requests
@@ -109,6 +114,50 @@ jobs:
           get("reader -> reddit", "https://r.jina.ai/https://www.reddit.com/r/GeminiAI/")
           get("reader -> x.com", "https://r.jina.ai/https://x.com/GeminiApp")
           PY
+      - name: More AI tool sources and picture routes (D-94) - status, items, a sample
+        run: |
+          python3 - <<'PY'
+          import json, re, requests, urllib.parse
+          UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0 Safari/537.36"}
+          def get(name, url, **kw):
+              try:
+                  r = requests.get(url, headers=UA, timeout=40, **kw)
+                  print(f"{r.status_code} {len(r.content):9d} bytes  {r.headers.get('content-type','')[:24]:24s} {name}")
+                  return r
+              except Exception as exc:
+                  print(f"ERR {name} {type(exc).__name__}")
+          print("== tool sources")
+          r = get("HF trending Spaces", "https://huggingface.co/api/spaces", params={"sort": "trendingScore", "limit": 20})
+          if r is not None and r.ok: print("     ", [s.get("id") for s in r.json()[:6]])
+          r = get("HF daily papers", "https://huggingface.co/api/daily_papers")
+          if r is not None and r.ok: print("     ", [p.get("title", "")[:50] for p in r.json()[:3]])
+          r = get("HN Algolia Show HN AI", "https://hn.algolia.com/api/v1/search_by_date", params={"query": "AI", "tags": "show_hn", "hitsPerPage": 20})
+          if r is not None and r.ok: print("     ", [h.get("title", "")[:50] for h in r.json().get("hits", [])[:4]])
+          get("Product Hunt AI topic feed", "https://www.producthunt.com/feed?category=artificial-intelligence")
+          get("GitHub trending page", "https://github.com/trending?since=daily")
+          for name, url in (("BetaList", "https://betalist.com/feed"), ("There's An AI For That new", "https://theresanaiforthat.com/new/"),
+                            ("Futurepedia new", "https://www.futurepedia.io/ai-tools/new"), ("Toolify new", "https://www.toolify.ai/new"),
+                            ("Uneed", "https://www.uneed.best/"), ("Fazier", "https://fazier.com/"), ("Peerlist launchpad", "https://peerlist.io/launchpad"),
+                            ("AlternativeTo new AI", "https://alternativeto.net/category/ai-tools/"), ("Ben's Bites", "https://www.bensbites.com/feed"),
+                            ("TLDR AI", "https://tldr.tech/api/rss/ai"), ("Product Hunt newsletter", "https://www.producthunt.com/newsletters/feed")):
+              get(name, url)
+          r = get("Arctic Shift r/SideProject AI", "https://arctic-shift.photon-reddit.com/api/posts/search", params={"subreddit": "SideProject", "query": "AI", "limit": 10})
+          if r is not None and r.ok: print("     ", [p.get("title", "")[:50] for p in r.json().get("data", [])[:3]])
+          r = get("Arctic Shift r/aitools", "https://arctic-shift.photon-reddit.com/api/posts/search", params={"subreddit": "AItools", "limit": 10})
+          if r is not None and r.ok: print("      posts", len(r.json().get("data", [])))
+          print("== ready pictures (free licence)")
+          r = get("Openverse images", "https://api.openverse.org/v1/images/", params={"q": "smartphone chat", "license_type": "commercial", "page_size": 5})
+          if r is not None and r.ok:
+              for x in r.json().get("results", [])[:2]: print("     ", x.get("license"), x.get("creator"), x.get("url"))
+          r = get("Wikimedia Commons", "https://commons.wikimedia.org/w/api.php", params={"action": "query", "list": "search", "srsearch": "artificial intelligence", "srnamespace": 6, "format": "json", "srlimit": 3})
+          if r is not None and r.ok: print("     ", [s["title"] for s in r.json().get("query", {}).get("search", [])])
+          get("Unsplash (no key)", "https://api.unsplash.com/search/photos?query=ai")
+          get("Pexels (no key)", "https://api.pexels.com/v1/search?query=ai")
+          print("== made pictures (free, no key)")
+          prompt = urllib.parse.quote("flat editorial illustration, a phone screen with a chat assistant sending a message, clean, no text")
+          r = get("Pollinations image", f"https://image.pollinations.ai/prompt/{prompt}", params={"width": 1080, "height": 1350, "nologo": "true", "seed": 7})
+          get("HF inference FLUX (no token)", "https://router.huggingface.co/hf-inference/models/black-forest-labs/FLUX.1-schnell")
+          PY
       - name: ElevenLabs accounts (credits left and refill date; George speaks only with voice=yes)
         env:
           SPEAK: ${{ inputs.voice }}
@@ -128,3 +177,55 @@ jobs:
             fi
             echo "key $n: $(echo "$s" | python3 -c 'import json,sys; d=json.load(sys.stdin); import datetime as t; r=d.get("next_character_count_reset_unix"); print(d.get("tier"), "used", d.get("character_count"), "of", d.get("character_limit"), "| refills", t.datetime.fromtimestamp(r, t.timezone.utc).strftime("%Y-%m-%d %H:%M UTC") if r else "?") if "tier" in d else print("error", str(d)[:200])')  | George voice HTTP $v"
           done
+  # D-94 (user 11-29: "başka çözüm yok mu görsel üretim için"): free ways to MAKE a picture from the cloud without a
+  # new account: OpenRouter (key set), the official FLUX Space, a small open model on the runner's CPU, Pollinations,
+  # an SVG drawn by Claude. Each picture goes into the artifact.
+  imagegen:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 80
+    env:
+      CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+      KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+    steps:
+      - uses: actions/checkout@v7
+      - name: Cloud runner (drop the PC-only hook, D-49)
+        run: rm -f .claude/settings.json
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "22"
+      - name: Tools
+        run: |
+          pip install -q requests pillow gradio_client==2.7.2 playwright
+          python -m playwright install --with-deps chromium >/dev/null 2>&1
+          npm install -g @anthropic-ai/claude-code@2.1.301 >/dev/null 2>&1 && claude --version
+          pip install -q --index-url https://download.pytorch.org/whl/cpu torch
+          pip install -q diffusers transformers accelerate kaggle
+      - name: The same three topics with every route, one sheet (user 11-29 "hepsiyle örnek aynı görsel yap")
+        if: github.event.inputs.images == 'routes'
+        continue-on-error: true
+        run: python scripts/imagegen_compare.py
+      - name: "#52 the same topics, old prompt vs idea first (user 12-04 'başla')"
+        if: github.event.inputs.images == 'brief'
+        continue-on-error: true
+        run: python scripts/brief_compare.py
+      - name: "A picture per spoken sentence of a Reel (user 12-05 'evet başla')"
+        if: github.event.inputs.images == 'segments'
+        continue-on-error: true
+        run: python scripts/segment_pictures.py
+      - name: "#52 on Kaggle's free GPU, all pictures in one run (user 12-05 'kaggle denesen')"
+        if: github.event.inputs.images == 'kaggle'
+        continue-on-error: true
+        env:
+          DRAWER: kaggle
+        run: python scripts/brief_compare.py
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: imagegen-probe
+          path: out/
+          retention-days: 3

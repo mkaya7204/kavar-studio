@@ -470,6 +470,51 @@ def fetch_news_tools(limit: int = NEWS_TOOLS, skip: set[str] | None = None) -> l
     return out
 
 
+# D-94 (user 11-29: "bir sürü AI araçları var, sen sadece birkaç tanesini takibe alıyorsun ... niş konularda veya özel
+# alanlarda"): measured open from the cloud (probe 46199838696): Product Hunt's AI topic feed (more than the front page)
+# and Hugging Face's trending Spaces (new, often niche AI demos anyone can run in the browser).
+PH_AI_FEED = "https://www.producthunt.com/feed?category=artificial-intelligence"
+HF_SPACES = "https://huggingface.co/api/spaces"
+HF_TOOLS = 3
+HF_SKIP = re.compile(r"face ?swap|nsfw|undress|nude|deepfake|porn|leaderboard|arena|benchmark|duplicate|template",
+                     re.I)
+
+
+def _hf_space_tool(space: dict) -> Tool | None:
+    sid = space.get("id") or ""
+    card = space.get("cardData") or {}
+    name = (card.get("title") or sid.split("/")[-1]).strip()
+    desc = (card.get("short_description") or "").strip()
+    text = f"{sid} {name} {desc}"
+    if not sid or not name or HF_SKIP.search(text) or space.get("disabled"):
+        return None
+    return Tool(tool_name=name[:40], tag_line=(desc or name)[:200], website_url=f"https://huggingface.co/spaces/{sid}",
+                description=desc or name, source="Hugging Face Spaces",
+                discussion_url=f"https://huggingface.co/spaces/{sid}/discussions")
+
+
+def fetch_hf_spaces(limit: int = HF_TOOLS, skip: set[str] | None = None) -> list[Tool]:
+    """The week's trending Hugging Face Spaces (AI demos people run in the browser), most trending first."""
+    if limit <= 0:
+        return []
+    try:
+        resp = requests.get(HF_SPACES, params={"sort": "trendingScore", "limit": 40, "full": "true"},
+                            headers=HEADERS, timeout=TIMEOUT)
+        resp.raise_for_status()
+        spaces = resp.json()
+    except (requests.RequestException, ValueError) as exc:
+        print(f"[fetcher] Hugging Face Spaces failed ({exc}).")
+        return []
+    out: list[Tool] = []
+    for space in spaces if isinstance(spaces, list) else []:
+        tool = _hf_space_tool(space)
+        if tool and not already_used(tool.tool_name, skip or set()) and                 all(_fold(t.tool_name) != _fold(tool.tool_name) for t in out):
+            out.append(tool)
+        if len(out) >= limit:
+            break
+    return out
+
+
 def fetch_latest_tools(limit: int = 3, use_sample: bool = False, verbose: bool = False,
                        exclude: set[str] | None = None) -> list[dict]:
     """Return up to `limit` recent SaaS / AI tools as JSON-serialisable dicts.
@@ -481,11 +526,24 @@ def fetch_latest_tools(limit: int = 3, use_sample: bool = False, verbose: bool =
     tools: list[Tool] = []
     if not use_sample:
         try:
-            resp = requests.get(FEED_URL, headers=HEADERS, timeout=TIMEOUT)
-            resp.raise_for_status()
-            root = ET.fromstring(resp.content)
             skip = {_fold(n) for n in exclude or ()}
-            for entry in root.findall("a:entry", ATOM_NS):
+            feeds: list[list] = []
+            for feed in (FEED_URL, PH_AI_FEED):  # D-94: the AI topic feed adds launches the front page misses
+                try:
+                    resp = requests.get(feed, headers=HEADERS, timeout=TIMEOUT)
+                    resp.raise_for_status()
+                    feeds.append(ET.fromstring(resp.content).findall("a:entry", ATOM_NS))
+                except (requests.RequestException, ET.ParseError) as exc:
+                    if feed == FEED_URL:
+                        raise
+                    print(f"[fetcher] Product Hunt AI feed failed ({exc}).")
+            # one from each feed in turn, so the AI feed is not cut off when the front page fills the limit
+            entries = [e for group in __import__("itertools").zip_longest(*feeds) for e in group if e is not None]
+            seen_titles: set[str] = set()
+            for entry in entries:
+                if _fold(entry.findtext("a:title", "", ATOM_NS)) in seen_titles:
+                    continue
+                seen_titles.add(_fold(entry.findtext("a:title", "", ATOM_NS)))
                 if already_used(entry.findtext("a:title", "", ATOM_NS), skip):
                     continue  # already made into a video
                 tool, reason = _parse_entry(entry)
@@ -503,6 +561,7 @@ def fetch_latest_tools(limit: int = 3, use_sample: bool = False, verbose: bool =
         # D-82 (#26): GitHub and the news channels too
         tools += fetch_github(GH_TOOLS, {_fold(n) for n in exclude or ()} | {_fold(t.tool_name) for t in tools})
         tools += fetch_news_tools(NEWS_TOOLS, {_fold(n) for n in exclude or ()} | {_fold(t.tool_name) for t in tools})
+        tools += fetch_hf_spaces(HF_TOOLS, {_fold(n) for n in exclude or ()} | {_fold(t.tool_name) for t in tools})
 
     if len(tools) < limit:
         if not use_sample:

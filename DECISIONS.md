@@ -954,3 +954,55 @@ the decisions that are currently locked; this file explains why they exist and h
   (D-77 brand); the writer is told never to say we tried it; article_capture reads a refused page with a plain
   request when the reader fails (help.openai.com, 11-28).
 - **Guarded by:** tests/test_d93_guide_chain.py (12 tests on the 11-28 cases).
+
+## D-94 (2026-11-29): many more AI tools and projects, and pictures for every post that has none of its own
+- **The user** (11-29, after D-93): "bir sürü AI araçları var, sen sadece birkaç tanesini takibe alıyorsun, üstelik
+  sürekli yeni AI projeleri, yeni AI piyasaya sunuluyor, niş konularda veya özel alanlarda olsun ortaya çıkıyor;
+  kendilerinin bizzat görselleri yoksa hazır görsel alırız ya da bir yerden görsel oluştursun, alakalı olacak veya
+  anlattığın konu içeriğine uygun görseller yapıp hem karusellerde hem de Reel'de kullanılır; bu konuyu sadece
+  rehber konsepti için demiyorum".
+- **Why (records):** tool candidates come from Product Hunt, Show HN (4), GitHub search and news; 11-28 production lost
+  ChickyTutor ("no clean proof image"), snibl ("no product screens") and Woomool before writing, and every guide topic
+  for "no usable picture" (D-93).
+- **Plan:** (1) more tool / project sources, each measured from the cloud first (probe.yml); (2) one picture chain for
+  every producer (tool Reel, news carousel, guide Reel / carousel): own pictures -> App Store / own capture -> users'
+  public screenshots (D-93) -> ready pictures with a free licence (source and licence named) -> pictures made for the
+  post (our own designed cards from the content, or a free AI image route), always labelled as illustrative and never
+  presented as the product's real screen; (3) shown to the user on a dry run before main.
+- **Picture order (the user, 11-29, after seeing the same three topics made with every route, probe 46201532906, one
+  by one):** "flux, Claude çizimi, kendi modelimiz, hazır görsel, sonrası kafana göre" -> src/made_pictures.py ROUTES:
+  FLUX.1-schnell official Space (5 s), Claude's SVG drawing (~23 s), SD-Turbo on the runner CPU (~20 s), Openverse
+  free-licence photo (photographer + licence on it), then SD 3.5 Space, Pollinations (402 on 2 of 3). No account, no key.
+- **Changes D-38's "no product screen = skipped":** the tool Reel now makes a picture first and is skipped
+  only when no route gives one (still before a script or a voice).
+- **Built:** sources: Product Hunt AI feed (interleaved with the front page), Hugging Face trending Spaces (no face
+  swap / nsfw) in src/fetcher.py; src/made_pictures.py (picture_gate refuses logos / money, 'Temsili görsel' on a strip
+  under the picture, proof_kind 'illustration'); wired into the tool Reel, guide_reel.picture_chain (after users'
+  screenshots, before the logo) and the carousel picture chain (every carousel with no picture); the Reel and carousel
+  editors never reject an illustration for not being the real screen, still for logos, fake text, faces, prices or
+  being called real.
+- **Guarded by:** tests/test_d94_sources.py, tests/test_d94_made_pictures.py, tests/test_product_images.py (updated to
+  the user's change), tests/conftest.py (no test makes a picture or asks the network for one).
+
+## D-94 (#52) idea before drawing — 2026-12-05 00:30 TRT (branch rehber-kaynak)
+- The user (11-29): "sadece okuyucuya yada izleyiciye konuyu yada markanın işleyişini kafasında canlanması içindir birebir
+  gerçekliği göstermek için değil ... gerçek örnekler inceleyip ... nasıl yapılır öğrenirsin"; 12-04 night: "başla".
+- Studied: editorial illustrators find the idea first (list the words around the story's point, one simple metaphor,
+  simple composition); Better Images of AI (no white robots, glowing brains, falling code; show people and the real
+  task); BFL's FLUX guide (subject first, one fixed style block at the end holds a series, hex colours hold a palette).
+- Built: `made_pictures.brief` (Claude as art director: one idea + an English scene, clichés refused) before every
+  drawing route; one KAVAR series style (paper #f7f7f5, ink #17130f, accent #ff6b3d); the callers pass the story's
+  summary. The free-photo route still searches the topic's words. Tests: tests/test_d94_made_pictures.py (#52 part).
+- Evidence step: probe.yml images=brief (scripts/brief_compare.py), old vs new sheet shown to the user before main.
+
+## Kaggle GPU for made pictures (#52) — 2026-12-05 ~15:00 TRT
+- The user: "başka bir yer bul görsel kotası bukadar sınırlı olmsı sıkıntılı bunun yerine kaggle denesen".
+- Record: probes 47495158317 (0 of 10) and 47510365244 (3 of 10) stopped on the free HF ZeroGPU quota. The repo has no
+  HF_TOKEN secret at all (gh secret list, 12-05), so every FLUX call runs as an anonymous visitor, production too.
+- Built on rehber-kaynak: `src/kaggle_draw.py` pushes `scripts/kaggle_flux/draw.py` as a private Kaggle GPU kernel
+  (T4, internet on) with the prompts filled in; one run draws the whole batch with FLUX.1-schnell (T5 on CPU fp32,
+  transformer 4-bit nf4 fp16 on the GPU, 4 steps, 896x1120), the cloud job waits for it and downloads <key>.png.
+  Needs GitHub secrets KAGGLE_USERNAME / KAGGLE_KEY (the user's Kaggle account, phone-verified for GPU).
+  probe.yml images=kaggle runs the #52 old-vs-idea-first sheet this way.
+- Not in production yet: first a probe must show the pictures; then production gets one batch per day.
+- Tests: tests/test_kaggle_draw.py (kernel filled and valid, private + GPU, status words, nothing faked without keys).

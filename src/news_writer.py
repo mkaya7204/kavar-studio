@@ -309,6 +309,7 @@ def _user_message(article: dict) -> str:
             f"Article text:\n{article['text']}"
             + (f"\n\n{article['trial_note']}" if article.get("trial_note") else "")
             + (f"\n\n{article['guide_note']}" if article.get("guide_note") else "")
+            + (f"\n\n{article['picture_note']}" if article.get("picture_note") else "")  # D-93 / D-94
             + _forced_style())
 
 
