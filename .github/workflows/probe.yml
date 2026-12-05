@@ -7,7 +7,7 @@ on:
         description: "yes = George says 'Merhaba.' once per key (~8 credits each). D-65: default no, tests never spend voice"
         default: "no"
       images:
-        description: "routes = every picture route on three topics (11-29); brief = FLUX old way vs idea-first (#52)"
+        description: "routes = every picture route on three topics (11-29); brief = FLUX old way vs idea-first (#52); kaggle = the same on Kaggle's free GPU (12-05)"
         default: "routes"
 jobs:
   probe:
@@ -182,10 +182,12 @@ jobs:
   # an SVG drawn by Claude. Each picture goes into the artifact.
   imagegen:
     runs-on: ubuntu-24.04
-    timeout-minutes: 60
+    timeout-minutes: 80
     env:
       CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
       HF_TOKEN: ${{ secrets.HF_TOKEN }}
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+      KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
     steps:
       - uses: actions/checkout@v7
       - name: Cloud runner (drop the PC-only hook, D-49)
@@ -202,14 +204,20 @@ jobs:
           python -m playwright install --with-deps chromium >/dev/null 2>&1
           npm install -g @anthropic-ai/claude-code@2.1.301 >/dev/null 2>&1 && claude --version
           pip install -q --index-url https://download.pytorch.org/whl/cpu torch
-          pip install -q diffusers transformers accelerate
+          pip install -q diffusers transformers accelerate kaggle
       - name: The same three topics with every route, one sheet (user 11-29 "hepsiyle örnek aynı görsel yap")
-        if: github.event.inputs.images != 'brief'
+        if: github.event.inputs.images == 'routes'
         continue-on-error: true
         run: python scripts/imagegen_compare.py
       - name: "#52 the same topics, old prompt vs idea first (user 12-04 'başla')"
         if: github.event.inputs.images == 'brief'
         continue-on-error: true
+        run: python scripts/brief_compare.py
+      - name: "#52 on Kaggle's free GPU, all pictures in one run (user 12-05 'kaggle denesen')"
+        if: github.event.inputs.images == 'kaggle'
+        continue-on-error: true
+        env:
+          DRAWER: kaggle
         run: python scripts/brief_compare.py
       - uses: actions/upload-artifact@v7
         if: always()

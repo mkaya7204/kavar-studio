@@ -3,6 +3,7 @@ way ("Product: headline" + a generic style) and the new way (an art director's i
 the KAVAR series style). One sheet: a row per topic, old | new, the idea written under the new one. Runs in probe.yml's
 imagegen job with images=brief; writes out/."""
 import json
+import os
 import sys
 import time
 from pathlib import Path
@@ -11,6 +12,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "src"))
 import made_pictures as mp  # noqa: E402
+import kaggle_draw  # noqa: E402  user 12-05: Kaggle's free GPU instead of the 3-a-day HF quota
 
 OUT = Path("out")
 OUT.mkdir(exist_ok=True)
@@ -41,7 +43,31 @@ def draw(prompt: str, out: Path) -> str:
         return f"{type(exc).__name__} {str(exc)[:120]}"
 
 
+def main_kaggle() -> None:
+    """All ten pictures in one Kaggle run (DRAWER=kaggle)."""
+    prompts = {}
+    for t in TOPICS:
+        row = LOG.setdefault(t["key"], {"topic": t["topic"]})
+        prompts[f"{t['key']}_old"] = f"{t['topic']}. {OLD_STYLE}"
+        idea = mp.brief(t["topic"], t["context"])
+        row.update(idea)
+        if idea:
+            prompts[f"{t['key']}_new"] = f"{idea['scene']}. {mp.STYLE}"
+        else:
+            row["new"] = "no idea from Claude"
+    start = time.time()
+    got = kaggle_draw.draw_batch(prompts, OUT)
+    LOG["_kaggle"] = {"minutes": round((time.time() - start) / 60, 1)}
+    for key, note in got.items():
+        topic, kind = key.rsplit("_", 1)
+        LOG[topic][kind] = note
+    (OUT / "log.json").write_text(json.dumps(LOG, ensure_ascii=False, indent=1), encoding="utf-8")
+    sheet()
+
+
 def main() -> None:
+    if os.getenv("DRAWER") == "kaggle":
+        return main_kaggle()
     for t in TOPICS:
         row = LOG.setdefault(t["key"], {"topic": t["topic"]})
         row["old"] = draw(f"{t['topic']}. {OLD_STYLE}", OUT / f"{t['key']}_old.webp")
@@ -70,6 +96,7 @@ def sheet() -> None:
         for c, kind in enumerate(("old", "new")):
             x = c * (w + 30)
             p = OUT / f"{t['key']}_{kind}.webp"
+            p = p if p.exists() else p.with_suffix(".png")
             if p.exists():
                 with Image.open(p) as im:
                     img.paste(im.convert("RGB").resize((w, h)), (x, y))
