@@ -7,7 +7,7 @@ on:
         description: "yes = George says 'Merhaba.' once per key (~8 credits each). D-65: default no, tests never spend voice"
         default: "no"
       images:
-        description: "routes = every picture route on three topics (11-29); brief = FLUX old way vs idea-first (#52); kaggle = the same on Kaggle's free GPU (12-05)"
+        description: "routes = every picture route on three topics (11-29); brief = FLUX old way vs idea-first (#52); kaggle = the same on Kaggle's free GPU (12-05); segments = one picture per spoken sentence of a Reel (12-05)"
         default: "routes"
 jobs:
   probe:
@@ -213,6 +213,10 @@ jobs:
         if: github.event.inputs.images == 'brief'
         continue-on-error: true
         run: python scripts/brief_compare.py
+      - name: "A picture per spoken sentence of a Reel (user 12-05 'evet başla')"
+        if: github.event.inputs.images == 'segments'
+        continue-on-error: true
+        run: python scripts/segment_pictures.py
       - name: "#52 on Kaggle's free GPU, all pictures in one run (user 12-05 'kaggle denesen')"
         if: github.event.inputs.images == 'kaggle'
         continue-on-error: true
