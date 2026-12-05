@@ -27,6 +27,7 @@ def test_status_words():
 def test_without_keys_nothing_is_faked(tmp_path, monkeypatch):
     monkeypatch.delenv("KAGGLE_USERNAME", raising=False)
     monkeypatch.delenv("KAGGLE_KEY", raising=False)
+    monkeypatch.delenv("KAGGLE_API_TOKEN", raising=False)
     got = kaggle_draw.draw_batch({"a": "x"}, tmp_path)
-    assert got == {"a": "kaggle not set up (KAGGLE_USERNAME / KAGGLE_KEY)"}
+    assert got == {"a": "kaggle not set up (KAGGLE_USERNAME / KAGGLE_API_TOKEN)"}
     assert not list(tmp_path.glob("*.png"))

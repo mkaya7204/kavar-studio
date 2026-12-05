@@ -3,8 +3,8 @@
 T4 for ~30 h a week. One kernel run draws a whole batch, because starting it and loading FLUX takes minutes.
 
 draw_batch({key: prompt}, folder) pushes scripts/kaggle_flux/draw.py with the prompts filled in, waits for the run on
-Kaggle (this runs in the cloud job, never on the PC) and downloads <key>.png. Needs KAGGLE_USERNAME and KAGGLE_KEY
-(GitHub secrets). Returns {key: status}; a missing picture is never faked."""
+Kaggle (this runs in the cloud job, never on the PC) and downloads <key>.png. Needs KAGGLE_USERNAME and KAGGLE_API_TOKEN
+(GitHub secrets; the old KAGGLE_KEY works too). Returns {key: status}; a missing picture is never faked."""
 from __future__ import annotations
 
 import json
@@ -22,7 +22,9 @@ SIZE = (896, 1120)  # 4:5, both sides a multiple of 16 for FLUX
 
 
 def ready() -> bool:
-    return bool(os.getenv("KAGGLE_USERNAME") and os.getenv("KAGGLE_KEY") and shutil.which("kaggle"))
+    """Kaggle's new API token (KAGGLE_API_TOKEN, CLI >= 1.8) or the old kaggle.json key (KAGGLE_KEY), plus the user."""
+    key = os.getenv("KAGGLE_API_TOKEN") or os.getenv("KAGGLE_KEY")
+    return bool(os.getenv("KAGGLE_USERNAME") and key and shutil.which("kaggle"))
 
 
 def kernel_files(prompts: dict[str, str], folder: Path, user: str) -> None:
@@ -50,7 +52,7 @@ def draw_batch(prompts: dict[str, str], folder: Path, wait_min: int = 45) -> dic
     if not prompts:
         return {}
     if not ready():
-        return {k: "kaggle not set up (KAGGLE_USERNAME / KAGGLE_KEY)" for k in prompts}
+        return {k: "kaggle not set up (KAGGLE_USERNAME / KAGGLE_API_TOKEN)" for k in prompts}
     user = os.environ["KAGGLE_USERNAME"]
     folder.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory() as tmp:
