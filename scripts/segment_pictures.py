@@ -83,6 +83,7 @@ def main() -> None:
             got = {}
         scene = str(got.get("scene") or sentence)
         row = LOG[key] = {"sentence": sentence, "shows": got.get("shows", ""), "scene": scene}
+        row["cloudflare"] = draw(mp.cloudflare, scene, OUT / f"{key}_cloudflare.png")
         row["pollinations"] = draw(mp.pollinations, scene, OUT / f"{key}_pollinations.png")
         row["flux"] = draw(mp.flux, scene, OUT / f"{key}_flux.png")
         print(json.dumps(row, ensure_ascii=False), flush=True)
@@ -92,7 +93,9 @@ def main() -> None:
 
 def sheet() -> None:
     w, h, left = 360, 450, 330
-    img = Image.new("RGB", (left + 2 * (w + 20), 50 + len(SEGMENTS) * (h + 20)), "white")
+    routes = [r for r in ("cloudflare", "flux", "pollinations") if any((OUT / f"{k}_{r}.png").exists() for k in SEGMENTS)]
+    routes = routes or ["flux"]
+    img = Image.new("RGB", (left + len(routes) * (w + 20), 50 + len(SEGMENTS) * (h + 20)), "white")
     d = ImageDraw.Draw(img)
     try:
         big = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", 22)
@@ -100,8 +103,8 @@ def sheet() -> None:
     except OSError:
         big = small = ImageFont.load_default()
     d.text((10, 12), "Seslendirme", fill="black", font=big)
-    d.text((left, 12), "Pollinations", fill="black", font=big)
-    d.text((left + w + 20, 12), "FLUX", fill="black", font=big)
+    for c, route in enumerate(routes):
+        d.text((left + c * (w + 20), 12), {"flux": "FLUX (Kaggle/HF)"}.get(route, route.title()), fill="black", font=big)
     for i, key in enumerate(SEGMENTS):
         y = 50 + i * (h + 20)
         row = LOG.get(key, {}) if isinstance(LOG.get(key), dict) else {}
@@ -115,7 +118,7 @@ def sheet() -> None:
         for k, t in enumerate(lines):
             d.text((10, y + 10 + k * 24), t, fill="black", font=small)
         d.text((10, y + 30 + len(lines) * 24), "→ " + row.get("shows", "")[:30], fill="#c2421c", font=small)
-        for c, route in enumerate(("pollinations", "flux")):
+        for c, route in enumerate(routes):
             p = OUT / f"{key}_{route}.png"
             x = left + c * (w + 20)
             if p.exists():

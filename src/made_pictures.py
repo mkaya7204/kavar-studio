@@ -136,6 +136,29 @@ def openverse(topic: str, out: Path) -> tuple[Path, str] | None:
     return None
 
 
+def cloudflare(topic: str, out: Path) -> Path | None:
+    """FLUX.1-schnell on Cloudflare Workers AI's free daily allowance (user 12-05 opened the account; secrets
+    CLOUDFLARE_ACCOUNT_ID / CLOUDFLARE_API_TOKEN)."""
+    import base64
+
+    import requests
+
+    account, token = os.getenv("CLOUDFLARE_ACCOUNT_ID"), os.getenv("CLOUDFLARE_API_TOKEN")
+    if not (account and token):
+        return None
+    r = requests.post(f"https://api.cloudflare.com/client/v4/accounts/{account}/ai/run/@cf/black-forest-labs/flux-1-schnell",
+                      headers={"Authorization": f"Bearer {token}"}, json={"prompt": f"{topic}. {STYLE}"[:2048], "steps": 8},
+                      timeout=120)
+    if not r.ok:
+        print(f"   [made] cloudflare: HTTP {r.status_code} {r.text[:160]}")
+        return None
+    image = (r.json().get("result") or {}).get("image")
+    if not image:
+        return None
+    out.write_bytes(base64.b64decode(image))
+    return out
+
+
 def pollinations(topic: str, out: Path) -> Path | None:
     import urllib.parse
 
@@ -206,7 +229,7 @@ def make(topic: str, folder: Path | str, routes: tuple[str, ...] = ROUTES, conte
 
     folder = Path(folder)
     folder.mkdir(parents=True, exist_ok=True)
-    makers = {"flux": flux, "claude": claude, "cpu": cpu, "openverse": openverse, "sd35": sd35,
+    makers = {"cloudflare": cloudflare, "flux": flux, "claude": claude, "cpu": cpu, "openverse": openverse, "sd35": sd35,
               "pollinations": pollinations}
     idea = brief(topic, context) if any(r != "openverse" for r in routes) else {}
     for route in routes:
