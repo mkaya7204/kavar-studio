@@ -4,6 +4,7 @@ while it is said. Example before anything goes live: the 5 Dec 20:30 Audio Overv
 script.json). Each sentence -> Claude writes a scene from the sentence's own words -> Pollinations (no quota) and
 FLUX (HF, a few a day) draw it. One sheet: a row per sentence. Runs in probe.yml with images=segments; writes out/."""
 import json
+import os
 import re
 import sys
 import time
@@ -13,6 +14,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "src"))
 import made_pictures as mp  # noqa: E402
+import kaggle_draw  # noqa: E402
 
 OUT = Path("out")
 OUT.mkdir(exist_ok=True)
@@ -44,7 +46,34 @@ def draw(fn, scene: str, out: Path) -> str:
         return f"{type(exc).__name__} {str(exc)[:100]}"
 
 
+def scene_for(sentence: str) -> dict:
+    text = mp._ask_claude(PROMPT.format(topic=TOPIC, sentence=sentence))
+    m = re.search(r"\{.*\}", text, re.S)
+    try:
+        return json.loads(m.group(0)) if m else {}
+    except ValueError:
+        return {}
+
+
+def main_kaggle() -> None:
+    """DRAWER=kaggle: every sentence drawn by FLUX on Kaggle's free GPU in one run (user 12-05, keys added)."""
+    prompts = {}
+    for key, sentence in SEGMENTS.items():
+        got = scene_for(sentence)
+        scene = str(got.get("scene") or sentence)
+        LOG[key] = {"sentence": sentence, "shows": got.get("shows", ""), "scene": scene, "pollinations": "-"}
+        prompts[f"{key}_flux"] = f"{scene}. {mp.STYLE}"
+    start = time.time()
+    for name, note in kaggle_draw.draw_batch(prompts, OUT).items():
+        LOG[name.rsplit("_", 1)[0]]["flux"] = note
+    LOG["_kaggle_minutes"] = round((time.time() - start) / 60, 1)
+    (OUT / "log_segments.json").write_text(json.dumps(LOG, ensure_ascii=False, indent=1), encoding="utf-8")
+    sheet()
+
+
 def main() -> None:
+    if os.getenv("DRAWER") == "kaggle":
+        return main_kaggle()
     for key, sentence in SEGMENTS.items():
         text = mp._ask_claude(PROMPT.format(topic=TOPIC, sentence=sentence))
         m = re.search(r"\{.*\}", text, re.S)
@@ -75,7 +104,7 @@ def sheet() -> None:
     d.text((left + w + 20, 12), "FLUX", fill="black", font=big)
     for i, key in enumerate(SEGMENTS):
         y = 50 + i * (h + 20)
-        row = LOG.get(key, {})
+        row = LOG.get(key, {}) if isinstance(LOG.get(key), dict) else {}
         words, line, lines = row.get("sentence", "").split(), "", []
         for word in words:
             if len(line) + len(word) > 28:

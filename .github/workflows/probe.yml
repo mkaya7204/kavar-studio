@@ -218,6 +218,12 @@ jobs:
         if: github.event.inputs.images == 'segments'
         continue-on-error: true
         run: python scripts/segment_pictures.py
+      - name: "A picture per spoken sentence, drawn on Kaggle's free GPU (user 12-05, keys added)"
+        if: github.event.inputs.images == 'segments-kaggle'
+        continue-on-error: true
+        env:
+          DRAWER: kaggle
+        run: python scripts/segment_pictures.py
       - name: "#52 on Kaggle's free GPU, all pictures in one run (user 12-05 'kaggle denesen')"
         if: github.event.inputs.images == 'kaggle'
         continue-on-error: true
