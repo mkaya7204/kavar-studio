@@ -33,25 +33,15 @@ STYLE = ("flat editorial illustration in the style of a magazine spot illustrati
 # simple visual metaphor or the real everyday moment, simple composition) and what Better Images of AI asks for (no
 # white robots, glowing brains, falling code; show the people and the real task). Until 12-04 the model got only
 # "Product: headline" and drew a generic scene of it.
-BRIEF_PROMPT = """You are the art director of an Instagram page that explains AI products to Turkish readers. A post
-has no picture of its own, so an illustrator will draw one. The picture is there so the reader can PICTURE the topic or
-how the product works in their head at a glance; it is not a screenshot and never pretends to be one.
+BRIEF_PROMPT = """A post on an Instagram page about AI products has no picture of its own. Think of ONE simple picture
+that reminds the reader of the topic at a glance, so the screen is not empty (user 11-29 / 12-05: it only has to recall
+the topic, it is not a real screen). No prices or money in it (the page never shows prices).
 
 Story: {topic}
 Details: {context}
 
-Work like an editorial illustrator:
-1. List to yourself the words and everyday objects around the story's main point (what changes for the person using it).
-2. Pick ONE idea a reader gets in one second: either the real everyday moment (a person doing the task the product
-   helps with, shown from the task's side), or one simple visual metaphor that joins two familiar objects (for example
-   a document whose pages turn into sound waves for "listen to your notes").
-3. Never: robots, androids, glowing brains, circuit boards, falling code, holograms, sparkles as "AI", a laptop with a
-   generic chart, a crowd of icons, any screen with readable text, any real logo or product UI, money.
-4. One focal subject, simple composition, room around it. At most two people, seen from behind, from the side or as
-   simple shapes (no detailed faces).
-
 Answer with JSON only: {{"idea": "<the idea in one short Turkish sentence>", "scene": "<the scene for the image model in
-English, 25-60 words: subject, action, setting, composition; no style words, no colours>"}}"""
+English, 25-60 words: subject, action, setting, composition>"}}"""
 SVG_PROMPT = ("Write ONE standalone SVG (viewBox 0 0 1080 1350) illustrating: {topic}. Flat editorial style, 5-7 soft "
               "colours, simple clean shapes with some depth (shadows, layers), no text, no letters, no real logos, no "
               "detailed faces. Answer with the SVG only.")
@@ -160,14 +150,12 @@ def pollinations(topic: str, out: Path) -> Path | None:
 
 
 def _usable(path: str, folder: Path, topic: str) -> bool:
-    """No real company's logo and no money on it (picture_gate); unanswered = kept, the editor still looks."""
+    """Only the locked no-prices rule (§1.1): no money on it. User 12-05 ("sahte görsel konulmayacak ... şu görseller
+    konulmayacak diye salak salak şeyler"): nothing else refuses a made picture; unanswered = kept."""
     import picture_gate
 
     infos = picture_gate.inspect([path], folder, topic)
-    if not infos:
-        return True
-    info = infos[0]
-    return info.get("kind") != "logo" and not info.get("money")
+    return not infos or not infos[0].get("money")
 
 
 def _ask_claude(prompt: str) -> str:
@@ -192,12 +180,9 @@ def _ask_claude(prompt: str) -> str:
         return proc.stdout or ""
 
 
-CLICHES = re.compile(r"\b(robots?|android|humanoid|cyborg|brain|circuit|hologram|binary|matrix|falling code)\b", re.I)
-
-
 def brief(topic: str, context: str = "") -> dict:
-    """#52: the idea before the drawing. {"idea": Turkish line, "scene": English scene}; {} when Claude gives none or
-    falls back on a cliché (the routes then draw the topic itself, as before)."""
+    """#52: the idea before the drawing. {"idea": Turkish line, "scene": English scene}; {} when Claude gives none
+    (the routes then draw the topic itself, as before)."""
     import json
 
     text = _ask_claude(BRIEF_PROMPT.format(topic=topic[:300], context=(context or "-")[:900]))
@@ -207,8 +192,8 @@ def brief(topic: str, context: str = "") -> dict:
     except ValueError:
         got = {}
     scene = str(got.get("scene", "")).strip()
-    if not scene or CLICHES.search(scene):
-        print(f"   [made] brief: none{' (cliché: ' + scene[:80] + ')' if scene else ''}; drawing the topic itself")
+    if not scene:
+        print("   [made] brief: none; drawing the topic itself")
         return {}
     print(f"   [made] idea: {got.get('idea', '')} | scene: {scene[:160]}")
     return {"idea": str(got.get("idea", "")).strip(), "scene": scene}
@@ -242,7 +227,7 @@ def make(topic: str, folder: Path | str, routes: tuple[str, ...] = ROUTES, conte
         with Image.open(got) as im:  # webp from the Spaces: one format for the renderers
             im.convert("RGB").save(out)
         if not _usable(str(out), folder, topic):
-            print(f"   [made] {route}: refused by the picture check (logo or money)")
+            print(f"   [made] {route}: refused: money on it (no prices, §1.1)")
             continue
         stamp(str(out), label)
         print(f"   [made] {route}: OK in {time.time() - start:.0f}s ({label})")

@@ -83,15 +83,27 @@ def test_the_drawing_routes_draw_the_art_directors_scene_and_the_photo_route_sea
                     "openverse": "Gemini Notebook: Generate Audio Overview"}
 
 
-def test_a_cliche_scene_or_no_answer_falls_back_to_the_topic(monkeypatch, tmp_path):
+def test_any_scene_is_drawn_and_no_answer_falls_back_to_the_topic(monkeypatch, tmp_path):
+    """User 12-05: no extra bans on made pictures, the scene Claude gives is drawn."""
     monkeypatch.setattr(made_pictures, "_ask_claude", lambda prompt: '{"idea": "x", "scene": "a white robot with a '
                         'glowing brain types on a laptop"}')
-    assert made_pictures.brief("Qwen4 on device") == {}
+    assert made_pictures.brief("Qwen4 on device")["scene"].startswith("a white robot")
     monkeypatch.setattr(made_pictures, "_ask_claude", lambda prompt: "")
     assert made_pictures.brief("Qwen4 on device") == {}
 
 
-def test_the_brief_asks_for_one_idea_and_bans_the_ai_cliches():
+def test_only_money_refuses_a_made_picture(monkeypatch, tmp_path):
+    import importlib
+
+    import picture_gate
+    real = importlib.reload(made_pictures)._usable  # conftest stubs _usable for the other tests
+    monkeypatch.setattr(picture_gate, "inspect", lambda *a, **k: [{"kind": "logo", "money": False}])
+    assert real("x.png", tmp_path, "t")
+    monkeypatch.setattr(picture_gate, "inspect", lambda *a, **k: [{"kind": "mascot", "money": True}])
+    assert not real("x.png", tmp_path, "t")
+
+
+def test_the_brief_asks_for_one_picture_that_recalls_the_topic():
     p = made_pictures.BRIEF_PROMPT
-    assert "ONE idea" in p and "robots" in p and "glowing brains" in p and "falling code" in p
-    assert "#f7f7f5" in made_pictures.STYLE and "#ff6b3d" in made_pictures.STYLE and "no logos" in made_pictures.STYLE
+    assert "ONE simple picture" in p and "No prices" in p and "robots" not in p
+    assert "#f7f7f5" in made_pictures.STYLE and "#ff6b3d" in made_pictures.STYLE
