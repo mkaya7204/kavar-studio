@@ -283,8 +283,17 @@ def picture_chain(c: dict, page: dict, product: str) -> tuple[dict | None, dict]
     # D-94 (user 11-29): a picture made for the topic, in the user's order (FLUX, Claude's drawing, our own model, a
     # free-licence photo ...), labelled "Temsili görsel" on the picture; the words carry the facts
     import made_pictures
+    import made_watch
 
-    if made := made_pictures.make(f"{product}: {topic}", WORK / "chain" / "made", context=c.get("summary", "")):
+    made_pictures.ATTEMPTS.clear()
+    made_watch.record("start", kind="guide_reel", topic=f"{product}: {topic}", url=page.get("url", ""),
+                      why=f"no usable picture: company page, App Store / own capture "
+                          f"({gp.host(home) if home else 'no product page'}), users' screenshots {len(users)}")
+    made = made_pictures.make(f"{product}: {topic}", WORK / "chain" / "made", context=c.get("summary", ""))
+    if not made:
+        made_watch.record("drawn", kind="guide_reel", topic=product, wanted=1, made=0,
+                          routes="; ".join(made_pictures.ATTEMPTS), next="users' words + name / logo, else skipped")
+    if made:
         _place([made[0]["path"]], folder)
         print(f"   [pictures] step 4: a picture made for the topic ({made[0]['route']})")
         return ({"screenshot_path": str(folder / SHOT_NAMES[0]), "fullpage_path": str(folder / SHOT_NAMES[1]),
@@ -450,6 +459,10 @@ def _make_from(candidates: list[dict]) -> int:
                                                c.get("summary", "")):
                 capture = {**capture, **made_pictures.place_reel(pics, capture["proof_path"])}
                 print(f"   [pictures] a picture for each sentence: {len(pics)}")
+            import made_watch
+
+            made_watch.record("drawn", kind="guide_reel", topic=product, wanted=len(made_pictures.reel_lines(script)),
+                              made=len(set(pics)) if pics else 0, routes="; ".join(made_pictures.ATTEMPTS))
         TEMP_DIR.mkdir(parents=True, exist_ok=True)
         (TEMP_DIR / "script.json").write_text(json.dumps(script, indent=2, ensure_ascii=False), encoding="utf-8")
         (TEMP_DIR / "tool.json").write_text(json.dumps(tool, indent=2, ensure_ascii=False), encoding="utf-8")

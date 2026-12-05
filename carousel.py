@@ -183,6 +183,12 @@ def _picture_chain(item: dict, article: dict, folder: Path, guide: bool = True) 
             print(f"   [pictures] step 3: users' screenshots ({', '.join(u['source'] for u in users)})")
             return gp.credit_line(users)
     context = item.get("summary") or article.get("description") or (article.get("text") or "")[:600]
+    import made_watch
+
+    made_pictures.ATTEMPTS.clear()
+    made_watch.record("start", kind="guide_carousel" if guide else "news_carousel", topic=topic,
+                      url=item.get("url", ""), why="no picture on the page" + (", App Store / own capture / users' "
+                                                                              "screenshots none usable" if guide else ""))
     if made := made_pictures.make(f"{product}: {topic}" if product else topic, folder / "made", context=context):
         article["cover_path"] = made[0]["path"]
         article["cover_credit"] = made[0]["label"]
@@ -192,6 +198,9 @@ def _picture_chain(item: dict, article: dict, folder: Path, guide: bool = True) 
                                  "company's real picture: never describe it as a real screen or photo of the product.")
         print(f"   [pictures] a picture made for the story ({made[0]['route']})")
         return ""
+    made_watch.record("drawn", kind="guide_carousel" if guide else "news_carousel", topic=topic, wanted=1, made=0,
+                      routes="; ".join(made_pictures.ATTEMPTS),
+                      next="users' words + name / logo" if guide else "no cover: this story is skipped")
     found = gp.experiences(product, topic, item["url"]) if guide else []
     if found and home:
         from brand_picture import brand_picture
@@ -213,7 +222,11 @@ def _slide_pictures(script: dict | None, article: dict, folder: Path) -> dict | 
     import made_pictures
 
     empty = [s for s in script["slides"] if s.get("role") == "news" and s.get("visual") == "none"]
+    import made_watch
+
     if not empty:
+        made_watch.record("drawn", kind="carousel", topic=article.get("title", ""), wanted=0, made=0,
+                          note="the cover only: every news slide already had a picture")
         return script
     topic = article.get("title") or article.get("publisher", "")
     pics = made_pictures.for_lines([f"{s.get('title', '')} {s.get('body', '')}".strip() for s in empty],
@@ -223,6 +236,8 @@ def _slide_pictures(script: dict | None, article: dict, folder: Path) -> dict | 
         article["figures"].append(chain_figure(path, n, made_pictures.LABEL))
         s.update(visual="figure", visual_index=n, visual_quote="")
     print(f"   [pictures] a picture for each slide: {len(pics)}")
+    made_watch.record("drawn", kind="carousel", topic=topic, wanted=len(empty), made=len(set(pics)),
+                      routes="; ".join(made_pictures.ATTEMPTS))
     if pics:  # a later fix / rerender reads the article from disk: it must list the new figures too
         import json
 

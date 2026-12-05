@@ -1026,3 +1026,16 @@ the decisions that are currently locked; this file explains why they exist and h
   shots (the topic picture alone when the sentences got none). The carousel already credits a made figure as
   "Temsili görsel" (no site name); its article.json is rewritten with the slide pictures for later fixes.
   Tests: tests/test_d94_made_pictures.py (place_reel keys, no tag in the Reel).
+
+## #60 watch: made pictures are recorded, not acted on — 2026-12-06 00:20 TRT (branch rehber-kaynak)
+- The user (12-06): "bilmeden kod yazıp ... bilmeden birşeyleri bozmayalım ama bu durumu takip eden sisteme bir kodlama
+  yapabilirsin sadece bilgi versin ki böyle bir durum olduğunda ... sistemin nasıl davranış gösterdiğini görüp ...
+  varsayım yapmadan üzerine konuşuruz"; "bu izleyici unutmasın ... sen de atlama ... ertelersem sen özellikle bana
+  hatırlat".
+- Built: src/made_watch.py (state/made_watch.jsonl): start (why no real picture), drawn (wanted / made / every route's
+  result and time), verdict (the editor), crash (the error) for the tool Reel, guide Reel, news / guide carousel; the
+  daily log keeps the "[made-watch]" lines; the production log, every `daily.py fetch` and `daily.py made` print it.
+  It never catches, blocks or retries; a failed write is ignored. CLAUDE.md §2 step 4: report it at every "yükle".
+- Label run 47568194276: the made pictures carry no "KAYNAK" tag (seen); both rejections were the words (guide_url
+  named the product "support.google.com"; the US-only limit not in the hook), not the pictures.
+- Tests: tests/test_made_watch.py, tests/conftest.py (the real watch file is never written by a test).

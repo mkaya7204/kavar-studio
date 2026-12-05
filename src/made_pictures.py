@@ -223,6 +223,9 @@ def brief(topic: str, context: str = "") -> dict:
     return {"idea": str(got.get("idea", "")).strip(), "scene": scene}
 
 
+ATTEMPTS: list[str] = []  # #60 watch: every route's result in this run ("cloudflare OK 6s"), read by made_watch
+
+
 def make(topic: str, folder: Path | str, routes: tuple[str, ...] = ROUTES, context: str = "") -> list[dict]:
     """The first route, in the user's order, that gives a usable picture for `topic` (one English sentence). #52: the
     drawing routes draw the art director's scene (`brief`), the free-photo route still searches the topic's words."""
@@ -241,20 +244,24 @@ def make(topic: str, folder: Path | str, routes: tuple[str, ...] = ROUTES, conte
             got = makers[route](topic if route == "openverse" else idea.get("scene", topic), out)
         except Exception as exc:  # noqa: BLE001  one route failing never stops the next
             print(f"   [made] {route}: {type(exc).__name__} {str(exc)[:120]}")
+            ATTEMPTS.append(f"{route} error {type(exc).__name__} {str(exc)[:80]}")
             continue
         if isinstance(got, tuple):
             got, label = got
         if not got or not Path(got).exists():
             print(f"   [made] {route}: no picture")
+            ATTEMPTS.append(f"{route} no picture {time.time() - start:.0f}s")
             continue
         from PIL import Image
         with Image.open(got) as im:  # webp from the Spaces: one format for the renderers
             im.convert("RGB").save(out)
         if not _usable(str(out), folder, topic):
             print(f"   [made] {route}: refused: money on it (no prices, §1.1)")
+            ATTEMPTS.append(f"{route} refused (money)")
             continue
         stamp(str(out), label)
         print(f"   [made] {route}: OK in {time.time() - start:.0f}s ({label})")
+        ATTEMPTS.append(f"{route} OK {time.time() - start:.0f}s")
         return [{"path": str(out), "route": route, "label": label, "idea": idea.get("idea", "")}]
     print("   [made] no route gave a usable picture")
     return []

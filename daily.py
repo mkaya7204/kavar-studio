@@ -44,6 +44,7 @@ from reel_metrics import update as update_metrics  # noqa: E402
 from reel_qa import cut_frames, first_frame_report, make_cover, pacing_report  # noqa: E402
 import claude_usage  # noqa: E402
 import failures  # noqa: E402
+import made_watch  # noqa: E402  #60 watch: only records
 import recent_posts  # noqa: E402
 import reserve  # noqa: E402
 from tts_engine import DRAFT_ENV  # noqa: E402
@@ -164,6 +165,13 @@ def _reviewed_news(folder: Path) -> tuple[bool, list[str]]:
             return False, verdict["problems"]
         verdict = review_carousel(folder)
         log(f"   editor (after fixes {round_}): {verdict['verdict']} {verdict['problems'][:4]}")
+    try:  # #60 watch: what the editor said about a carousel of made pictures (only recorded)
+        made = json.loads((folder / "article" / "article.json").read_text(encoding="utf-8")).get("proof_kind")
+    except (OSError, ValueError):
+        made = None
+    if made == "illustration":
+        made_watch.record("verdict", kind="carousel", folder=folder.name, verdict=verdict["verdict"],
+                          problems=verdict["problems"][:3])
     return verdict["verdict"] == "publish", verdict["problems"]
 
 
@@ -630,11 +638,15 @@ def _reel_attempt(cmd: list[str] | None = None, short: bool = False) -> tuple[di
     # 11-27: "skipping <tool>: CaptureError" and the guide pool's reasons never reached the log, so why the best
     # tool (iwantmy.app, rank 32) was passed over twice and why 0 guide posts fit could not be read
     picked = [l for l in lines if "fetcher" in l or "Candidate" in l or "✖" in l or "▶" in l or "   rank " in l
-              or "skipping" in l or "[pool]" in l or "[gate]" in l]
+              or "skipping" in l or "[pool]" in l or "[gate]" in l or "[made-watch]" in l]  # #60 watch
     for line in picked[:40] + lines[-8:]:
         log("   " + line)
     if proc.returncode != 0:
         log("   video pipeline failed")
+        if any("[made-watch] start" in l for l in lines):  # #60 watch: the error itself, only recorded
+            tail = " | ".join((proc.stderr or "").strip().splitlines()[-4:])[-500:]
+            log(f"   [made-watch] the Reel with made pictures stopped: {tail}")
+            made_watch.record("crash", kind=f"{kind}_reel", error=tail)
         failures.record("reel", kind, "-", " ".join(l for l in lines if "✖" in l or "[" in l)[-600:], rendered=False)
         return None, False
     temp = ROOT / "output" / "temp"
@@ -660,6 +672,9 @@ def _reel_attempt(cmd: list[str] | None = None, short: bool = False) -> tuple[di
         script = fixed
         verdict = _review(out, script, tool)
         log(f"   editor (after fix {fix_round}): {verdict['verdict']} {verdict['problems'][:4]}")
+    if tool.get("proof_kind") == "illustration":  # #60 watch: what the editor said about a Reel of made pictures
+        made_watch.record("verdict", kind=f"{kind}_reel", topic=script["tool_name"], folder=out.name,
+                          verdict=verdict["verdict"], problems=verdict["problems"][:3])
     if verdict["verdict"] == "publish" and os.getenv(DRY_ENV):
         _keep_for_voice(out)
         log("   approved in a test run: kept silent for voice.yml (George only for a Reel going out, D-46)")
@@ -1189,6 +1204,8 @@ def fetch() -> None:
         _fetch_queue(today, day)
     log("today's posts:")
     status()
+    for line in made_watch.report(days=2):  # #60 watch (user 12-06: never skip it, remind the user)
+        log(line)
 
 
 def _fetch_queue(runs: list[dict], day: date) -> None:
@@ -1291,6 +1308,8 @@ if __name__ == "__main__":
         for row in claude_usage.summary(days=1):  # D-48: what this morning cost of the Claude limit, per step
             log(f"claude usage today: {row['stage']}: {row['calls']} calls, {row['minutes']} min, "
                 f"{row['tokens']} tokens, ~${row['cost_usd']}")
+        for line in made_watch.report(days=1):  # #60 watch: every made picture of this run, in the day's log
+            log(line)
         if rest_ran and empty_day():  # D-38: an empty day shows red in GitHub, never "success"
             log("nothing is ready today: exit 1")
             sys.exit(1)
@@ -1309,6 +1328,8 @@ if __name__ == "__main__":
     elif cmd == "learned":  # D-89: what the system taught itself lately (report it at every "yükle")
         import learning
         print("\n".join(learning.recent(int(sys.argv[2]) if len(sys.argv) > 2 else 3)) or "nothing new learned")
+    elif cmd == "made":  # #60 watch: every post whose pictures were made, step by step (report it at every "yükle")
+        print("\n".join(made_watch.report(int(sys.argv[2]) if len(sys.argv) > 2 else 7)))
     elif cmd == "usage":  # D-48: Claude usage per step, last 7 days (state/claude_usage.jsonl)
         for row in claude_usage.summary():
             print(f"{row['stage']:28} {row['calls']:4} calls {row['minutes']:7} min {row['tokens']:10} tokens "

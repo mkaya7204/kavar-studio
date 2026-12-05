@@ -151,9 +151,19 @@ def produce_video(tool: dict, script: dict | None = None, renderer: str = "hyper
             # no clean product screen was skipped (ChickyTutor, snibl); now a picture is made for it in the user's
             # order (FLUX, Claude's drawing, our own model, a free-licence photo), "Temsili görsel" on it
             import made_pictures
+            import made_watch
 
-            if made := made_pictures.make(f"{tool['tool_name']}: {tool.get('tag_line', '')}", TEMP_DIR / "made",
-                                          context=tool.get("description", "")):
+            made_pictures.ATTEMPTS.clear()
+            made_watch.record("start", kind="tool_reel", topic=tool["tool_name"], url=tool.get("website_url", ""),
+                              why=f"no clean product screen ({len(capture.get('product_images') or [])} product "
+                                  "images, page crops refused)")
+            made = made_pictures.make(f"{tool['tool_name']}: {tool.get('tag_line', '')}", TEMP_DIR / "made",
+                                      context=tool.get("description", ""))
+            if not made:
+                made_watch.record("drawn", kind="tool_reel", topic=tool["tool_name"], wanted=1, made=0,
+                                  routes="; ".join(made_pictures.ATTEMPTS),
+                                  next="name / logo on the last attempt, else this tool is skipped")
+            if made:
                 proof = Path(made[0]["path"])
                 tool = {**tool, "proof_kind": "illustration"}
                 print(f"   D-94: no clean product screen, a picture made for it ({made[0]['route']}): {proof}")
@@ -195,6 +205,11 @@ def produce_video(tool: dict, script: dict | None = None, renderer: str = "hyper
         # the shots are made pictures too, never the site's refused capture; screenshot / fullpage point at them so
         # the voiced render (daily._keep_for_voice copies only these paths) and the fixer show the same pictures
         capture = {**capture, **made_pictures.place_reel(pics, TEMP_DIR / "lines" / "proof.png")}
+        import made_watch
+
+        made_watch.record("drawn", kind="tool_reel", topic=tool["tool_name"],
+                          wanted=len(made_pictures.reel_lines(script)), made=len(set(pics)),
+                          routes="; ".join(made_pictures.ATTEMPTS))
 
     with Step(4, "Generating voiceover (ElevenLabs / Azure / edge-tts)"):
         voice = reel_voice(script["voiceover"], voice=voice_for(LANGUAGE))
