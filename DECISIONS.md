@@ -994,3 +994,15 @@ the decisions that are currently locked; this file explains why they exist and h
   drawing route; one KAVAR series style (paper #f7f7f5, ink #17130f, accent #ff6b3d); the callers pass the story's
   summary. The free-photo route still searches the topic's words. Tests: tests/test_d94_made_pictures.py (#52 part).
 - Evidence step: probe.yml images=brief (scripts/brief_compare.py), old vs new sheet shown to the user before main.
+
+## Kaggle GPU for made pictures (#52) — 2026-12-05 ~15:00 TRT
+- The user: "başka bir yer bul görsel kotası bukadar sınırlı olmsı sıkıntılı bunun yerine kaggle denesen".
+- Record: probes 47495158317 (0 of 10) and 47510365244 (3 of 10) stopped on the free HF ZeroGPU quota. The repo has no
+  HF_TOKEN secret at all (gh secret list, 12-05), so every FLUX call runs as an anonymous visitor, production too.
+- Built on rehber-kaynak: `src/kaggle_draw.py` pushes `scripts/kaggle_flux/draw.py` as a private Kaggle GPU kernel
+  (T4, internet on) with the prompts filled in; one run draws the whole batch with FLUX.1-schnell (T5 on CPU fp32,
+  transformer 4-bit nf4 fp16 on the GPU, 4 steps, 896x1120), the cloud job waits for it and downloads <key>.png.
+  Needs GitHub secrets KAGGLE_USERNAME / KAGGLE_KEY (the user's Kaggle account, phone-verified for GPU).
+  probe.yml images=kaggle runs the #52 old-vs-idea-first sheet this way.
+- Not in production yet: first a probe must show the pictures; then production gets one batch per day.
+- Tests: tests/test_kaggle_draw.py (kernel filled and valid, private + GPU, status words, nothing faked without keys).
