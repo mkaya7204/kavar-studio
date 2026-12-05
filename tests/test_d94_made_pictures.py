@@ -69,3 +69,29 @@ def test_every_producer_makes_a_picture_before_giving_up():
     assert "Temsili görsel" in (ROOT / "src" / "editor_review.py").read_text(encoding="utf-8")
     skill = (ROOT / ".claude" / "skills" / "reel-retention-editor" / "SKILL.md").read_text(encoding="utf-8")
     assert '"proof_kind": "illustration"' in skill
+
+
+# #52 (user 12-04 "başla"; 11-29: made pictures let the reader picture the topic): the idea comes before the drawing
+def test_the_drawing_routes_draw_the_art_directors_scene_and_the_photo_route_searches_the_topic(monkeypatch, tmp_path):
+    seen = {}
+    monkeypatch.setattr(made_pictures, "_ask_claude", lambda prompt: '{"idea": "Notların sese dönüşüyor", '
+                        '"scene": "a stack of paper notes whose top pages curl into sound waves around headphones"}')
+    monkeypatch.setattr(made_pictures, "flux", lambda t, out: seen.setdefault("flux", t) and None)
+    monkeypatch.setattr(made_pictures, "openverse", lambda t, out: seen.setdefault("openverse", t) and None)
+    made_pictures.make("Gemini Notebook: Generate Audio Overview", tmp_path, routes=("flux", "openverse"))
+    assert seen == {"flux": "a stack of paper notes whose top pages curl into sound waves around headphones",
+                    "openverse": "Gemini Notebook: Generate Audio Overview"}
+
+
+def test_a_cliche_scene_or_no_answer_falls_back_to_the_topic(monkeypatch, tmp_path):
+    monkeypatch.setattr(made_pictures, "_ask_claude", lambda prompt: '{"idea": "x", "scene": "a white robot with a '
+                        'glowing brain types on a laptop"}')
+    assert made_pictures.brief("Qwen4 on device") == {}
+    monkeypatch.setattr(made_pictures, "_ask_claude", lambda prompt: "")
+    assert made_pictures.brief("Qwen4 on device") == {}
+
+
+def test_the_brief_asks_for_one_idea_and_bans_the_ai_cliches():
+    p = made_pictures.BRIEF_PROMPT
+    assert "ONE idea" in p and "robots" in p and "glowing brains" in p and "falling code" in p
+    assert "#f7f7f5" in made_pictures.STYLE and "#ff6b3d" in made_pictures.STYLE and "no logos" in made_pictures.STYLE

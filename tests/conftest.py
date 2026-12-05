@@ -64,6 +64,7 @@ def _ledger_in_tmp(monkeypatch, tmp_path):
     for route in made_pictures.ROUTES:
         monkeypatch.setattr(made_pictures, route, lambda topic, out: None)
     monkeypatch.setattr(made_pictures, "_usable", lambda path, folder, topic: True)
+    monkeypatch.setattr(made_pictures, "_ask_claude", lambda prompt: "")  # #52: no test asks Claude for an idea
     monkeypatch.setattr(guide_pictures, "app_store_screens", lambda names, folder: [])
     monkeypatch.setattr(guide_pictures, "own_screens", lambda home, folder: [])
     monkeypatch.setattr(guide_pictures, "user_screens", lambda product, topic, folder: [])

@@ -66,7 +66,7 @@ def _chain(monkeypatch, tmp_path, own=(), users=(), found=(), store=(), made=())
     monkeypatch.setattr(gp, "own_screens", lambda home, folder: list(own))
     monkeypatch.setattr(gp, "app_store_screens", lambda names, folder: list(store))
     import made_pictures
-    monkeypatch.setattr(made_pictures, "make", lambda topic, folder: list(made))
+    monkeypatch.setattr(made_pictures, "make", lambda topic, folder, **k: list(made))
     monkeypatch.setattr(gp, "user_screens", lambda product, topic, folder: list(users))
     monkeypatch.setattr(gp, "experiences", lambda product, topic, url: list(found))
     import brand_picture

@@ -138,7 +138,7 @@ def test_a_live_tool_without_product_screens_is_skipped_before_any_script(monkey
     monkeypatch.setattr(main, "best_proof_crop", lambda *a, **k: pytest.fail("no proof pick without screens"))
     monkeypatch.setattr(main, "brand_picture", lambda *a: pytest.fail("the name / logo is the last resort only"))
     tried = []
-    monkeypatch.setattr(made_pictures, "make", lambda topic, folder: tried.append(topic) or [])
+    monkeypatch.setattr(made_pictures, "make", lambda topic, folder, **k: tried.append(topic) or [])
     with pytest.raises(main.CaptureError, match="no clean proof image"):
         main.produce_video({"tool_name": "T", "website_url": "https://t.example"})
     assert tried == ["T: "]  # D-94: a picture was asked for before giving up

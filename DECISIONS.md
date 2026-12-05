@@ -983,3 +983,14 @@ the decisions that are currently locked; this file explains why they exist and h
   being called real.
 - **Guarded by:** tests/test_d94_sources.py, tests/test_d94_made_pictures.py, tests/test_product_images.py (updated to
   the user's change), tests/conftest.py (no test makes a picture or asks the network for one).
+
+## D-94 (#52) idea before drawing — 2026-12-05 00:30 TRT (branch rehber-kaynak)
+- The user (11-29): "sadece okuyucuya yada izleyiciye konuyu yada markanın işleyişini kafasında canlanması içindir birebir
+  gerçekliği göstermek için değil ... gerçek örnekler inceleyip ... nasıl yapılır öğrenirsin"; 12-04 night: "başla".
+- Studied: editorial illustrators find the idea first (list the words around the story's point, one simple metaphor,
+  simple composition); Better Images of AI (no white robots, glowing brains, falling code; show people and the real
+  task); BFL's FLUX guide (subject first, one fixed style block at the end holds a series, hex colours hold a palette).
+- Built: `made_pictures.brief` (Claude as art director: one idea + an English scene, clichés refused) before every
+  drawing route; one KAVAR series style (paper #f7f7f5, ink #17130f, accent #ff6b3d); the callers pass the story's
+  summary. The free-photo route still searches the topic's words. Tests: tests/test_d94_made_pictures.py (#52 part).
+- Evidence step: probe.yml images=brief (scripts/brief_compare.py), old vs new sheet shown to the user before main.

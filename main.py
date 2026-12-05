@@ -152,7 +152,8 @@ def produce_video(tool: dict, script: dict | None = None, renderer: str = "hyper
             # order (FLUX, Claude's drawing, our own model, a free-licence photo), "Temsili görsel" on it
             import made_pictures
 
-            if made := made_pictures.make(f"{tool['tool_name']}: {tool.get('tag_line', '')}", TEMP_DIR / "made"):
+            if made := made_pictures.make(f"{tool['tool_name']}: {tool.get('tag_line', '')}", TEMP_DIR / "made",
+                                          context=tool.get("description", "")):
                 proof = Path(made[0]["path"])
                 tool = {**tool, "proof_kind": "illustration"}
                 print(f"   D-94: no clean product screen, a picture made for it ({made[0]['route']}): {proof}")

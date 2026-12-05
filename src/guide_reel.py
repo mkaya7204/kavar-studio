@@ -284,7 +284,7 @@ def picture_chain(c: dict, page: dict, product: str) -> tuple[dict | None, dict]
     # free-licence photo ...), labelled "Temsili görsel" on the picture; the words carry the facts
     import made_pictures
 
-    if made := made_pictures.make(f"{product}: {topic}", WORK / "chain" / "made"):
+    if made := made_pictures.make(f"{product}: {topic}", WORK / "chain" / "made", context=c.get("summary", "")):
         _place([made[0]["path"]], folder)
         print(f"   [pictures] step 4: a picture made for the topic ({made[0]['route']})")
         return ({"screenshot_path": str(folder / SHOT_NAMES[0]), "fullpage_path": str(folder / SHOT_NAMES[1]),

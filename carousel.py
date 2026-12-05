@@ -177,7 +177,8 @@ def _picture_chain(item: dict, article: dict, folder: Path, guide: bool) -> str:
                                        "each picture; say 'kullanıcıların paylaştığı ekran', never that we tried it.")
             print(f"   [pictures] users' screenshots ({', '.join(u['source'] for u in users)})")
             return gp.credit_line(users)
-    if made := made_pictures.make(f"{product}: {topic}" if product else topic, folder / "made"):
+    context = item.get("summary") or article.get("description") or (article.get("text") or "")[:600]
+    if made := made_pictures.make(f"{product}: {topic}" if product else topic, folder / "made", context=context):
         article["cover_path"] = made[0]["path"]
         article["cover_credit"] = made[0]["label"]
         article["proof_kind"] = "illustration"

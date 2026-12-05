@@ -22,8 +22,36 @@ import time
 from pathlib import Path
 
 ROUTES = ("flux", "claude", "cpu", "openverse", "sd35", "pollinations")  # the user's order, 11-29
-STYLE = ("flat editorial illustration, clean simple shapes, soft modern colours, vertical 4:5 poster composition, "
-         "no text, no letters, no words, no logos, no brand marks, no realistic faces")
+# #52 (user 12-04 "başla", after 11-29: "okuyucunun kafasında canlanması için ... gerçek örnekler inceleyip"): one fixed
+# style block at the END of every prompt, so the pictures read as one series (BFL prompting guide: a fixed style tag
+# keeps a series together; hex colours hold the palette) in the carousels' own colours (paper / ink / accent)
+STYLE = ("flat editorial illustration in the style of a magazine spot illustration, one clear focal subject, simple "
+         "bold shapes, generous empty background, soft grain, limited palette of warm off-white #f7f7f5, near-black "
+         "#17130f and coral orange #ff6b3d with one muted blue, vertical 4:5 composition, no text, no letters, no "
+         "words, no numbers, no logos, no brand marks, no realistic faces")
+# #52: what editorial illustrators do before drawing (idea first: list the words around the story's point, pick ONE
+# simple visual metaphor or the real everyday moment, simple composition) and what Better Images of AI asks for (no
+# white robots, glowing brains, falling code; show the people and the real task). Until 12-04 the model got only
+# "Product: headline" and drew a generic scene of it.
+BRIEF_PROMPT = """You are the art director of an Instagram page that explains AI products to Turkish readers. A post
+has no picture of its own, so an illustrator will draw one. The picture is there so the reader can PICTURE the topic or
+how the product works in their head at a glance; it is not a screenshot and never pretends to be one.
+
+Story: {topic}
+Details: {context}
+
+Work like an editorial illustrator:
+1. List to yourself the words and everyday objects around the story's main point (what changes for the person using it).
+2. Pick ONE idea a reader gets in one second: either the real everyday moment (a person doing the task the product
+   helps with, shown from the task's side), or one simple visual metaphor that joins two familiar objects (for example
+   a document whose pages turn into sound waves for "listen to your notes").
+3. Never: robots, androids, glowing brains, circuit boards, falling code, holograms, sparkles as "AI", a laptop with a
+   generic chart, a crowd of icons, any screen with readable text, any real logo or product UI, money.
+4. One focal subject, simple composition, room around it. At most two people, seen from behind, from the side or as
+   simple shapes (no detailed faces).
+
+Answer with JSON only: {{"idea": "<the idea in one short Turkish sentence>", "scene": "<the scene for the image model in
+English, 25-60 words: subject, action, setting, composition; no style words, no colours>"}}"""
 SVG_PROMPT = ("Write ONE standalone SVG (viewBox 0 0 1080 1350) illustrating: {topic}. Flat editorial style, 5-7 soft "
               "colours, simple clean shapes with some depth (shadows, layers), no text, no letters, no real logos, no "
               "detailed faces. Answer with the SVG only.")
@@ -142,20 +170,66 @@ def _usable(path: str, folder: Path, topic: str) -> bool:
     return info.get("kind") != "logo" and not info.get("money")
 
 
-def make(topic: str, folder: Path | str, routes: tuple[str, ...] = ROUTES) -> list[dict]:
-    """The first route, in the user's order, that gives a usable picture for `topic` (one English sentence)."""
+def _ask_claude(prompt: str) -> str:
+    """Claude Code's answer text ("" without the CLI or on any failure)."""
+    import json
+
+    from claude_usage import record as record_usage
+
+    exe = None if os.getenv("SCRIPT_WRITER_NO_CLI") else shutil.which("claude")
+    if not exe:
+        return ""
+    env = {k: v for k, v in os.environ.items() if k not in ("ANTHROPIC_API_KEY", "ANTHROPIC_AUTH_TOKEN")}
+    try:
+        proc = subprocess.run([exe, "-p", "--output-format", "json", "--no-session-persistence"], input=prompt,
+                              capture_output=True, text=True, encoding="utf-8", timeout=180, env=env)
+    except (OSError, subprocess.TimeoutExpired):
+        return ""
+    record_usage("made_picture_brief", proc.stdout)
+    try:
+        return json.loads(proc.stdout).get("result", "") or ""
+    except ValueError:
+        return proc.stdout or ""
+
+
+CLICHES = re.compile(r"\b(robots?|android|humanoid|cyborg|brain|circuit|hologram|binary|matrix|falling code)\b", re.I)
+
+
+def brief(topic: str, context: str = "") -> dict:
+    """#52: the idea before the drawing. {"idea": Turkish line, "scene": English scene}; {} when Claude gives none or
+    falls back on a cliché (the routes then draw the topic itself, as before)."""
+    import json
+
+    text = _ask_claude(BRIEF_PROMPT.format(topic=topic[:300], context=(context or "-")[:900]))
+    m = re.search(r"\{.*\}", text, re.S)
+    try:
+        got = json.loads(m.group(0)) if m else {}
+    except ValueError:
+        got = {}
+    scene = str(got.get("scene", "")).strip()
+    if not scene or CLICHES.search(scene):
+        print(f"   [made] brief: none{' (cliché: ' + scene[:80] + ')' if scene else ''}; drawing the topic itself")
+        return {}
+    print(f"   [made] idea: {got.get('idea', '')} | scene: {scene[:160]}")
+    return {"idea": str(got.get("idea", "")).strip(), "scene": scene}
+
+
+def make(topic: str, folder: Path | str, routes: tuple[str, ...] = ROUTES, context: str = "") -> list[dict]:
+    """The first route, in the user's order, that gives a usable picture for `topic` (one English sentence). #52: the
+    drawing routes draw the art director's scene (`brief`), the free-photo route still searches the topic's words."""
     from guide_pictures import stamp
 
     folder = Path(folder)
     folder.mkdir(parents=True, exist_ok=True)
     makers = {"flux": flux, "claude": claude, "cpu": cpu, "openverse": openverse, "sd35": sd35,
               "pollinations": pollinations}
+    idea = brief(topic, context) if any(r != "openverse" for r in routes) else {}
     for route in routes:
         start = time.time()
         out = folder / f"made_{route}.png"
         label = LABEL
         try:
-            got = makers[route](topic, out)
+            got = makers[route](topic if route == "openverse" else idea.get("scene", topic), out)
         except Exception as exc:  # noqa: BLE001  one route failing never stops the next
             print(f"   [made] {route}: {type(exc).__name__} {str(exc)[:120]}")
             continue
@@ -172,6 +246,6 @@ def make(topic: str, folder: Path | str, routes: tuple[str, ...] = ROUTES) -> li
             continue
         stamp(str(out), label)
         print(f"   [made] {route}: OK in {time.time() - start:.0f}s ({label})")
-        return [{"path": str(out), "route": route, "label": label}]
+        return [{"path": str(out), "route": route, "label": label, "idea": idea.get("idea", "")}]
     print("   [made] no route gave a usable picture")
     return []
