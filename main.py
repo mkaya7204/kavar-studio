@@ -189,11 +189,12 @@ def produce_video(tool: dict, script: dict | None = None, renderer: str = "hyper
     if tool.get("proof_kind") == "illustration":  # #60: each sentence under a picture gets the picture of what it says
         import made_pictures
 
-        if pics := made_pictures.for_lines(made_pictures.reel_lines(script), TEMP_DIR / "lines", tool["tool_name"],
-                                           tool.get("description", "")):
-            capture["proof_path"] = str(TEMP_DIR / "lines" / "proof.png")
-            made_pictures.place_reel(pics, capture["proof_path"])
-            print(f"   a picture for each sentence: {len(pics)}")
+        pics = made_pictures.for_lines(made_pictures.reel_lines(script), TEMP_DIR / "lines", tool["tool_name"],
+                                       tool.get("description", "")) or [capture["proof_path"]]
+        print(f"   a picture for each sentence: {len(pics)}")
+        # the shots are made pictures too, never the site's refused capture; screenshot / fullpage point at them so
+        # the voiced render (daily._keep_for_voice copies only these paths) and the fixer show the same pictures
+        capture = {**capture, **made_pictures.place_reel(pics, TEMP_DIR / "lines" / "proof.png")}
 
     with Step(4, "Generating voiceover (ElevenLabs / Azure / edge-tts)"):
         voice = reel_voice(script["voiceover"], voice=voice_for(LANGUAGE))

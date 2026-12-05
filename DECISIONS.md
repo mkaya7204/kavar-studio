@@ -1017,3 +1017,12 @@ the decisions that are currently locked; this file explains why they exist and h
   picture of what they say (made_pictures.for_lines / reel_lines / place_reel, carousel._slide_pictures). A post with
   its own pictures is untouched. produce.yml / news-test.yml pass CLOUDFLARE_ACCOUNT_ID / CLOUDFLARE_API_TOKEN.
 - Tests: tests/test_d94_made_pictures.py (#60 part: order, per sentence, a story with its own pictures left alone).
+- 12-05 23:00, the user after dry run 47553268960: "etiketi kaldırılmış şekilde düzeltilmiş halde ilerde de böyle olacak
+  şekilde ... sistemin kodlaması davranışını işleyişini inceleyerek". Built: a Reel whose pictures were made carries
+  capture "made" (kept in capture.json, so the fixer, the voiced render and voice.yml keep it); the builder passes it
+  and the template hides the "KAYNAK <site>" tags on / under the pictures. Found while tracing every path: the voiced
+  render (daily._keep_for_voice) copies only proof / screenshot / fullpage, and the tool Reel's screenshot / fullpage
+  were the site's refused capture, so shot1 / shot2 would have shown it; place_reel now points them at the made
+  shots (the topic picture alone when the sentences got none). The carousel already credits a made figure as
+  "Temsili görsel" (no site name); its article.json is rewritten with the slide pictures for later fixes.
+  Tests: tests/test_d94_made_pictures.py (place_reel keys, no tag in the Reel).

@@ -223,6 +223,10 @@ def _slide_pictures(script: dict | None, article: dict, folder: Path) -> dict | 
         article["figures"].append(chain_figure(path, n, made_pictures.LABEL))
         s.update(visual="figure", visual_index=n, visual_quote="")
     print(f"   [pictures] a picture for each slide: {len(pics)}")
+    if pics:  # a later fix / rerender reads the article from disk: it must list the new figures too
+        import json
+
+        (folder / "article.json").write_text(json.dumps(article, indent=2, ensure_ascii=False), encoding="utf-8")
     return script
 
 

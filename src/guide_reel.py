@@ -289,7 +289,7 @@ def picture_chain(c: dict, page: dict, product: str) -> tuple[dict | None, dict]
         print(f"   [pictures] step 4: a picture made for the topic ({made[0]['route']})")
         return ({"screenshot_path": str(folder / SHOT_NAMES[0]), "fullpage_path": str(folder / SHOT_NAMES[1]),
                  "proof_path": str(folder / "proof.png"), "logo_path": None, "domain_label": "",
-                 "pictures": [made[0]["path"]], "picture_check": [], "menu": []},
+                 "pictures": [made[0]["path"]], "picture_check": [], "menu": [], "made": True},
                 {"step": "made", "route": made[0]["route"], "home": home})
     found = gp.experiences(product, topic, page["url"])
     if found and home:
@@ -448,8 +448,7 @@ def _make_from(candidates: list[dict]) -> int:
 
             if pics := made_pictures.for_lines(made_pictures.reel_lines(script), WORK / "chain" / "lines", product,
                                                c.get("summary", "")):
-                made_pictures.place_reel(pics, capture["proof_path"])
-                capture = {**capture, "pictures": pics}
+                capture = {**capture, **made_pictures.place_reel(pics, capture["proof_path"])}
                 print(f"   [pictures] a picture for each sentence: {len(pics)}")
         TEMP_DIR.mkdir(parents=True, exist_ok=True)
         (TEMP_DIR / "script.json").write_text(json.dumps(script, indent=2, ensure_ascii=False), encoding="utf-8")

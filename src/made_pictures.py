@@ -280,16 +280,23 @@ def reel_lines(script: dict) -> list[str]:
     return [script.get("hook", "")] + [f"{p.get('title', '')}. {p.get('detail', '')}" for p in points[:2]]
 
 
-def place_reel(pictures: list[str], proof: Path | str) -> None:
-    """The hook's picture as proof, the next ones as shot1 / shot2 next to it (hyperframes_builder reads them there)."""
+def place_reel(pictures: list[str], proof: Path | str) -> dict:
+    """The hook's picture as proof, the next ones as shot1 / shot2 next to it (hyperframes_builder reads them there).
+    Returns the capture keys that point at them: proof, screenshot = shot1, fullpage = shot2 (the voiced render and
+    the fixer read only these), the pictures, and "made" (no "KAYNAK <site>" tag on them, user 12-05)."""
     from PIL import Image
 
     from hyperframes_builder import SHOT_NAMES, _fit_whole, _shot_frame
 
     proof = Path(proof)
+    proof.parent.mkdir(parents=True, exist_ok=True)
     _fit_whole(pictures[0]).save(proof)
     for i, name in enumerate(SHOT_NAMES, 1):
         with Image.open(pictures[i % len(pictures)]) as img:
             img = img.convert("RGB")
+            if img.width < 960:
+                img = img.resize((960, round(img.height * 960 / img.width)), Image.LANCZOS)
             img.thumbnail((960, 1300), Image.LANCZOS)
             _shot_frame(img, proof.with_name(name))
+    return {"proof_path": str(proof), "screenshot_path": str(proof.with_name(SHOT_NAMES[0])),
+            "fullpage_path": str(proof.with_name(SHOT_NAMES[1])), "pictures": list(pictures), "made": True}

@@ -153,3 +153,27 @@ def test_a_made_storys_empty_news_slides_get_their_own_pictures(monkeypatch, tmp
     real = {"slides": [{"role": "news", "visual": "none"}]}
     ns["_slide_pictures"](real, {"figures": []}, tmp_path)  # a story with its own pictures is left alone
     assert real["slides"][0]["visual"] == "none"
+
+
+# #60 (user 12-05: "etiketi kaldırılmış şekilde ... ilerde de böyle"): a made picture never says "KAYNAK <site>",
+# and the voiced render (daily._keep_for_voice copies only proof / screenshot / fullpage) shows the same made pictures
+def test_placed_reel_pictures_are_what_every_later_render_reads(tmp_path):
+    from hyperframes_builder import SHOT_NAMES
+
+    pics = [str(_png(tmp_path / f"p{i}.png", c)) for i, c in enumerate(("red", "green", "blue"))]
+    keys = made_pictures.place_reel(pics, tmp_path / "lines" / "proof.png")
+    assert keys["made"] is True and keys["pictures"] == pics
+    assert keys["screenshot_path"].endswith(SHOT_NAMES[0]) and keys["fullpage_path"].endswith(SHOT_NAMES[1])
+    for k in ("proof_path", "screenshot_path", "fullpage_path"):
+        assert Path(keys[k]).exists()
+
+
+def test_a_made_picture_carries_no_source_tag_in_the_reel():
+    builder = (ROOT / "src" / "hyperframes_builder.py").read_text(encoding="utf-8")
+    assert '"made": bool(capture.get("made"))' in builder
+    tpl = (ROOT / "templates" / "hyperframes_news" / "index.html").read_text(encoding="utf-8")
+    assert '"id":"made"' in tpl and 'querySelectorAll(".shot-tag, #hook-stamp")' in tpl
+    guide = (ROOT / "src" / "guide_reel.py").read_text(encoding="utf-8")
+    assert '"menu": [], "made": True}' in guide  # the topic picture alone, when the sentences got none
+    main = (ROOT / "main.py").read_text(encoding="utf-8")
+    assert "or [capture[\"proof_path\"]]" in main and "**made_pictures.place_reel(" in main

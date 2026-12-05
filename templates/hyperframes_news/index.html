@@ -24,6 +24,7 @@
     {"id":"plan","type":"string","label":"Sahne zamanlar\u0131 (JSON, builder yazar)","default":"{\"hook\":[0,3],\"card1\":[3,4],\"shot1\":[7,2.5],\"card2\":[9.5,4],\"shot2\":[13.5,2.5],\"card3\":[16,4],\"why\":[20,7],\"outro\":[27,3]}"},
     {"id":"has_proof","type":"boolean","label":"Kanca altında kanıt görseli","default":true},
     {"id":"still","type":"boolean","label":"Görseller zoomsuz (D-42)","default":false},
+    {"id":"made","type":"boolean","label":"Temsili görsel: KAYNAK etiketi yok (#60)","default":false},
     {"id":"total","type":"number","label":"Video s\u00fcresi (sn, builder yazar)","default":30,"min":5,"step":0.1},
     {"id":"cta_text","type":"string","label":"Kapan\u0131\u015f c\u00fcmlesi","default":"Sat\u0131\u015f ekibine g\u00f6nder, i\u015fine yarar."},
     {"id":"captions","type":"string","label":"Altyaz\u0131 gruplar\u0131 (JSON, builder yazar)","default":"[{\"s\":0.3,\"e\":1.6,\"w\":[[\"Yapay\",0.35],[\"zek\u00e2\",0.8],[\"markan\u0131\",1.2]]},{\"s\":1.6,\"e\":2.7,\"w\":[[\"\u00f6neriyor\",1.65],[\"mu\",2.2]]}]"}
@@ -825,6 +826,10 @@
         $("hook-proof").style.display = "none";
         $("hook").style.justifyContent = "center";
         $("hook").style.paddingBottom = "720px";
+      }
+      // #60 (user 12-05): a picture made for the story is not the site's: no "KAYNAK <site>" tag on or under it
+      if (v.made === true || v.made === "true") {
+        document.querySelectorAll(".shot-tag, #hook-stamp").forEach((el) => (el.style.display = "none"));
       }
       const cta = up(v.cta_text);
       $("outro-cta").style.fontSize = sizeFor(cta, [[18, 110], [30, 96], [44, 84], [999, 72]]) + "px";
