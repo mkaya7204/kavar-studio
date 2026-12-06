@@ -918,5 +918,20 @@
   "url": "",
   "description": null,
   "date": "2026-12-05"
+ },
+ "notionnotetaker": {
+  "url": "https://www.notion.com/product/notetaker",
+  "description": "Capture every detail and deliver organised summaries – right where you plan, collaborate and get things done.",
+  "date": "2026-12-06"
+ },
+ "toat": {
+  "url": "https://toat.bot/",
+  "description": "Toat is a personal assistant with its own phone. Coming soon.",
+  "date": "2026-12-06"
+ },
+ "shotcount": {
+  "url": "https://www.myshotcount.com/",
+  "description": "SHOTCOUNT’s AI counts every basketball make and miss, maps where you shoot from on the court and shows your arc, jump and form. All you need is your phone.",
+  "date": "2026-12-06"
  }
 }

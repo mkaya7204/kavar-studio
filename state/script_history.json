@@ -1,61 +1,5 @@
 [
   {
-    "tool": "Gamma",
-    "hook": "Sunuma nereden başlayacaksın?",
-    "pattern": "pain",
-    "spoken_hook": "Sunuma nereden başlayacağını bilmiyor musun?",
-    "cta": "Kaydet, sunum haftasında lazım olur."
-  },
-  {
-    "tool": "AltaSec",
-    "hook": "Hatayı ilk müşteri fark ediyor",
-    "pattern": "risk",
-    "spoken_hook": "Test etmezsen ajanının hatasını ilk müşteri fark eder.",
-    "cta": "Yorumlara yaz: hangi botun cevabından şüphedesin?"
-  },
-  {
-    "tool": "AltaSec",
-    "hook": "Ajanın cevabı otomatik sınanıyor",
-    "pattern": "result",
-    "spoken_hook": "Yapay zekâ ajanının cevabı müşteriye gitmeden sınanıyor.",
-    "cta": "Yorumlara yaz: hangi botun cevabını sınardın?"
-  },
-  {
-    "tool": "Claude",
-    "hook": "Sohbet artık araştırma yapıyor",
-    "pattern": "curiosity",
-    "spoken_hook": "Sohbet uygulaman senin yerine araştırma yapabiliyor, biliyor muydun?",
-    "cta": "Kaydet, lazım olacak."
-  },
-  {
-    "tool": "Google",
-    "hook": "Belgeni dinleyebilir misin?",
-    "pattern": "question",
-    "spoken_hook": "Yüklediğin belgeyi dinleyebileceğini biliyor muydun?",
-    "cta": "Yorumlara yaz: hangi kaynağı dinletirdin?"
-  },
-  {
-    "tool": "Gamma",
-    "hook": "Konuyu yaz, taslak gelsin",
-    "pattern": "result",
-    "spoken_hook": "Sunum taslağı için konuyu yazman yeter.",
-    "cta": "Yorumlara yaz: hangi konuyla başlardın?"
-  },
-  {
-    "tool": "agentes-chat",
-    "hook": "Tek modele mahkûm kalma",
-    "pattern": "pain",
-    "spoken_hook": "Ekibinin yapay zekâsı tek modele mi bağlı?",
-    "cta": "Ekibine ajan kuracak yazılımcıya gönder."
-  },
-  {
-    "tool": "agentes-chat",
-    "hook": "Ajan tek modele bağlı değil",
-    "pattern": "contrast",
-    "spoken_hook": "Ekip ajanı tek bir modele bağlı kalmak zorunda değil.",
-    "cta": "Ekip kuran girişimci arkadaşına gönder."
-  },
-  {
     "tool": "Google",
     "hook": "Çeviriyi beklemek yoruyor mu?",
     "pattern": "pain",
@@ -68,5 +12,61 @@
     "pattern": "question",
     "spoken_hook": "Yazdığın hikâye resimli kitap olsa ister miydin?",
     "cta": "Çocuğuna masal uyduran birine gönder."
+  },
+  {
+    "tool": "Anthropic",
+    "hook": "Sıfırdan kurulum şart değil",
+    "pattern": "contrast",
+    "spoken_hook": "Asistanı sıfırdan kurman gerekmiyor, hazır paketler var.",
+    "cta": "Kaydet, lazım olacak."
+  },
+  {
+    "tool": "PeakCut",
+    "hook": "Yayının klibini kim kesiyor?",
+    "pattern": "question",
+    "spoken_hook": "Yayının klibini hâlâ elle mi kesiyorsun?",
+    "cta": "Kaydet, klip çıkarırken lazım olur."
+  },
+  {
+    "tool": "PeakCut",
+    "hook": "Yayından skorlu klipler çıkıyor",
+    "pattern": "result",
+    "spoken_hook": "Saatlik yayından skorlu dikey klipler çıkıyor.",
+    "cta": "Yorumlara yaz: hangi yayını kliplerdin?"
+  },
+  {
+    "tool": "Notion Notetaker",
+    "hook": "Toplantı notun nerede kalıyor?",
+    "pattern": "pain",
+    "spoken_hook": "Toplantı notların görevlerden ayrı mı kalıyor?",
+    "cta": "Yorumlara yaz: hangi toplantıyı ilk yazdırırdın?"
+  },
+  {
+    "tool": "Notion Notetaker",
+    "hook": "Notlar ayrı uygulamada mı?",
+    "pattern": "question",
+    "spoken_hook": "Toplantı notların hâlâ ayrı bir uygulamada mı duruyor?",
+    "cta": "Kaydet, ajan kurarken lazım olur."
+  },
+  {
+    "tool": "Toat",
+    "hook": "Ajanın kendi telefonu var",
+    "pattern": "contrast",
+    "spoken_hook": "Yapay zekâ ajanının artık kendi telefonu var.",
+    "cta": "Yorumlara yaz: ilk hangi işi verirdin?"
+  },
+  {
+    "tool": "SHOTCOUNT",
+    "hook": "Telefon her şutu sayıyor",
+    "pattern": "result",
+    "spoken_hook": "Telefon her basket şutunu sayıyor.",
+    "cta": "Basketçi arkadaşına gönder."
+  },
+  {
+    "tool": "SHOTCOUNT",
+    "hook": "Sensör şart değil",
+    "pattern": "contrast",
+    "spoken_hook": "Şut saymak için sensör gerekmiyor.",
+    "cta": "Kaydet, sahada lazım olur."
   }
 ]

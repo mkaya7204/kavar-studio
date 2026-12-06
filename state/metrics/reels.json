@@ -2664,5 +2664,44 @@
     "duration_sec": 25.2,
     "words": 37,
     "status": "produced"
+  },
+  {
+    "id": "2026-12-06_anthropic",
+    "date": "2026-12-06",
+    "kind": "guide",
+    "tool": "Anthropic",
+    "hook_pattern": "contrast",
+    "headline": "Sıfırdan kurulum şart değil",
+    "spoken_hook": "Asistanı sıfırdan kurman gerekmiyor, hazır paketler var.",
+    "cta": "Kaydet, lazım olacak.",
+    "duration_sec": 22.8,
+    "words": 34,
+    "status": "produced"
+  },
+  {
+    "id": "2026-12-06_toat",
+    "date": "2026-12-06",
+    "kind": "tool",
+    "tool": "Toat",
+    "hook_pattern": "contrast",
+    "headline": "Ajanın kendi telefonu var",
+    "spoken_hook": "Yapay zekâ ajanının artık kendi telefonu var.",
+    "cta": "Yorumlara yaz: ilk hangi işi verirdin?",
+    "duration_sec": 23.6,
+    "words": 40,
+    "status": "produced"
+  },
+  {
+    "id": "2026-12-06_shotcount",
+    "date": "2026-12-06",
+    "kind": "tool",
+    "tool": "SHOTCOUNT",
+    "hook_pattern": "contrast",
+    "headline": "Sensör şart değil",
+    "spoken_hook": "Şut saymak için sensör gerekmiyor.",
+    "cta": "Kaydet, sahada lazım olur.",
+    "duration_sec": 10.9,
+    "words": 17,
+    "status": "produced"
   }
 ]

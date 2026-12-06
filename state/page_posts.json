@@ -696,5 +696,10 @@
   "title": "Introducing FLUX 3.1 Image",
   "date": "2026-12-03T00:00:00+00:00",
   "summary": "FLUX 3.1 Image is the fastest frontier image model in the world."
+ },
+ "https://www.anthropic.com/news/joint-statement-cryptography": {
+  "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+  "date": "2026-12-05T00:00:00+00:00",
+  "summary": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems."
  }
 }
