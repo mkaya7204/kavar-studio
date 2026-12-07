@@ -2703,5 +2703,44 @@
     "duration_sec": 10.9,
     "words": 17,
     "status": "produced"
+  },
+  {
+    "id": "2026-12-07_openai",
+    "date": "2026-12-07",
+    "kind": "guide",
+    "tool": "OpenAI",
+    "hook_pattern": "result",
+    "headline": "Dosya yüklemek için artıya bas",
+    "spoken_hook": "Yapay zekâya dosya yüklemek istiyorsan artıya bas.",
+    "cta": "Rapora gömülen iş arkadaşına gönder.",
+    "duration_sec": 23.3,
+    "words": 38,
+    "status": "produced"
+  },
+  {
+    "id": "2026-12-07_io",
+    "date": "2026-12-07",
+    "kind": "tool",
+    "tool": "IO",
+    "hook_pattern": "pain",
+    "headline": "Grup planı hep sende kalıyor",
+    "spoken_hook": "Arkadaş grubunda plan işi hep sende kalıyor.",
+    "cta": "Yorumlara yaz: hangi grup işini ona verirdin?",
+    "duration_sec": 23.4,
+    "words": 40,
+    "status": "produced"
+  },
+  {
+    "id": "2026-12-07_ultramock",
+    "date": "2026-12-07",
+    "kind": "tool",
+    "tool": "Ultramock",
+    "hook_pattern": "contrast",
+    "headline": "Motion tasarımcı şart değil",
+    "spoken_hook": "Cilalı ürün videosu için motion tasarımcı gerekmiyor.",
+    "cta": "Tasarımcı arkadaşına gönder.",
+    "duration_sec": 12.7,
+    "words": 19,
+    "status": "produced"
   }
 ]

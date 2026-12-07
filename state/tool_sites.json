@@ -933,5 +933,10 @@
   "url": "https://www.myshotcount.com/",
   "description": "SHOTCOUNT’s AI counts every basketball make and miss, maps where you shoot from on the court and shows your arc, jump and form. All you need is your phone.",
   "date": "2026-12-06"
+ },
+ "ultramock": {
+  "url": "https://www.ultramock.io/",
+  "description": "Turn app, website and SaaS screens into polished images and motion for launches, marketing, websites and portfolios.",
+  "date": "2026-12-07"
  }
 }

@@ -1,40 +1,5 @@
 [
  {
-  "day": "2026-11-23",
-  "time": "07:30",
-  "kind": "reel",
-  "title": "Google Workspace",
-  "brand": "google"
- },
- {
-  "day": "2026-11-23",
-  "time": "11:45",
-  "kind": "reel",
-  "title": "Shipyard",
-  "brand": ""
- },
- {
-  "day": "2026-11-23",
-  "time": "12:30",
-  "kind": "carousel",
-  "title": "Depth Pro 2: Sharp and Temporally Consistent Metric Monocular Depth",
-  "brand": ""
- },
- {
-  "day": "2026-11-23",
-  "time": "18:00",
-  "kind": "carousel",
-  "title": "Share skills and add files from Google Drive, Gemini Notebook and Google Photos to your skills in the Gemini app",
-  "brand": "google"
- },
- {
-  "day": "2026-11-23",
-  "time": "20:30",
-  "kind": "reel",
-  "title": "AlterContacts",
-  "brand": ""
- },
- {
   "day": "2026-11-24",
   "time": "07:30",
   "kind": "reel",
@@ -438,6 +403,41 @@
   "time": "20:30",
   "kind": "reel",
   "title": "Toat",
+  "brand": ""
+ },
+ {
+  "day": "2026-12-08",
+  "time": "07:30",
+  "kind": "reel",
+  "title": "OpenAI",
+  "brand": "openai"
+ },
+ {
+  "day": "2026-12-08",
+  "time": "11:45",
+  "kind": "reel",
+  "title": "Ultramock",
+  "brand": ""
+ },
+ {
+  "day": "2026-12-08",
+  "time": "12:30",
+  "kind": "carousel",
+  "title": "A profile of Ron Conway, who helped Democrats win Congress, and his new Project Blueprint to reconcile AI companies with a party vowing to rein in AI and tech (Emily Shugerman/The San Francisco ...)",
+  "brand": ""
+ },
+ {
+  "day": "2026-12-08",
+  "time": "18:00",
+  "kind": "carousel",
+  "title": "Uploading files and audio to ChatGPT Upload documents, spreadsheets, presentations, images, and audio to ask q",
+  "brand": "openai"
+ },
+ {
+  "day": "2026-12-08",
+  "time": "20:30",
+  "kind": "reel",
+  "title": "IO",
   "brand": ""
  }
 ]

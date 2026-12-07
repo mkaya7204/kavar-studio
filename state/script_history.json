@@ -1,26 +1,5 @@
 [
   {
-    "tool": "Google",
-    "hook": "Çeviriyi beklemek yoruyor mu?",
-    "pattern": "pain",
-    "spoken_hook": "Yabancıyla konuşurken çeviriyi beklemek yoruyor, değil mi?",
-    "cta": "Kaydet, yabancıyla konuşurken lazım olur."
-  },
-  {
-    "tool": "Google Gemini",
-    "hook": "Hikâyen kitap olsa?",
-    "pattern": "question",
-    "spoken_hook": "Yazdığın hikâye resimli kitap olsa ister miydin?",
-    "cta": "Çocuğuna masal uyduran birine gönder."
-  },
-  {
-    "tool": "Anthropic",
-    "hook": "Sıfırdan kurulum şart değil",
-    "pattern": "contrast",
-    "spoken_hook": "Asistanı sıfırdan kurman gerekmiyor, hazır paketler var.",
-    "cta": "Kaydet, lazım olacak."
-  },
-  {
     "tool": "PeakCut",
     "hook": "Yayının klibini kim kesiyor?",
     "pattern": "question",
@@ -68,5 +47,26 @@
     "pattern": "contrast",
     "spoken_hook": "Şut saymak için sensör gerekmiyor.",
     "cta": "Kaydet, sahada lazım olur."
+  },
+  {
+    "tool": "OpenAI",
+    "hook": "Dosya yüklemek için artıya bas",
+    "pattern": "result",
+    "spoken_hook": "Yapay zekâya dosya yüklemek istiyorsan artıya bas.",
+    "cta": "Rapora gömülen iş arkadaşına gönder."
+  },
+  {
+    "tool": "IO",
+    "hook": "Grup planı hep sende kalıyor",
+    "pattern": "pain",
+    "spoken_hook": "Arkadaş grubunda plan işi hep sende kalıyor.",
+    "cta": "Yorumlara yaz: hangi grup işini ona verirdin?"
+  },
+  {
+    "tool": "Ultramock",
+    "hook": "Motion tasarımcı şart değil",
+    "pattern": "contrast",
+    "spoken_hook": "Cilalı ürün videosu için motion tasarımcı gerekmiyor.",
+    "cta": "Tasarımcı arkadaşına gönder."
   }
 ]
