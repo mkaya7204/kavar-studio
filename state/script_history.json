@@ -1,33 +1,5 @@
 [
   {
-    "tool": "PeakCut",
-    "hook": "Yayının klibini kim kesiyor?",
-    "pattern": "question",
-    "spoken_hook": "Yayının klibini hâlâ elle mi kesiyorsun?",
-    "cta": "Kaydet, klip çıkarırken lazım olur."
-  },
-  {
-    "tool": "PeakCut",
-    "hook": "Yayından skorlu klipler çıkıyor",
-    "pattern": "result",
-    "spoken_hook": "Saatlik yayından skorlu dikey klipler çıkıyor.",
-    "cta": "Yorumlara yaz: hangi yayını kliplerdin?"
-  },
-  {
-    "tool": "Notion Notetaker",
-    "hook": "Toplantı notun nerede kalıyor?",
-    "pattern": "pain",
-    "spoken_hook": "Toplantı notların görevlerden ayrı mı kalıyor?",
-    "cta": "Yorumlara yaz: hangi toplantıyı ilk yazdırırdın?"
-  },
-  {
-    "tool": "Notion Notetaker",
-    "hook": "Notlar ayrı uygulamada mı?",
-    "pattern": "question",
-    "spoken_hook": "Toplantı notların hâlâ ayrı bir uygulamada mı duruyor?",
-    "cta": "Kaydet, ajan kurarken lazım olur."
-  },
-  {
     "tool": "Toat",
     "hook": "Ajanın kendi telefonu var",
     "pattern": "contrast",
@@ -68,5 +40,33 @@
     "pattern": "contrast",
     "spoken_hook": "Cilalı ürün videosu için motion tasarımcı gerekmiyor.",
     "cta": "Tasarımcı arkadaşına gönder."
+  },
+  {
+    "tool": "ElevenLabs",
+    "hook": "Sese yankı katmak zahmetli",
+    "pattern": "pain",
+    "spoken_hook": "Sese yankı katmak için hâlâ editör mü açıyorsun?",
+    "cta": "Kaydet, ses işi çıkınca lazım olur."
+  },
+  {
+    "tool": "SubQ Savant",
+    "hook": "Kod deposunu tek seferde ver",
+    "pattern": "question",
+    "spoken_hook": "Bütün kod deponu yapay zekâya tek seferde versen?",
+    "cta": "Kaydet, uzun işte lazım olur."
+  },
+  {
+    "tool": "HelpRange",
+    "hook": "Deck'i kim açtı bilmiyorsun",
+    "pattern": "pain",
+    "spoken_hook": "Yatırımcıya deck attın, açıp açmadığını bilmiyorsun.",
+    "cta": "Yatırımcıya sunum atana gönder."
+  },
+  {
+    "tool": "office-cursor",
+    "hook": "Önce önizle, sonra uygula",
+    "pattern": "contrast",
+    "spoken_hook": "Yapay zekâ slaytı bozmadan önce sana gösteriyor.",
+    "cta": "Mac'li arkadaşına gönder."
   }
 ]

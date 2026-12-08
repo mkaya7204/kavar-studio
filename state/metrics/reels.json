@@ -2742,5 +2742,57 @@
     "duration_sec": 12.7,
     "words": 19,
     "status": "produced"
+  },
+  {
+    "id": "2026-12-08_elevenlabs",
+    "date": "2026-12-08",
+    "kind": "guide",
+    "tool": "ElevenLabs",
+    "hook_pattern": "pain",
+    "headline": "Sese yankı katmak zahmetli",
+    "spoken_hook": "Sese yankı katmak için hâlâ editör mü açıyorsun?",
+    "cta": "Kaydet, ses işi çıkınca lazım olur.",
+    "duration_sec": 23.9,
+    "words": 39,
+    "status": "produced"
+  },
+  {
+    "id": "2026-12-08_subq-savant",
+    "date": "2026-12-08",
+    "kind": "tool",
+    "tool": "SubQ Savant",
+    "hook_pattern": "question",
+    "headline": "Kod deposunu tek seferde ver",
+    "spoken_hook": "Bütün kod deponu yapay zekâya tek seferde versen?",
+    "cta": "Kaydet, uzun işte lazım olur.",
+    "duration_sec": 23.6,
+    "words": 41,
+    "status": "produced"
+  },
+  {
+    "id": "2026-12-08_helprange",
+    "date": "2026-12-08",
+    "kind": "tool",
+    "tool": "HelpRange",
+    "hook_pattern": "pain",
+    "headline": "Deck'i kim açtı bilmiyorsun",
+    "spoken_hook": "Yatırımcıya deck attın, açıp açmadığını bilmiyorsun.",
+    "cta": "Yatırımcıya sunum atana gönder.",
+    "duration_sec": 12.9,
+    "words": 19,
+    "status": "rejected: Reel'in anlattığı özellik yapay zekâ değil: sayfa başına okuma süresi ve okuyucu takibi klasik belge analitiği. Anlatılan yapay zekâ özelliği (model, asistan, üretim) yok; sayfa AI/teknoloji haberi yapıyor, 'yapay zekâsız araç' dersi geçerli, konu düşürülmeli.; HelpRange'in yapay zekâlı kısmı (alıcıların veri odasına AI soru sorması) Reel'de hiç gösterilmiyor ve anlatılmıyor; yalnızca AI'sız özellik öne çıkarılmış.; Kanıt görseli ürün sayfasındaki bir önizleme illüstrasyonu (example e-postalar, küçük grafik); okunur ama 'kim okuyor' vaadinin kanıtı zayıf: e-posta listesi ve tek bir 'Page 3 · 2:10' kutusu var, gerçek okuyucu-sayfa verisi yok."
+  },
+  {
+    "id": "2026-12-08_office-cursor",
+    "date": "2026-12-08",
+    "kind": "tool",
+    "tool": "office-cursor",
+    "hook_pattern": "contrast",
+    "headline": "Önce önizle, sonra uygula",
+    "spoken_hook": "Yapay zekâ slaytı bozmadan önce sana gösteriyor.",
+    "cta": "Mac'li arkadaşına gönder.",
+    "duration_sec": 11.9,
+    "words": 18,
+    "status": "produced"
   }
 ]

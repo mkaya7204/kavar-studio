@@ -938,5 +938,15 @@
   "url": "https://www.ultramock.io/",
   "description": "Turn app, website and SaaS screens into polished images and motion for launches, marketing, websites and portfolios.",
   "date": "2026-12-07"
+ },
+ "subqsavant": {
+  "url": "https://subq.ai/",
+  "description": "Subquadratic is a frontier AI research and infrastructure company building a new class of LLMs.",
+  "date": "2026-12-08"
+ },
+ "helprange": {
+  "url": "https://www.helprange.com/",
+  "description": "Share PDF, Word, Excel and video with secure links: e-mail verification, no downloads, watermarks, page-by-page analytics, data rooms with AI. Free plan, one price per team, data in the EU.",
+  "date": "2026-12-08"
  }
 }

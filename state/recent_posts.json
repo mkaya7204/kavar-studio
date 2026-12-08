@@ -1,33 +1,5 @@
 [
  {
-  "day": "2026-11-24",
-  "time": "07:30",
-  "kind": "reel",
-  "title": "ElevenLabs",
-  "brand": "elevenlabs"
- },
- {
-  "day": "2026-11-24",
-  "time": "12:30",
-  "kind": "carousel",
-  "title": "Combatting adversarial distillation",
-  "brand": ""
- },
- {
-  "day": "2026-11-24",
-  "time": "18:00",
-  "kind": "carousel",
-  "title": "Paddy Galloway dives deep with us on Video A/B, Ask Studio, and evolving over time",
-  "brand": "google"
- },
- {
-  "day": "2026-11-24",
-  "time": "20:30",
-  "kind": "reel",
-  "title": "Google Workspace",
-  "brand": "google"
- },
- {
   "day": "2026-11-25",
   "time": "07:30",
   "kind": "reel",
@@ -438,6 +410,41 @@
   "time": "20:30",
   "kind": "reel",
   "title": "IO",
+  "brand": ""
+ },
+ {
+  "day": "2026-12-09",
+  "time": "07:30",
+  "kind": "reel",
+  "title": "ElevenLabs",
+  "brand": "elevenlabs"
+ },
+ {
+  "day": "2026-12-09",
+  "time": "11:45",
+  "kind": "reel",
+  "title": "office-cursor",
+  "brand": ""
+ },
+ {
+  "day": "2026-12-09",
+  "time": "12:30",
+  "kind": "carousel",
+  "title": "Sans AI font turns scraped web text into gibberish for AI bots",
+  "brand": ""
+ },
+ {
+  "day": "2026-12-09",
+  "time": "18:00",
+  "kind": "carousel",
+  "title": "Introducing Audio Effects in ElevenCreative",
+  "brand": ""
+ },
+ {
+  "day": "2026-12-09",
+  "time": "20:30",
+  "kind": "reel",
+  "title": "SubQ Savant",
   "brand": ""
  }
 ]

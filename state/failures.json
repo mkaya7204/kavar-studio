@@ -4829,5 +4829,87 @@
   "outcome": "approved",
   "categories": [],
   "detail": ""
+ },
+ {
+  "date": "2026-12-08",
+  "stage": "reel",
+  "kind": "guide",
+  "item": "ElevenLabs",
+  "rendered": true,
+  "host": "elevenlabs.io",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-12-08",
+  "stage": "news",
+  "kind": "guide_carousel",
+  "item": "Introducing Audio Effects in ElevenCreative",
+  "rendered": true,
+  "host": "elevenlabs.io",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-12-08",
+  "stage": "news",
+  "kind": "news",
+  "item": "More US companies are blaming AI for layoffs, though economic conditions remain the top driver",
+  "rendered": true,
+  "host": "challengergray.com",
+  "outcome": "failed",
+  "categories": [
+   "facts"
+  ],
+  "detail": "Slayt 4 Kavar balonu \"Yıl boyunca hızla arttı.\" kaynakta yok: kaynak yıllık toplamda %160 artış veriyor, üstelik Ağustos-Ekim arasında üç sakin ay olduğunu söylüyor. Balon slayt metninin söylediğinden fazlasını iddia ediyor.; Başlık dışında kalan not: Kaptan metinde %36 işe alım artışı yıl geneli (K"
+ },
+ {
+  "date": "2026-12-08",
+  "stage": "news",
+  "kind": "news",
+  "item": "Sans AI font turns scraped web text into gibberish for AI bots",
+  "rendered": true,
+  "host": "rmit.edu.au",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-12-08",
+  "stage": "reel",
+  "kind": "tool",
+  "item": "SubQ Savant",
+  "rendered": true,
+  "host": "subq.ai",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-12-08",
+  "stage": "reel",
+  "kind": "tool",
+  "item": "HelpRange",
+  "rendered": true,
+  "host": "helprange.com",
+  "outcome": "failed",
+  "categories": [
+   "no_proof",
+   "off_concept"
+  ],
+  "detail": "Reel'in anlattığı özellik yapay zekâ değil: sayfa başına okuma süresi ve okuyucu takibi klasik belge analitiği. Anlatılan yapay zekâ özelliği (model, asistan, üretim) yok; sayfa AI/teknoloji haberi yapıyor, 'yapay zekâsız araç' dersi geçerli, konu düşürülmeli.; HelpRange'in yapay zekâlı kısmı (alıcı"
+ },
+ {
+  "date": "2026-12-08",
+  "stage": "reel",
+  "kind": "tool",
+  "item": "office-cursor",
+  "rendered": true,
+  "host": "github.com",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
  }
 ]
