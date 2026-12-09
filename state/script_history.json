@@ -1,61 +1,5 @@
 [
   {
-    "tool": "Toat",
-    "hook": "Ajanın kendi telefonu var",
-    "pattern": "contrast",
-    "spoken_hook": "Yapay zekâ ajanının artık kendi telefonu var.",
-    "cta": "Yorumlara yaz: ilk hangi işi verirdin?"
-  },
-  {
-    "tool": "SHOTCOUNT",
-    "hook": "Telefon her şutu sayıyor",
-    "pattern": "result",
-    "spoken_hook": "Telefon her basket şutunu sayıyor.",
-    "cta": "Basketçi arkadaşına gönder."
-  },
-  {
-    "tool": "SHOTCOUNT",
-    "hook": "Sensör şart değil",
-    "pattern": "contrast",
-    "spoken_hook": "Şut saymak için sensör gerekmiyor.",
-    "cta": "Kaydet, sahada lazım olur."
-  },
-  {
-    "tool": "OpenAI",
-    "hook": "Dosya yüklemek için artıya bas",
-    "pattern": "result",
-    "spoken_hook": "Yapay zekâya dosya yüklemek istiyorsan artıya bas.",
-    "cta": "Rapora gömülen iş arkadaşına gönder."
-  },
-  {
-    "tool": "IO",
-    "hook": "Grup planı hep sende kalıyor",
-    "pattern": "pain",
-    "spoken_hook": "Arkadaş grubunda plan işi hep sende kalıyor.",
-    "cta": "Yorumlara yaz: hangi grup işini ona verirdin?"
-  },
-  {
-    "tool": "Ultramock",
-    "hook": "Motion tasarımcı şart değil",
-    "pattern": "contrast",
-    "spoken_hook": "Cilalı ürün videosu için motion tasarımcı gerekmiyor.",
-    "cta": "Tasarımcı arkadaşına gönder."
-  },
-  {
-    "tool": "ElevenLabs",
-    "hook": "Sese yankı katmak zahmetli",
-    "pattern": "pain",
-    "spoken_hook": "Sese yankı katmak için hâlâ editör mü açıyorsun?",
-    "cta": "Kaydet, ses işi çıkınca lazım olur."
-  },
-  {
-    "tool": "SubQ Savant",
-    "hook": "Kod deposunu tek seferde ver",
-    "pattern": "question",
-    "spoken_hook": "Bütün kod deponu yapay zekâya tek seferde versen?",
-    "cta": "Kaydet, uzun işte lazım olur."
-  },
-  {
     "tool": "HelpRange",
     "hook": "Deck'i kim açtı bilmiyorsun",
     "pattern": "pain",
@@ -68,5 +12,61 @@
     "pattern": "contrast",
     "spoken_hook": "Yapay zekâ slaytı bozmadan önce sana gösteriyor.",
     "cta": "Mac'li arkadaşına gönder."
+  },
+  {
+    "tool": "Claude",
+    "hook": "Restoran bakmak vakit alıyor",
+    "pattern": "pain",
+    "spoken_hook": "Restoran aramak için beş sekme mi açıyorsun?",
+    "cta": "Yorumlara yaz: Claude'a ne sorardın?"
+  },
+  {
+    "tool": "Microsoft",
+    "hook": "Kod bilmeden araç yapılır mı?",
+    "pattern": "question",
+    "spoken_hook": "Kod bilmeden araç yapılır mı?",
+    "cta": "Yorumlara yaz: ne yaptırırdın?"
+  },
+  {
+    "tool": "Sayo",
+    "hook": "Çeviri için bot gerekmiyor",
+    "pattern": "contrast",
+    "spoken_hook": "Aramaya bot almadan canlı çeviri yapılabiliyor.",
+    "cta": "Kaydet, yabancı toplantıda lazım olur."
+  },
+  {
+    "tool": "Sayo",
+    "hook": "Yabancı videoyu anlamıyorsun",
+    "pattern": "pain",
+    "spoken_hook": "Yabancı dildeki videoyu anlamayıp geçiyorsun.",
+    "cta": "Kaydet, anlamadığın bir videoda işine yarar."
+  },
+  {
+    "tool": "Postatron",
+    "hook": "Tek yazı, sekiz platform",
+    "pattern": "result",
+    "spoken_hook": "Tek yazıyı sekiz platforma birden zamanlayabilirsin.",
+    "cta": "Yorumlara yaz: önce hangisini bağlardın?"
+  },
+  {
+    "tool": "Aux Browser",
+    "hook": "PR'ları tek tek mi geziyorsun?",
+    "pattern": "pain",
+    "spoken_hook": "Açık pull request'leri tek tek mi geziyorsun?",
+    "cta": "Yorumlara yaz: ajana ilk ne sorardın?"
+  },
+  {
+    "tool": "patchmind-free-api-for-blender",
+    "hook": "Sadece ceketi değiştirsen?",
+    "pattern": "question",
+    "spoken_hook": "Sahneyi bozmadan sadece ceketi değiştirsen?",
+    "cta": "Blender kullanan arkadaşına gönder."
+  },
+  {
+    "tool": "ChatGPT",
+    "hook": "Sohbetlerin PIN'le gizleniyor",
+    "pattern": "result",
+    "spoken_hook": "Seçtiğin sohbetler geçmişten çıkıp PIN'in arkasına geçiyor.",
+    "cta": "Kaydet, ekran paylaşmadan önce lazım olur."
   }
 ]

@@ -1,10 +1,4 @@
 [
- "https://openai.com/index/sentinelone",
- "https://openai.com/index/third-moment-research",
- "https://openai.com/index/block-ai-powered-security",
- "https://blogs.nvidia.com/blog/ec-scientific-computing-pledge/",
- "https://blogs.nvidia.com/blog/nordics-technology-ecosystem/",
- "https://blogs.nvidia.com/blog/nemotron-3-5-super-vl/",
  "https://huggingface.co/blog/meta-muse-spark-open",
  "https://huggingface.co/blog/reflection-beam",
  "https://huggingface.co/blog/ibm-granite/granite-switch-4-1",
@@ -298,5 +292,11 @@
  "https://the-decoder.com/more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-the-top-driver/",
  "https://www.challengergray.com/blog/challenger-report-november-2026-job-cut-plans-rise-71/",
  "https://the-decoder.com/sans-ai-font-turns-scraped-web-text-into-gibberish-for-ai-bots/",
- "https://www.rmit.edu.au/about/schools-colleges/media-and-communication/industry/sans-ai"
+ "https://www.rmit.edu.au/about/schools-colleges/media-and-communication/industry/sans-ai",
+ "https://support.claude.com/en/articles/10684626-enable-and-use-web-search",
+ "https://blogs.windows.com/windows-insider/2026/12/04/copilot-code-preview-now-available-to-windows-insiders-build-the-tool-youve-been-wishing-for/",
+ "https://blogs.windows.com/windows-insider/2026/12/04/copilot-code-preview-now-available-to-windows-insiders-build-the-tool-youve-been-wishing-for/",
+ "https://support.claude.com/en/articles/11095361-when-should-i-use-web-search-extended-thinking-and-research",
+ "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+ "https://help.openai.com/en/articles/20001411-using-locked-chats-in-chatgpt"
 ]

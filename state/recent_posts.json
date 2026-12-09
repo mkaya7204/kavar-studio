@@ -1,40 +1,5 @@
 [
  {
-  "day": "2026-11-25",
-  "time": "07:30",
-  "kind": "reel",
-  "title": "Google",
-  "brand": "google"
- },
- {
-  "day": "2026-11-25",
-  "time": "11:45",
-  "kind": "reel",
-  "title": "Plango",
-  "brand": ""
- },
- {
-  "day": "2026-11-25",
-  "time": "12:30",
-  "kind": "carousel",
-  "title": "Yapay zekâ ile şarkı yapmada Suno'ya rakip çıktı: ACE Music v1 ilk sıraya yerleşti",
-  "brand": ""
- },
- {
-  "day": "2026-11-25",
-  "time": "18:00",
-  "kind": "carousel",
-  "title": "A more tailored Google Search that’s uniquely yours",
-  "brand": "google"
- },
- {
-  "day": "2026-11-25",
-  "time": "20:30",
-  "kind": "reel",
-  "title": "Hydrilla",
-  "brand": ""
- },
- {
   "day": "2026-11-26",
   "time": "07:30",
   "kind": "reel",
@@ -445,6 +410,41 @@
   "time": "20:30",
   "kind": "reel",
   "title": "SubQ Savant",
+  "brand": ""
+ },
+ {
+  "day": "2026-12-10",
+  "time": "07:30",
+  "kind": "reel",
+  "title": "Microsoft",
+  "brand": "microsoft"
+ },
+ {
+  "day": "2026-12-10",
+  "time": "11:45",
+  "kind": "reel",
+  "title": "ChatGPT",
+  "brand": "openai"
+ },
+ {
+  "day": "2026-12-10",
+  "time": "12:30",
+  "kind": "carousel",
+  "title": "Nano Banana 3 brings precise creative control to your images",
+  "brand": ""
+ },
+ {
+  "day": "2026-12-10",
+  "time": "18:00",
+  "kind": "carousel",
+  "title": "When should I use web search, extended thinking, and research?",
+  "brand": "anthropic"
+ },
+ {
+  "day": "2026-12-10",
+  "time": "20:30",
+  "kind": "reel",
+  "title": "Aux Browser",
   "brand": ""
  }
 ]

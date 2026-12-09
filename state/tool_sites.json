@@ -948,5 +948,30 @@
   "url": "https://www.helprange.com/",
   "description": "Share PDF, Word, Excel and video with secure links: e-mail verification, no downloads, watermarks, page-by-page analytics, data rooms with AI. Free plan, one price per team, data in the EU.",
   "date": "2026-12-08"
+ },
+ "sayo": {
+  "url": "https://sayo.so/",
+  "description": "Sayo is a free real-time AI translator for calls and videos. It works with Zoom, Google Meet, Teams, YouTube and other apps you use for calls and videos, in 78 languages",
+  "date": "2026-12-09"
+ },
+ "postatron": {
+  "url": "https://postatron.com/",
+  "description": "Schedule and publish to X, Instagram, LinkedIn, TikTok, Facebook, Threads, Bluesky and YouTube from one composer, the API, the CLI or an AI agent over MCP. Plans from $15/mo with a 7-day free trial.",
+  "date": "2026-12-09"
+ },
+ "penbuddy": {
+  "url": "",
+  "description": null,
+  "date": "2026-12-09"
+ },
+ "auxbrowser": {
+  "url": "https://withaux.com/",
+  "description": "One place for all the work you do. A fast browser for Mac, with the AI agents you already use.",
+  "date": "2026-12-09"
+ },
+ "makelead": {
+  "url": "https://makelead.io/",
+  "description": "Trouve les prospects qui montrent déjà un signal, contacte-les sur LinkedIn puis en multicanal, et garde ton compte intact grâce à un plafond quotidien qui ne se règle pas.",
+  "date": "2026-12-09"
  }
 }

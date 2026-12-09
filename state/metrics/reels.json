@@ -2794,5 +2794,83 @@
     "duration_sec": 11.9,
     "words": 18,
     "status": "produced"
+  },
+  {
+    "id": "2026-12-09_claude",
+    "date": "2026-12-09",
+    "kind": "guide",
+    "tool": "Claude",
+    "hook_pattern": "pain",
+    "headline": "Restoran bakmak vakit alıyor",
+    "spoken_hook": "Restoran aramak için beş sekme mi açıyorsun?",
+    "cta": "Yorumlara yaz: Claude'a ne sorardın?",
+    "duration_sec": 21.7,
+    "words": 37,
+    "status": "rejected: Kapak ve ilk sözlü cümle (\"Restoran aramak için beş sekme mi açıyorsun?\") kaynakta yok. Makalede restoran, harita ya da \"beş sekme\" geçmiyor; hook'u kurgu taşıyor. Hook hakemi de restoran açısının desteksiz olduğunu yazmış.; Kanıt görseli Claude'un web search özelliğini göstermiyor. Bu, App Store sayfasından alınmış bir tanıtım görseli: Miami Beach restoran haritası, İngilizce \"Get useful answers wherever you are\". Artı > Web search adımını ya da kaynak linklerini göstermiyor. Hook'un vaadini kanıtlamıyor.; Görselin üstündeki damgada \"apps.apple.com\" yazıyor. Kaynak, Claude Help makalesi olmalı, Apple'ın mağaza sayfası değil. Üstelik tool_data \"picture_source: own\" diyor."
+  },
+  {
+    "id": "2026-12-09_microsoft",
+    "date": "2026-12-09",
+    "kind": "guide",
+    "tool": "Microsoft",
+    "hook_pattern": "question",
+    "headline": "Kod bilmeden araç yapılır mı?",
+    "spoken_hook": "Kod bilmeden araç yapılır mı?",
+    "cta": "Yorumlara yaz: ne yaptırırdın?",
+    "duration_sec": 25.2,
+    "words": 38,
+    "status": "produced"
+  },
+  {
+    "id": "2026-12-09_postatron",
+    "date": "2026-12-09",
+    "kind": "tool",
+    "tool": "Postatron",
+    "hook_pattern": "result",
+    "headline": "Tek yazı, sekiz platform",
+    "spoken_hook": "Tek yazıyı sekiz platforma birden zamanlayabilirsin.",
+    "cta": "Yorumlara yaz: önce hangisini bağlardın?",
+    "duration_sec": 23.8,
+    "words": 41,
+    "status": "rejected: 11,7 s karesindeki site görselinin sağ altında küçük 'START FOR FREE' düğmesi görünüyor; ücretsiz ifadesi ekranda olamaz (§1.1). Görsel değiştirilmeli, kapatılıp bulanıklaştırılmamalı.; Aynı görselin altında gri bulanık bir leke var ve ana metin ('Your socials, run by agents') telefonda okunmayacak kadar küçük; 2. nokta (Claude gibi ajan bağlama) için zayıf kanıt. Daha iyisi: sitedeki Claude Code terminal kartı ('schedule Thursday's launch post to X and LinkedIn', create_post, 'asked before posting'), fiyat/ücretsiz içermeyen bir kırpımla.; 12,7 s karesinde 3. kart yeni giriyor (başlık 'Ajan' yarım); girişe benziyor, tek başına sorun değil, ama 3. noktanın ('önce soruyor') kanıtı olarak ekranda gösterilen bir görsel yok, kart boş kalıyor."
+  },
+  {
+    "id": "2026-12-09_aux-browser",
+    "date": "2026-12-09",
+    "kind": "tool",
+    "tool": "Aux Browser",
+    "hook_pattern": "question",
+    "headline": "Tarayıcın senin yerine çalışsa?",
+    "spoken_hook": "Tarayıcın senin yerine çalışsa?",
+    "cta": "Yorumlara yaz: ajana ilk ne sorardın?",
+    "duration_sec": 23.1,
+    "words": 41,
+    "status": "produced"
+  },
+  {
+    "id": "2026-12-09_patchmind-free-api-for-blender",
+    "date": "2026-12-09",
+    "kind": "tool",
+    "tool": "patchmind-free-api-for-blender",
+    "hook_pattern": "question",
+    "headline": "Sadece ceketi değiştirsen?",
+    "spoken_hook": "Sahneyi bozmadan sadece ceketi değiştirsen?",
+    "cta": "Blender kullanan arkadaşına gönder.",
+    "duration_sec": 12.9,
+    "words": 17,
+    "status": "rejected: Kanıt görselinin sağ üstünde küçük 'Free service · queue 0' yazısı var. Sayfa politikası ücretsiz/ücretli ifadesini yasaklıyor, bu yüzden görsel kullanılamaz. Başka bir görsel seçilmeli, yazıyı kapatmak veya bulanıklaştırmak çözüm değil.; Başlıktaki kanıt kutusunda ekran görüntüsü küçük kalıyor, yazılar okunmuyor ve kutunun alt yarısı boş. Kare 0 ve kapak zayıf görünüyor.; Son çekimlerde (yaklaşık 6.5 ve 7.5 sn) Blender penceresi bulanık arka plan üzerinde küçük bir şerit olarak duruyor. Ceket ve doku değişimi telefonda seçilemiyor, yani küçük bir sayfa yakalaması. Bu çekim yeni bir şey göstermiyor ve vaadi kanıtlamıyor."
+  },
+  {
+    "id": "2026-12-09_chatgpt",
+    "date": "2026-12-09",
+    "kind": "guide",
+    "tool": "ChatGPT",
+    "hook_pattern": "result",
+    "headline": "Sohbetlerin PIN'le gizleniyor",
+    "spoken_hook": "Seçtiğin sohbetler geçmişten çıkıp PIN'in arkasına geçiyor.",
+    "cta": "Kaydet, ekran paylaşmadan önce lazım olur.",
+    "duration_sec": 24.0,
+    "words": 38,
+    "status": "produced"
   }
 ]

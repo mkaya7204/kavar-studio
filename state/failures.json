@@ -4911,5 +4911,118 @@
   "outcome": "approved",
   "categories": [],
   "detail": ""
+ },
+ {
+  "date": "2026-12-09",
+  "stage": "reel",
+  "kind": "guide",
+  "item": "Claude",
+  "rendered": true,
+  "host": "support.claude.com",
+  "outcome": "failed",
+  "categories": [
+   "no_proof",
+   "cut_text",
+   "facts"
+  ],
+  "detail": "Kapak ve ilk sözlü cümle (\"Restoran aramak için beş sekme mi açıyorsun?\") kaynakta yok. Makalede restoran, harita ya da \"beş sekme\" geçmiyor; hook'u kurgu taşıyor. Hook hakemi de restoran açısının desteksiz olduğunu yazmış.; Kanıt görseli Claude'un web search özelliğini göstermiyor. Bu, App Store sa"
+ },
+ {
+  "date": "2026-12-09",
+  "stage": "reel",
+  "kind": "guide",
+  "item": "Microsoft",
+  "rendered": true,
+  "host": "blogs.windows.com",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-12-09",
+  "stage": "news",
+  "kind": "guide_carousel",
+  "item": "Copilot Code (Preview) now available to Windows Insiders: build the tool you’ve been wishing for",
+  "rendered": false,
+  "host": "blogs.windows.com",
+  "outcome": "failed",
+  "categories": [
+   "other"
+  ],
+  "detail": "CaptureError: no Claude source wrote a valid news carousel (news mode has no mock)"
+ },
+ {
+  "date": "2026-12-09",
+  "stage": "news",
+  "kind": "guide_carousel",
+  "item": "When should I use web search, extended thinking, and research?",
+  "rendered": true,
+  "host": "support.claude.com",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-12-09",
+  "stage": "news",
+  "kind": "news",
+  "item": "Nano Banana 3 brings precise creative control to your images",
+  "rendered": true,
+  "host": "deepmind.google",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-12-09",
+  "stage": "reel",
+  "kind": "tool",
+  "item": "Postatron",
+  "rendered": true,
+  "host": "postatron.com",
+  "outcome": "failed",
+  "categories": [
+   "no_proof",
+   "cut_text",
+   "price"
+  ],
+  "detail": "11,7 s karesindeki site görselinin sağ altında küçük 'START FOR FREE' düğmesi görünüyor; ücretsiz ifadesi ekranda olamaz (§1.1). Görsel değiştirilmeli, kapatılıp bulanıklaştırılmamalı.; Aynı görselin altında gri bulanık bir leke var ve ana metin ('Your socials, run by agents') telefonda okunmayacak "
+ },
+ {
+  "date": "2026-12-09",
+  "stage": "reel",
+  "kind": "tool",
+  "item": "Aux Browser",
+  "rendered": true,
+  "host": "withaux.com",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-12-09",
+  "stage": "reel",
+  "kind": "tool",
+  "item": "patchmind-free-api-for-blender",
+  "rendered": true,
+  "host": "github.com",
+  "outcome": "failed",
+  "categories": [
+   "no_proof",
+   "cut_text",
+   "price"
+  ],
+  "detail": "Kanıt görselinin sağ üstünde küçük 'Free service · queue 0' yazısı var. Sayfa politikası ücretsiz/ücretli ifadesini yasaklıyor, bu yüzden görsel kullanılamaz. Başka bir görsel seçilmeli, yazıyı kapatmak veya bulanıklaştırmak çözüm değil.; Başlıktaki kanıt kutusunda ekran görüntüsü küçük kalıyor, yaz"
+ },
+ {
+  "date": "2026-12-09",
+  "stage": "reel",
+  "kind": "guide",
+  "item": "ChatGPT",
+  "rendered": true,
+  "host": "help.openai.com",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
  }
 ]
