@@ -5024,5 +5024,20 @@
   "outcome": "approved",
   "categories": [],
   "detail": ""
+ },
+ {
+  "date": "2026-12-10",
+  "stage": "reel",
+  "kind": "guide",
+  "item": "-",
+  "rendered": false,
+  "host": "",
+  "outcome": "failed",
+  "categories": [
+   "claude_limit",
+   "claude_empty",
+   "off_concept"
+  ],
+  "detail": " 'networkidle' not reached; continuing    [gate] no picture check (no answer): the page's order is kept [carousel_writer] Writing with `claude -p`... [carousel_writer] claude -p returned no carousel (success, is_error=True, exit 1: You've hit your weekly limit · resets 1pm (Europe/Istanbul)).    [ga"
  }
 ]

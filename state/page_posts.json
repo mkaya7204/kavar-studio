@@ -701,5 +701,10 @@
   "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
   "date": "2026-12-05T00:00:00+00:00",
   "summary": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems."
+ },
+ "https://bfl.ai/blog/flux-3-1-video": {
+  "title": "FLUX 3.1 Video: Ranked #1 for reference-to-video",
+  "date": "2026-12-09T12:00:00+00:00",
+  "summary": "FLUX 3.1 Video ranks first on both Design Arena reference-to-video leaderboards. Combine images, clips and audio in one request and get video with sound."
  }
 }
