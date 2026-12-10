@@ -706,5 +706,10 @@
   "title": "FLUX 3.1 Video: Ranked #1 for reference-to-video",
   "date": "2026-12-09T12:00:00+00:00",
   "summary": "FLUX 3.1 Video ranks first on both Design Arena reference-to-video leaderboards. Combine images, clips and audio in one request and get video with sound."
+ },
+ "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics": {
+  "title": "A note from the team: Black Forest Labs acquires mimic robotics",
+  "date": "2026-12-10T08:00:00+00:00",
+  "summary": "Black Forest Labs has acquired mimic robotics, the Zurich-based full-stack robot learning company, and we couldn't be happier to welcome an exceptional team as we extend our work into the physical world."
  }
 }

@@ -1,61 +1,5 @@
 [
   {
-    "tool": "HelpRange",
-    "hook": "Deck'i kim açtı bilmiyorsun",
-    "pattern": "pain",
-    "spoken_hook": "Yatırımcıya deck attın, açıp açmadığını bilmiyorsun.",
-    "cta": "Yatırımcıya sunum atana gönder."
-  },
-  {
-    "tool": "office-cursor",
-    "hook": "Önce önizle, sonra uygula",
-    "pattern": "contrast",
-    "spoken_hook": "Yapay zekâ slaytı bozmadan önce sana gösteriyor.",
-    "cta": "Mac'li arkadaşına gönder."
-  },
-  {
-    "tool": "Claude",
-    "hook": "Restoran bakmak vakit alıyor",
-    "pattern": "pain",
-    "spoken_hook": "Restoran aramak için beş sekme mi açıyorsun?",
-    "cta": "Yorumlara yaz: Claude'a ne sorardın?"
-  },
-  {
-    "tool": "Microsoft",
-    "hook": "Kod bilmeden araç yapılır mı?",
-    "pattern": "question",
-    "spoken_hook": "Kod bilmeden araç yapılır mı?",
-    "cta": "Yorumlara yaz: ne yaptırırdın?"
-  },
-  {
-    "tool": "Sayo",
-    "hook": "Çeviri için bot gerekmiyor",
-    "pattern": "contrast",
-    "spoken_hook": "Aramaya bot almadan canlı çeviri yapılabiliyor.",
-    "cta": "Kaydet, yabancı toplantıda lazım olur."
-  },
-  {
-    "tool": "Sayo",
-    "hook": "Yabancı videoyu anlamıyorsun",
-    "pattern": "pain",
-    "spoken_hook": "Yabancı dildeki videoyu anlamayıp geçiyorsun.",
-    "cta": "Kaydet, anlamadığın bir videoda işine yarar."
-  },
-  {
-    "tool": "Postatron",
-    "hook": "Tek yazı, sekiz platform",
-    "pattern": "result",
-    "spoken_hook": "Tek yazıyı sekiz platforma birden zamanlayabilirsin.",
-    "cta": "Yorumlara yaz: önce hangisini bağlardın?"
-  },
-  {
-    "tool": "Aux Browser",
-    "hook": "PR'ları tek tek mi geziyorsun?",
-    "pattern": "pain",
-    "spoken_hook": "Açık pull request'leri tek tek mi geziyorsun?",
-    "cta": "Yorumlara yaz: ajana ilk ne sorardın?"
-  },
-  {
     "tool": "patchmind-free-api-for-blender",
     "hook": "Sadece ceketi değiştirsen?",
     "pattern": "question",
@@ -68,5 +12,61 @@
     "pattern": "result",
     "spoken_hook": "Seçtiğin sohbetler geçmişten çıkıp PIN'in arkasına geçiyor.",
     "cta": "Kaydet, ekran paylaşmadan önce lazım olur."
+  },
+  {
+    "tool": "Ink",
+    "hook": "Düzeltirken bilgi kayboluyor",
+    "pattern": "risk",
+    "spoken_hook": "Metni düzeltirken ad ve sayılar kaybolabiliyor.",
+    "cta": "Kaydet, taslak düzeltirken lazım olur."
+  },
+  {
+    "tool": "Ink",
+    "hook": "Metnin yapay zekâ gibi mi?",
+    "pattern": "question",
+    "spoken_hook": "Yazdığın metin yapay zekâ gibi mi duruyor?",
+    "cta": "Yapay zekâyla rapor yazan arkadaşına gönder."
+  },
+  {
+    "tool": "Bond",
+    "hook": "Verdiğin söz unutuluyor",
+    "pattern": "risk",
+    "spoken_hook": "Toplantıda verdiğin söz sessizce unutulabiliyor.",
+    "cta": "Toplantıdan toplantıya koşan yöneticiye gönder."
+  },
+  {
+    "tool": "Bond",
+    "hook": "48 mail tek listede",
+    "pattern": "number",
+    "spoken_hook": "Kırk sekiz yeni mail tek kısa özete dönüşüyor.",
+    "cta": "Yorumlara yaz: sabah ilk neye bakıyorsun?"
+  },
+  {
+    "tool": "MRNote",
+    "hook": "Office'e açık kaynak rakip",
+    "pattern": "contrast",
+    "spoken_hook": "Office'e en yakın düzenleyici açık kaynak çıktı.",
+    "cta": "Yorumlara yaz: önce hangi dosyayı açardın?"
+  },
+  {
+    "tool": "Muse",
+    "hook": "Mail atmadan önce soruyor",
+    "pattern": "curiosity",
+    "spoken_hook": "Yapay zekâ mail atmadan önce soruyor.",
+    "cta": "Kaydet, işine yarar."
+  },
+  {
+    "tool": "ElevenLabs",
+    "hook": "Videoyu her dile ayrı yapma",
+    "pattern": "pain",
+    "spoken_hook": "Videoyu her dil için baştan mı yapıyorsun?",
+    "cta": "Kaydet, video projesinde lazım olur."
+  },
+  {
+    "tool": "Google Photos Help",
+    "hook": "Fotoğrafı cümleyle ara",
+    "pattern": "result",
+    "spoken_hook": "Galerideki fotoğrafı kaydırmadan cümleyle arayabilirsin.",
+    "cta": "Yorumlara yaz: neyi arıyorsun?"
   }
 ]

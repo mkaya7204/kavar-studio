@@ -1,9 +1,4 @@
 [
- "https://huggingface.co/blog/meta-muse-spark-open",
- "https://huggingface.co/blog/reflection-beam",
- "https://huggingface.co/blog/ibm-granite/granite-switch-4-1",
- "https://openai.com/index/itau-generative-ai",
- "https://openai.com/index/stack-overflow-chatgpt-plugin",
  "https://huggingface.co/blog/nvidia/scaling-indic-pretraining",
  "https://openai.com/index/introducing-the-rosalind-academic-plan",
  "https://blogs.nvidia.com/blog/local-ai-rtx-spark-windows-laptops-celebration/",
@@ -298,5 +293,9 @@
  "https://blogs.windows.com/windows-insider/2026/12/04/copilot-code-preview-now-available-to-windows-insiders-build-the-tool-youve-been-wishing-for/",
  "https://support.claude.com/en/articles/11095361-when-should-i-use-web-search-extended-thinking-and-research",
  "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
- "https://help.openai.com/en/articles/20001411-using-locked-chats-in-chatgpt"
+ "https://help.openai.com/en/articles/20001411-using-locked-chats-in-chatgpt",
+ "https://blog.google/products-and-platforms/products/gemini/wedding-planning-gemini/",
+ "https://about.fb.com/news/2026/12/instagram-launches-a-real-time-microdrama-celebrating-the-connections-behind-creative-collaboration/",
+ "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+ "https://sunflower.me/"
 ]

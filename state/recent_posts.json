@@ -411,5 +411,33 @@
   "kind": "reel",
   "title": "Aux Browser",
   "brand": ""
+ },
+ {
+  "day": "2026-12-11",
+  "time": "11:45",
+  "kind": "reel",
+  "title": "Muse",
+  "brand": ""
+ },
+ {
+  "day": "2026-12-11",
+  "time": "12:30",
+  "kind": "carousel",
+  "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+  "brand": ""
+ },
+ {
+  "day": "2026-12-11",
+  "time": "18:00",
+  "kind": "carousel",
+  "title": "7 ways to take the stress out of wedding planning with Gemini",
+  "brand": "google"
+ },
+ {
+  "day": "2026-12-11",
+  "time": "20:30",
+  "kind": "reel",
+  "title": "MRNote",
+  "brand": ""
  }
 ]

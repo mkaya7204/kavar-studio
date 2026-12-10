@@ -5039,5 +5039,92 @@
    "off_concept"
   ],
   "detail": " 'networkidle' not reached; continuing    [gate] no picture check (no answer): the page's order is kept [carousel_writer] Writing with `claude -p`... [carousel_writer] claude -p returned no carousel (success, is_error=True, exit 1: You've hit your weekly limit · resets 1pm (Europe/Istanbul)).    [ga"
+ },
+ {
+  "date": "2026-12-10",
+  "stage": "news",
+  "kind": "guide_carousel",
+  "item": "7 ways to take the stress out of wedding planning with Gemini",
+  "rendered": true,
+  "host": "blog.google",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-12-10",
+  "stage": "news",
+  "kind": "news",
+  "item": "Instagram Launches a Real-Time Microdrama, Celebrating the Connections Behind Creative Collaboration",
+  "rendered": true,
+  "host": "about.fb.com",
+  "outcome": "failed",
+  "categories": [
+   "other"
+  ],
+  "detail": "Haber yapay zekâ veya teknoloji haberi değil: Instagram'ın Hindistan'daki 'Anyway' marka kampanyası kapsamında yayınladığı mikrodizi, yani eğlence ve pazarlama. Üründe, özellikte ya da yapay zekâ boyutunda hiçbir yenilik yok.; Sayfanın konusuyla ilgisiz. Kapanış slaydı 'Yapay zekada olanları ilk sen"
+ },
+ {
+  "date": "2026-12-10",
+  "stage": "news",
+  "kind": "news",
+  "item": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+  "rendered": true,
+  "host": "sunflower.me",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-12-10",
+  "stage": "reel",
+  "kind": "tool",
+  "item": "MRNote",
+  "rendered": true,
+  "host": "mr-note.com",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-12-10",
+  "stage": "reel",
+  "kind": "tool",
+  "item": "Muse",
+  "rendered": true,
+  "host": "muse.ai",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-12-10",
+  "stage": "reel",
+  "kind": "guide",
+  "item": "ElevenLabs",
+  "rendered": true,
+  "host": "elevenlabs.io",
+  "outcome": "failed",
+  "categories": [
+   "no_proof",
+   "facts",
+   "price",
+   "voice"
+  ],
+  "detail": "Kanca kaynakta desteklenmiyor: 'Videoyu her dile ayrı yapma' / 'her dil için baştan mı yapıyorsun?' çok dilli video ya da dublaj iddiası taşıyor. Makale yalnızca Studio video editörünün Flows içine gelmesini, Flows Agent'ı ve Voice Design'ı anlatıyor, dilden söz etmiyor. Kanca yanıltıcı.; Kanıt görs"
+ },
+ {
+  "date": "2026-12-10",
+  "stage": "reel",
+  "kind": "guide",
+  "item": "Google Photos Help",
+  "rendered": false,
+  "host": "support.google.com",
+  "outcome": "failed",
+  "categories": [
+   "claude_limit",
+   "claude_empty"
+  ],
+  "detail": "editor gave no verdict (success, is_error=True: You've hit your session limit · resets 11:30pm (Europe/Istanbul))"
  }
 ]

@@ -973,5 +973,15 @@
   "url": "https://makelead.io/",
   "description": "Trouve les prospects qui montrent déjà un signal, contacte-les sur LinkedIn puis en multicanal, et garde ton compte intact grâce à un plafond quotidien qui ne se règle pas.",
   "date": "2026-12-09"
+ },
+ "ink": {
+  "url": "https://ink.ego.ist/",
+  "description": "Ink by Egoist rewrites AI drafts while checking facts. Keep your meaning, compare edits and review missing details.",
+  "date": "2026-12-10"
+ },
+ "bond": {
+  "url": "https://www.bondapp.io/",
+  "description": "Bond reads your email, Slack and calendar, and tells you what you'd otherwise forget.",
+  "date": "2026-12-10"
  }
 }

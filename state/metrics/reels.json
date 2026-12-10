@@ -2872,5 +2872,57 @@
     "duration_sec": 24.0,
     "words": 38,
     "status": "produced"
+  },
+  {
+    "id": "2026-12-10_mrnote",
+    "date": "2026-12-10",
+    "kind": "tool",
+    "tool": "MRNote",
+    "hook_pattern": "contrast",
+    "headline": "Office'e açık kaynak rakip",
+    "spoken_hook": "Office'e en yakın düzenleyici açık kaynak çıktı.",
+    "cta": "Yorumlara yaz: önce hangi dosyayı açardın?",
+    "duration_sec": 24.9,
+    "words": 42,
+    "status": "produced"
+  },
+  {
+    "id": "2026-12-10_muse",
+    "date": "2026-12-10",
+    "kind": "tool",
+    "tool": "Muse",
+    "hook_pattern": "curiosity",
+    "headline": "Mail atmadan önce soruyor",
+    "spoken_hook": "Yapay zekâ mail atmadan önce soruyor.",
+    "cta": "Kaydet, işine yarar.",
+    "duration_sec": 11.2,
+    "words": 18,
+    "status": "produced"
+  },
+  {
+    "id": "2026-12-10_elevenlabs",
+    "date": "2026-12-10",
+    "kind": "guide",
+    "tool": "ElevenLabs",
+    "hook_pattern": "pain",
+    "headline": "Videoyu her dile ayrı yapma",
+    "spoken_hook": "Videoyu her dil için baştan mı yapıyorsun?",
+    "cta": "Kaydet, video projesinde lazım olur.",
+    "duration_sec": 22.3,
+    "words": 39,
+    "status": "rejected: Kanca kaynakta desteklenmiyor: 'Videoyu her dile ayrı yapma' / 'her dil için baştan mı yapıyorsun?' çok dilli video ya da dublaj iddiası taşıyor. Makale yalnızca Studio video editörünün Flows içine gelmesini, Flows Agent'ı ve Voice Design'ı anlatıyor, dilden söz etmiyor. Kanca yanıltıcı.; Kanıt görselinde para birimi var: sohbet panelinde '$0.0048 used in this chat' yazıyor. Sayfa politikası (§1.1) bunu yasaklıyor. Bu görsel kullanılamaz.; Kanıt görseli kancayı da göstermiyor: İtalyanca, Almanca ve İspanyolca dublaj düğümleri, anlatılan 'Studio node ile kurgu' değil. Ekranda dublaj var, sesli anlatımda ise Studio node ve zaman çizelgesi."
+  },
+  {
+    "id": "2026-12-10_google-photos-help",
+    "date": "2026-12-10",
+    "kind": "guide",
+    "tool": "Google Photos Help",
+    "hook_pattern": "result",
+    "headline": "Fotoğrafı cümleyle ara",
+    "spoken_hook": "Galerideki fotoğrafı kaydırmadan cümleyle arayabilirsin.",
+    "cta": "Yorumlara yaz: neyi arıyorsun?",
+    "duration_sec": 23.9,
+    "words": 38,
+    "status": "rejected: editor gave no verdict (success, is_error=True: You've hit your session limit · resets 11:30pm (Europe/Istanbul))"
   }
 ]
