@@ -1,40 +1,5 @@
 [
   {
-    "tool": "patchmind-free-api-for-blender",
-    "hook": "Sadece ceketi değiştirsen?",
-    "pattern": "question",
-    "spoken_hook": "Sahneyi bozmadan sadece ceketi değiştirsen?",
-    "cta": "Blender kullanan arkadaşına gönder."
-  },
-  {
-    "tool": "ChatGPT",
-    "hook": "Sohbetlerin PIN'le gizleniyor",
-    "pattern": "result",
-    "spoken_hook": "Seçtiğin sohbetler geçmişten çıkıp PIN'in arkasına geçiyor.",
-    "cta": "Kaydet, ekran paylaşmadan önce lazım olur."
-  },
-  {
-    "tool": "Ink",
-    "hook": "Düzeltirken bilgi kayboluyor",
-    "pattern": "risk",
-    "spoken_hook": "Metni düzeltirken ad ve sayılar kaybolabiliyor.",
-    "cta": "Kaydet, taslak düzeltirken lazım olur."
-  },
-  {
-    "tool": "Ink",
-    "hook": "Metnin yapay zekâ gibi mi?",
-    "pattern": "question",
-    "spoken_hook": "Yazdığın metin yapay zekâ gibi mi duruyor?",
-    "cta": "Yapay zekâyla rapor yazan arkadaşına gönder."
-  },
-  {
-    "tool": "Bond",
-    "hook": "Verdiğin söz unutuluyor",
-    "pattern": "risk",
-    "spoken_hook": "Toplantıda verdiğin söz sessizce unutulabiliyor.",
-    "cta": "Toplantıdan toplantıya koşan yöneticiye gönder."
-  },
-  {
     "tool": "Bond",
     "hook": "48 mail tek listede",
     "pattern": "number",
@@ -68,5 +33,40 @@
     "pattern": "result",
     "spoken_hook": "Galerideki fotoğrafı kaydırmadan cümleyle arayabilirsin.",
     "cta": "Yorumlara yaz: neyi arıyorsun?"
+  },
+  {
+    "tool": "Google",
+    "hook": "Ekran görüntüsü almana gerek yok",
+    "pattern": "contrast",
+    "spoken_hook": "Sormak için ekran görüntüsü almana gerek yok.",
+    "cta": "Yorumlara yaz: önce neyi sorardın?"
+  },
+  {
+    "tool": "Instinct",
+    "hook": "Yapay zekâ üyeliği iptal etti",
+    "pattern": "result",
+    "spoken_hook": "Yapay zekâ spor salonu üyeliğini iptal etti.",
+    "cta": "Üyelik iptal edemeyen arkadaşına gönder."
+  },
+  {
+    "tool": "AI-Xue",
+    "hook": "Üç zayıf model oylarsa yanılır",
+    "pattern": "curiosity",
+    "spoken_hook": "Üç zayıf model oylarsa daha çok yanılıyor.",
+    "cta": "Öğrenene gönder."
+  },
+  {
+    "tool": "AI-Xue",
+    "hook": "Lise matematiğiyle yapay zekâ",
+    "pattern": "result",
+    "spoken_hook": "Lise matematiğiyle yapay zekâyı anlayabilirsin.",
+    "cta": "Öğrenciye gönder."
+  },
+  {
+    "tool": "sleepytoken",
+    "hook": "Yapay zekâ hakkın boşa gidiyor",
+    "pattern": "pain",
+    "spoken_hook": "Kullanmadığın yapay zekâ hakkın boşa gidiyor.",
+    "cta": "Yazılımcıya gönder."
   }
 ]

@@ -2924,5 +2924,44 @@
     "duration_sec": 23.9,
     "words": 38,
     "status": "rejected: editor gave no verdict (success, is_error=True: You've hit your session limit · resets 11:30pm (Europe/Istanbul))"
+  },
+  {
+    "id": "2026-12-11_google",
+    "date": "2026-12-11",
+    "kind": "guide",
+    "tool": "Google",
+    "hook_pattern": "contrast",
+    "headline": "Ekran görüntüsü almana gerek yok",
+    "spoken_hook": "Sormak için ekran görüntüsü almana gerek yok.",
+    "cta": "Yorumlara yaz: önce neyi sorardın?",
+    "duration_sec": 22.9,
+    "words": 38,
+    "status": "produced"
+  },
+  {
+    "id": "2026-12-11_instinct",
+    "date": "2026-12-11",
+    "kind": "tool",
+    "tool": "Instinct",
+    "hook_pattern": "result",
+    "headline": "Yapay zekâ üyeliği iptal etti",
+    "spoken_hook": "Yapay zekâ spor salonu üyeliğini iptal etti.",
+    "cta": "Üyelik iptal edemeyen arkadaşına gönder.",
+    "duration_sec": 22.8,
+    "words": 42,
+    "status": "produced"
+  },
+  {
+    "id": "2026-12-11_sleepytoken",
+    "date": "2026-12-11",
+    "kind": "tool",
+    "tool": "sleepytoken",
+    "hook_pattern": "pain",
+    "headline": "Yapay zekâ hakkın boşa gidiyor",
+    "spoken_hook": "Kullanmadığın yapay zekâ hakkın boşa gidiyor.",
+    "cta": "Yazılımcıya gönder.",
+    "duration_sec": 12.6,
+    "words": 18,
+    "status": "produced"
   }
 ]

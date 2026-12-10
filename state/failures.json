@@ -5126,5 +5126,86 @@
    "claude_empty"
   ],
   "detail": "editor gave no verdict (success, is_error=True: You've hit your session limit · resets 11:30pm (Europe/Istanbul))"
+ },
+ {
+  "date": "2026-12-11",
+  "stage": "reel",
+  "kind": "guide",
+  "item": "Google",
+  "rendered": true,
+  "host": "support.google.com",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-12-11",
+  "stage": "news",
+  "kind": "guide_carousel",
+  "item": "Use screen actions to chat with the Gemini mobile app",
+  "rendered": true,
+  "host": "support.google.com",
+  "outcome": "failed",
+  "categories": [
+   "other"
+  ],
+  "detail": "Slayt 5: İki ayrı özellik karışıyor. Çiplerin 'uygun olduklarında' görünmesi ile Akıllı Ekran Bağlamı (Intelligent Screen Context) ve onun 'yalnızca İngilizce' sınırı kaynakta ayrı bölümler. Başlık çiplerden söylüyor, gövde 'yalnızca İngilizce' sınırını çiplere ait gibi gösteriyor. Okur yanlış anlar"
+ },
+ {
+  "date": "2026-12-11",
+  "stage": "news",
+  "kind": "guide_carousel",
+  "item": "Generate music with Gemini Apps",
+  "rendered": true,
+  "host": "support.google.com",
+  "outcome": "failed",
+  "categories": [
+   "price"
+  ],
+  "detail": "Kapak görseli yanlış: ekranda 'Generate and edit custom images with Nano Banana' yazan bir görsel üretimi ekranı var, müzik/Lyria ile ilgisi yok; kapak 'Gemini'de müzik' diyor.; Kapaktaki Kavar balonu 'Getirdim, bak şuna!' görselin müzikle ilgili gerçek bir ekran olduğunu ima ediyor, görsel bunu gös"
+ },
+ {
+  "date": "2026-12-11",
+  "stage": "news",
+  "kind": "news",
+  "item": "Anthropic's Claude Duet agent exits research preview and is now available with no waitlist in over 150 countries for Pro",
+  "rendered": true,
+  "host": "claude.com",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-12-11",
+  "stage": "news",
+  "kind": "news",
+  "item": "Get more done in Chrome with 3 updates to skills",
+  "rendered": true,
+  "host": "blog.google",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-12-11",
+  "stage": "reel",
+  "kind": "tool",
+  "item": "Instinct",
+  "rendered": true,
+  "host": "instinct.com",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-12-11",
+  "stage": "reel",
+  "kind": "tool",
+  "item": "sleepytoken",
+  "rendered": true,
+  "host": "github.com",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
  }
 ]
