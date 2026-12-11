@@ -988,5 +988,30 @@
   "url": "",
   "description": null,
   "date": "2026-12-11"
+ },
+ "nico": {
+  "url": "https://nico.app/",
+  "description": "Nico is your AI desktop buddy on Mac. Share your screen, talk about anything. She sees what you",
+  "date": "2026-12-12"
+ },
+ "vibekids": {
+  "url": "https://vibekids.io/",
+  "description": "Vibe Coding for kids. Your kids describe a dream game, a friendly AI helper builds it alongside, and your kids learn how real software works through play.",
+  "date": "2026-12-12"
+ },
+ "koyalttsbyplivo": {
+  "url": "https://www.plivo.com/text-to-speech/",
+  "description": "Koyal is Plivo",
+  "date": "2026-12-12"
+ },
+ "lumocode": {
+  "url": "https://proton.me/lumo/code",
+  "description": "Lumo Code works on your project in your terminal. Write code, run tests, and review changes with an open-source coding agent built for privacy.",
+  "date": "2026-12-12"
+ },
+ "exa31": {
+  "url": "https://exa.ai/",
+  "description": "Search API for AI agents that need real-time web data, deep research, and structured content from one endpoint. Try our API for free.",
+  "date": "2026-12-12"
  }
 }

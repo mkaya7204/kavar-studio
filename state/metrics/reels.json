@@ -2963,5 +2963,70 @@
     "duration_sec": 12.6,
     "words": 18,
     "status": "produced"
+  },
+  {
+    "id": "2026-12-12_meta",
+    "date": "2026-12-12",
+    "kind": "guide",
+    "tool": "Meta",
+    "hook_pattern": "question",
+    "headline": "Bu mesaj dolandırıcı mı?",
+    "spoken_hook": "Tanımadığın numaradan gelen mesaj dolandırıcı mı?",
+    "cta": "Kaydet, lazım olur.",
+    "duration_sec": 24.4,
+    "words": 38,
+    "status": "rejected: Yapay zekâ yok: kaynak makale Scam Alert'ün yapay zekâ, model ya da asistan olduğunu hiçbir yerde söylemiyor. Bu bir WhatsApp güvenlik ayarı. Rehber Reel'i yalnızca bilinen ürünlerin yapay zekâ özelliklerini kabul ediyor, bu yüzden konu sayfanın alanına girmiyor.; Kaynak haberin merkezinde SEBI ile Hindistan'daki yatırım dolandırıcılığı iş birliği var. Reel, özelliğin kimlerin kullanabileceğini anlatmıyor. Kaynak ülke sınırı vermiyor, ama haber Hindistan odaklı. Reel ise bunu tüm kullanıcılara dönük bir ipucu gibi sunuyor.; Yazar bu konuyu senaryodan önce elemeliydi: yapay zekâsı olmayan bir araç. Yeniden yazmak konuyu kurtarmaz."
+  },
+  {
+    "id": "2026-12-12_chatgpt",
+    "date": "2026-12-12",
+    "kind": "guide",
+    "tool": "ChatGPT",
+    "hook_pattern": "contrast",
+    "headline": "Eklenti için örnek istemler var",
+    "spoken_hook": "Eklenti için örnek istemler var.",
+    "cta": "Kaydet, eklenti kullanırken lazım olur.",
+    "duration_sec": 23.2,
+    "words": 34,
+    "status": "produced"
+  },
+  {
+    "id": "2026-12-12_nico",
+    "date": "2026-12-12",
+    "kind": "tool",
+    "tool": "Nico",
+    "hook_pattern": "question",
+    "headline": "Ekranını görse ne sorarsın?",
+    "spoken_hook": "Yapay zekâ ekranını görse ona ne sorardın?",
+    "cta": "Yorumlara yaz: ona hangi işi gösterirdin?",
+    "duration_sec": 23.7,
+    "words": 41,
+    "status": "produced"
+  },
+  {
+    "id": "2026-12-12_koyal-tts-by-plivo",
+    "date": "2026-12-12",
+    "kind": "tool",
+    "tool": "Koyal",
+    "hook_pattern": "result",
+    "headline": "İlaç adını bile okuyor",
+    "spoken_hook": "Yapay ses ilaç adını bile okuyor.",
+    "cta": "Geliştiriciye gönder.",
+    "duration_sec": 9.7,
+    "words": 17,
+    "status": "rejected: Ürün çekimi (4.8–8.7 sn) hook'u ve kartı kanıtlamıyor. Ekranda 'Northside Clinic, randevu 9:30' kartı var, ilaç adı kartı yok. Kapak 'ilaç adı' diyor, sonraki çekim başka bir örneği gösteriyor. Aynı ilaç adı kartı (Drug name / Hailey / hydrochlorothiazide) kullanılmalı ya da hook randevu/onay cümlesine göre değişmeli.; Çekimde Australian/Indian ses seçici başlığı yarım kesik görünüyor ve ilaç satırı yok. Okunaksız kırpılmış bir sayfa parçası, kanıt sayılmaz.; Kaynak yalnızca İngilizce sesleri (Amerikan, İngiliz, Avustralya, Hint İngilizcesi) gösteriyor. Hook ve sesli anlatım 'Yapay ses ilaç adını bile okuyor' diyor ama bunun İngilizce örnekle olduğunu söylemiyor. Kaynağın sınırı hook'a girmeli, örneğin 'İngilizce'."
+  },
+  {
+    "id": "2026-12-12_exa-3-1",
+    "date": "2026-12-12",
+    "kind": "tool",
+    "tool": "Exa 3.1",
+    "hook_pattern": "pain",
+    "headline": "Ajanın güncel veriyi bulamıyor",
+    "spoken_hook": "Ajanın güncel veriyi hâlâ bulamıyor mu?",
+    "cta": "Yazılımcıya gönder.",
+    "duration_sec": 11.6,
+    "words": 18,
+    "status": "produced"
   }
 ]

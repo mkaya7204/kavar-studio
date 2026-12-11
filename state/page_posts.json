@@ -711,5 +711,10 @@
   "title": "A note from the team: Black Forest Labs acquires mimic robotics",
   "date": "2026-12-10T08:00:00+00:00",
   "summary": "Black Forest Labs has acquired mimic robotics, the Zurich-based full-stack robot learning company, and we couldn't be happier to welcome an exceptional team as we extend our work into the physical world."
+ },
+ "https://www.anthropic.com/news/risk-report-updates": {
+  "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+  "date": "2026-12-10T00:00:00+00:00",
+  "summary": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development."
  }
 }

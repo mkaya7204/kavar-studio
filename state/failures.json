@@ -5207,5 +5207,100 @@
   "outcome": "approved",
   "categories": [],
   "detail": ""
+ },
+ {
+  "date": "2026-12-12",
+  "stage": "reel",
+  "kind": "guide",
+  "item": "Meta",
+  "rendered": true,
+  "host": "about.fb.com",
+  "outcome": "failed",
+  "categories": [
+   "other"
+  ],
+  "detail": "Yapay zekâ yok: kaynak makale Scam Alert'ün yapay zekâ, model ya da asistan olduğunu hiçbir yerde söylemiyor. Bu bir WhatsApp güvenlik ayarı. Rehber Reel'i yalnızca bilinen ürünlerin yapay zekâ özelliklerini kabul ediyor, bu yüzden konu sayfanın alanına girmiyor.; Kaynak haberin merkezinde SEBI ile "
+ },
+ {
+  "date": "2026-12-12",
+  "stage": "reel",
+  "kind": "guide",
+  "item": "ChatGPT",
+  "rendered": true,
+  "host": "help.openai.com",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-12-12",
+  "stage": "news",
+  "kind": "guide_carousel",
+  "item": "Plugin use cases and prompts Use these example prompts for writing, coding, and analysis.",
+  "rendered": false,
+  "host": "help.openai.com",
+  "outcome": "failed",
+  "categories": [
+   "source_refused"
+  ],
+  "detail": "CaptureError: article has no cover image or too little text"
+ },
+ {
+  "date": "2026-12-12",
+  "stage": "news",
+  "kind": "guide_carousel",
+  "item": "Where do I start when adding content in Gamma?",
+  "rendered": true,
+  "host": "help.gamma.app",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-12-12",
+  "stage": "news",
+  "kind": "news",
+  "item": "Hand off more to-dos with new connected apps in Gemini.",
+  "rendered": true,
+  "host": "blog.google",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-12-12",
+  "stage": "reel",
+  "kind": "tool",
+  "item": "Nico",
+  "rendered": true,
+  "host": "nico.app",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-12-12",
+  "stage": "reel",
+  "kind": "tool",
+  "item": "Koyal",
+  "rendered": true,
+  "host": "plivo.com",
+  "outcome": "failed",
+  "categories": [
+   "no_proof",
+   "cut_text"
+  ],
+  "detail": "Ürün çekimi (4.8–8.7 sn) hook'u ve kartı kanıtlamıyor. Ekranda 'Northside Clinic, randevu 9:30' kartı var, ilaç adı kartı yok. Kapak 'ilaç adı' diyor, sonraki çekim başka bir örneği gösteriyor. Aynı ilaç adı kartı (Drug name / Hailey / hydrochlorothiazide) kullanılmalı ya da hook randevu/onay cümles"
+ },
+ {
+  "date": "2026-12-12",
+  "stage": "reel",
+  "kind": "tool",
+  "item": "Exa 3.1",
+  "rendered": true,
+  "host": "exa.ai",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
  }
 ]

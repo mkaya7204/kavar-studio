@@ -1,9 +1,4 @@
 [
- "https://openai.com/index/teaching-students-to-think-and-learn-through-questions",
- "https://blogs.nvidia.com/blog/local-ai-rtx-spark-launch-event-invite/",
- "https://www.microsoft.com/en-us/research/blog/proof-based-general-purpose-computing-with-magnetar/",
- "https://blog.google/innovation-and-ai/products/gemini-app/gemini-4-argon-availability/",
- "https://about.fb.com/news/2026/10/introducing-your-algorithm-facebook/",
  "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/",
  "https://news.samsung.com/global/samsung-electronics-expands-ssd-brand-campaign-across-global-landmarks",
  "https://huggingface.co/blog/flux-3",
@@ -298,5 +293,10 @@
  "https://support.google.com/gemini/answer/16901237?hl=en",
  "https://www.techmeme.com/261210/p42#a261210p42",
  "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
- "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/"
+ "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
+ "https://help.openai.com/en/articles/12084614-plugin-use-cases-and-prompts",
+ "https://help.openai.com/en/articles/12084614-plugin-use-cases-and-prompts",
+ "https://help.gamma.app/en/articles/11016385-where-do-i-start-when-adding-content-in-gamma",
+ "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/",
+ "https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/"
 ]

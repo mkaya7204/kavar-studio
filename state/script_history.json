@@ -1,72 +1,72 @@
 [
   {
-    "tool": "Bond",
-    "hook": "48 mail tek listede",
-    "pattern": "number",
-    "spoken_hook": "Kırk sekiz yeni mail tek kısa özete dönüşüyor.",
-    "cta": "Yorumlara yaz: sabah ilk neye bakıyorsun?"
-  },
-  {
-    "tool": "MRNote",
-    "hook": "Office'e açık kaynak rakip",
-    "pattern": "contrast",
-    "spoken_hook": "Office'e en yakın düzenleyici açık kaynak çıktı.",
-    "cta": "Yorumlara yaz: önce hangi dosyayı açardın?"
-  },
-  {
-    "tool": "Muse",
-    "hook": "Mail atmadan önce soruyor",
-    "pattern": "curiosity",
-    "spoken_hook": "Yapay zekâ mail atmadan önce soruyor.",
-    "cta": "Kaydet, işine yarar."
-  },
-  {
-    "tool": "ElevenLabs",
-    "hook": "Videoyu her dile ayrı yapma",
+    "tool": "MicMask",
+    "hook": "Sesini herkes tanıyor",
     "pattern": "pain",
-    "spoken_hook": "Videoyu her dil için baştan mı yapıyorsun?",
-    "cta": "Kaydet, video projesinde lazım olur."
+    "spoken_hook": "Oyunda herkes sesini tanıyor, değil mi?",
+    "cta": "Yayıncıya gönder."
   },
   {
-    "tool": "Google Photos Help",
-    "hook": "Fotoğrafı cümleyle ara",
+    "tool": "walzer",
+    "hook": "Şarkıyı kodla yazıyorsun",
     "pattern": "result",
-    "spoken_hook": "Galerideki fotoğrafı kaydırmadan cümleyle arayabilirsin.",
-    "cta": "Yorumlara yaz: neyi arıyorsun?"
+    "spoken_hook": "Şarkıyı birkaç satır kodla yazabilirsin.",
+    "cta": "Yazılımcıya gönder."
   },
   {
-    "tool": "Google",
-    "hook": "Ekran görüntüsü almana gerek yok",
+    "tool": "walzer",
+    "hook": "Kod satırları şarkıya dönüşüyor",
+    "pattern": "result",
+    "spoken_hook": "Birkaç satır kod ekranda çalan şarkıya dönüşüyor.",
+    "cta": "Müzikçiye gönder."
+  },
+  {
+    "tool": "Stroq",
+    "hook": "Ajanın anahtarlarını görüyor",
+    "pattern": "risk",
+    "spoken_hook": "Kodlama ajanın anahtarlarına bakmış olabilir.",
+    "cta": "Yazılımcıya gönder."
+  },
+  {
+    "tool": "Stroq",
+    "hook": "Ajan çalıştı, sen görmedin",
     "pattern": "contrast",
-    "spoken_hook": "Sormak için ekran görüntüsü almana gerek yok.",
-    "cta": "Yorumlara yaz: önce neyi sorardın?"
+    "spoken_hook": "Ajan çalışıyor ama ne yaptığını görmüyorsun.",
+    "cta": "Yazılımcıya gönder."
   },
   {
-    "tool": "Instinct",
-    "hook": "Yapay zekâ üyeliği iptal etti",
+    "tool": "Koyal TTS by Plivo",
+    "hook": "Bu sesi yapay zekâ mı okuyor?",
+    "pattern": "question",
+    "spoken_hook": "Bu sesi gerçekten yapay zekâ mı okuyor?",
+    "cta": "Eczacıya gönder."
+  },
+  {
+    "tool": "Koyal TTS by Plivo",
+    "hook": "İlaç adını bile okuyor",
     "pattern": "result",
-    "spoken_hook": "Yapay zekâ spor salonu üyeliğini iptal etti.",
-    "cta": "Üyelik iptal edemeyen arkadaşına gönder."
+    "spoken_hook": "Yapay ses ilaç adını bile okuyor.",
+    "cta": "Geliştiriciye gönder."
   },
   {
-    "tool": "AI-Xue",
-    "hook": "Üç zayıf model oylarsa yanılır",
+    "tool": "Lumo Code",
+    "hook": "Hata raporunu önce o okuyor",
     "pattern": "curiosity",
-    "spoken_hook": "Üç zayıf model oylarsa daha çok yanılıyor.",
-    "cta": "Öğrenene gönder."
+    "spoken_hook": "Hata raporunu önce bir ajan okuyor.",
+    "cta": "Kaydet, lazım olur."
   },
   {
-    "tool": "AI-Xue",
-    "hook": "Lise matematiğiyle yapay zekâ",
-    "pattern": "result",
-    "spoken_hook": "Lise matematiğiyle yapay zekâyı anlayabilirsin.",
-    "cta": "Öğrenciye gönder."
+    "tool": "Lumo Code",
+    "hook": "Kodunu kime gösteriyorsun?",
+    "pattern": "question",
+    "spoken_hook": "Kodunu yapay zekâya gösterirken kime güveniyorsun?",
+    "cta": "Kodlayan arkadaşına gönder."
   },
   {
-    "tool": "sleepytoken",
-    "hook": "Yapay zekâ hakkın boşa gidiyor",
+    "tool": "Exa 3.1",
+    "hook": "Ajanın güncel veriyi bulamıyor",
     "pattern": "pain",
-    "spoken_hook": "Kullanmadığın yapay zekâ hakkın boşa gidiyor.",
+    "spoken_hook": "Ajanın güncel veriyi hâlâ bulamıyor mu?",
     "cta": "Yazılımcıya gönder."
   }
 ]
