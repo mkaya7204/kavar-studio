@@ -3028,5 +3028,44 @@
     "duration_sec": 11.6,
     "words": 18,
     "status": "produced"
+  },
+  {
+    "id": "2026-12-13_elevenlabs",
+    "date": "2026-12-13",
+    "kind": "guide",
+    "tool": "ElevenLabs",
+    "hook_pattern": "pain",
+    "headline": "Toplantıdaki karar kayboluyor",
+    "spoken_hook": "Toplantıda alınan kararlar çoğu zaman kayboluyor.",
+    "cta": "Yorumlara yaz: hangi toplantıda lazım olurdu?",
+    "duration_sec": 25.5,
+    "words": 38,
+    "status": "produced"
+  },
+  {
+    "id": "2026-12-13_tabifai",
+    "date": "2026-12-13",
+    "kind": "tool",
+    "tool": "Tabifai",
+    "hook_pattern": "contrast",
+    "headline": "Veri için kod şart değil",
+    "spoken_hook": "Veri toplamak için kod yazman şart değil.",
+    "cta": "Kaydet, veri işinde lazım olur.",
+    "duration_sec": 24.0,
+    "words": 41,
+    "status": "produced"
+  },
+  {
+    "id": "2026-12-13_weaver",
+    "date": "2026-12-13",
+    "kind": "tool",
+    "tool": "Weaver",
+    "hook_pattern": "risk",
+    "headline": "Cevap taslağı hazır geliyor",
+    "spoken_hook": "Mail cevaplarını artık sıfırdan yazmıyorsun.",
+    "cta": "Kaydet, işine yarar.",
+    "duration_sec": 10.7,
+    "words": 17,
+    "status": "produced"
   }
 ]

@@ -1,26 +1,5 @@
 [
   {
-    "tool": "MicMask",
-    "hook": "Sesini herkes tanıyor",
-    "pattern": "pain",
-    "spoken_hook": "Oyunda herkes sesini tanıyor, değil mi?",
-    "cta": "Yayıncıya gönder."
-  },
-  {
-    "tool": "walzer",
-    "hook": "Şarkıyı kodla yazıyorsun",
-    "pattern": "result",
-    "spoken_hook": "Şarkıyı birkaç satır kodla yazabilirsin.",
-    "cta": "Yazılımcıya gönder."
-  },
-  {
-    "tool": "walzer",
-    "hook": "Kod satırları şarkıya dönüşüyor",
-    "pattern": "result",
-    "spoken_hook": "Birkaç satır kod ekranda çalan şarkıya dönüşüyor.",
-    "cta": "Müzikçiye gönder."
-  },
-  {
     "tool": "Stroq",
     "hook": "Ajanın anahtarlarını görüyor",
     "pattern": "risk",
@@ -68,5 +47,26 @@
     "pattern": "pain",
     "spoken_hook": "Ajanın güncel veriyi hâlâ bulamıyor mu?",
     "cta": "Yazılımcıya gönder."
+  },
+  {
+    "tool": "ElevenLabs",
+    "hook": "Toplantıdaki karar kayboluyor",
+    "pattern": "pain",
+    "spoken_hook": "Toplantıda alınan kararlar çoğu zaman kayboluyor.",
+    "cta": "Yorumlara yaz: hangi toplantıda lazım olurdu?"
+  },
+  {
+    "tool": "Tabifai",
+    "hook": "Veri için kod şart değil",
+    "pattern": "contrast",
+    "spoken_hook": "Veri toplamak için kod yazman şart değil.",
+    "cta": "Kaydet, veri işinde lazım olur."
+  },
+  {
+    "tool": "Weaver",
+    "hook": "Cevap taslağı hazır geliyor",
+    "pattern": "risk",
+    "spoken_hook": "Mail cevaplarını artık sıfırdan yazmıyorsun.",
+    "cta": "Kaydet, işine yarar."
   }
 ]
