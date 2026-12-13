@@ -1,59 +1,4 @@
 {
- "templifyai": {
-  "url": "",
-  "description": null,
-  "date": "2026-11-14"
- },
- "burnstate": {
-  "url": "",
-  "description": null,
-  "date": "2026-11-14"
- },
- "trainnmcp": {
-  "url": "",
-  "description": null,
-  "date": "2026-11-14"
- },
- "whoophumans": {
-  "url": "",
-  "description": null,
-  "date": "2026-11-14"
- },
- "kairos": {
-  "url": "",
-  "description": null,
-  "date": "2026-11-14"
- },
- "filamentbygalaxy": {
-  "url": "",
-  "description": null,
-  "date": "2026-11-14"
- },
- "qorqbot": {
-  "url": "",
-  "description": null,
-  "date": "2026-11-14"
- },
- "avenappagent": {
-  "url": "",
-  "description": null,
-  "date": "2026-11-14"
- },
- "replicate": {
-  "url": "",
-  "description": null,
-  "date": "2026-11-14"
- },
- "pocketstudioforsupabase": {
-  "url": "",
-  "description": null,
-  "date": "2026-11-14"
- },
- "gatrends": {
-  "url": "https://gatrends.com/",
-  "description": "Tell GAtrends which keywords matter to you. It spots unusual spikes across news, search and communities, pings you in Telegram, and lets you ask Claude or ChatGPT what is rising and why. An AI-friendly platform that connects in minutes.",
-  "date": "2026-11-14"
- },
  "mapgo": {
   "url": "https://mapgo.app/",
   "description": "MapGo, MAP & GO!, is the map go app. Map your day: tasks and events have a place, weather sits on the pin, and AI is one tap away.",
@@ -948,5 +893,15 @@
   "url": "https://weaver.app/",
   "description": "Weaver is an AI assistant for your email and calendar. It brings related emails together, helps you keep track of what needs your attention, and drafts replies for you to review and approve.",
   "date": "2026-12-13"
+ },
+ "softsync": {
+  "url": "",
+  "description": null,
+  "date": "2026-12-14"
+ },
+ "aucert": {
+  "url": "https://www.aucert.ai/",
+  "description": "Aucert explores your mobile app, learns your standards, and returns evidence-backed verdicts before release.",
+  "date": "2026-12-14"
  }
 }

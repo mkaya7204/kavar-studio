@@ -3067,5 +3067,44 @@
     "duration_sec": 10.7,
     "words": 17,
     "status": "produced"
+  },
+  {
+    "id": "2026-12-14_openai",
+    "date": "2026-12-14",
+    "kind": "guide",
+    "tool": "OpenAI",
+    "hook_pattern": "contrast",
+    "headline": "ChatGPT sana bildirim gönderir",
+    "spoken_hook": "ChatGPT görevlerin için sana bildirim gönderebilir.",
+    "cta": "Yorumlara yaz: hangi görevi ChatGPT'ye bırakırdın?",
+    "duration_sec": 23.6,
+    "words": 40,
+    "status": "produced"
+  },
+  {
+    "id": "2026-12-14_ai-era",
+    "date": "2026-12-14",
+    "kind": "tool",
+    "tool": "AI Era",
+    "hook_pattern": "curiosity",
+    "headline": "Satranç makinesinde insan vardı",
+    "spoken_hook": "Napolyon'u yenen satranç makinesinin içinde bir insan vardı.",
+    "cta": "Yorumlara yaz: hangisini bilmiyordun?",
+    "duration_sec": 25.0,
+    "words": 41,
+    "status": "produced"
+  },
+  {
+    "id": "2026-12-14_aucert",
+    "date": "2026-12-14",
+    "kind": "tool",
+    "tool": "Aucert",
+    "hook_pattern": "contrast",
+    "headline": "Test senaryosu yazmak şart değil",
+    "spoken_hook": "Mobil test için senaryo yazman gerekmiyor.",
+    "cta": "Mobil ekibe gönder.",
+    "duration_sec": 10.0,
+    "words": 17,
+    "status": "produced"
   }
 ]

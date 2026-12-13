@@ -1,26 +1,5 @@
 [
   {
-    "tool": "Stroq",
-    "hook": "Ajanın anahtarlarını görüyor",
-    "pattern": "risk",
-    "spoken_hook": "Kodlama ajanın anahtarlarına bakmış olabilir.",
-    "cta": "Yazılımcıya gönder."
-  },
-  {
-    "tool": "Stroq",
-    "hook": "Ajan çalıştı, sen görmedin",
-    "pattern": "contrast",
-    "spoken_hook": "Ajan çalışıyor ama ne yaptığını görmüyorsun.",
-    "cta": "Yazılımcıya gönder."
-  },
-  {
-    "tool": "Koyal TTS by Plivo",
-    "hook": "Bu sesi yapay zekâ mı okuyor?",
-    "pattern": "question",
-    "spoken_hook": "Bu sesi gerçekten yapay zekâ mı okuyor?",
-    "cta": "Eczacıya gönder."
-  },
-  {
     "tool": "Koyal TTS by Plivo",
     "hook": "İlaç adını bile okuyor",
     "pattern": "result",
@@ -68,5 +47,26 @@
     "pattern": "risk",
     "spoken_hook": "Mail cevaplarını artık sıfırdan yazmıyorsun.",
     "cta": "Kaydet, işine yarar."
+  },
+  {
+    "tool": "OpenAI",
+    "hook": "ChatGPT sadece cevap vermez",
+    "pattern": "contrast",
+    "spoken_hook": "ChatGPT sadece cevap vermiyor, sana haber de verebilir.",
+    "cta": "Yorumlara yaz: hangi görevi ChatGPT'ye bırakırdın?"
+  },
+  {
+    "tool": "AI Era",
+    "hook": "Satranç makinesinde insan vardı",
+    "pattern": "curiosity",
+    "spoken_hook": "Napolyon'u yenen satranç makinesinin içinde bir insan vardı.",
+    "cta": "Yorumlara yaz: hangisini bilmiyordun?"
+  },
+  {
+    "tool": "Aucert",
+    "hook": "Test senaryosu yazmak şart değil",
+    "pattern": "contrast",
+    "spoken_hook": "Mobil testi için senaryo yazman gerekmiyor.",
+    "cta": "Mobil ekibe gönder."
   }
 ]
