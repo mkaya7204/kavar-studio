@@ -1,54 +1,5 @@
 [
   {
-    "tool": "Koyal TTS by Plivo",
-    "hook": "İlaç adını bile okuyor",
-    "pattern": "result",
-    "spoken_hook": "Yapay ses ilaç adını bile okuyor.",
-    "cta": "Geliştiriciye gönder."
-  },
-  {
-    "tool": "Lumo Code",
-    "hook": "Hata raporunu önce o okuyor",
-    "pattern": "curiosity",
-    "spoken_hook": "Hata raporunu önce bir ajan okuyor.",
-    "cta": "Kaydet, lazım olur."
-  },
-  {
-    "tool": "Lumo Code",
-    "hook": "Kodunu kime gösteriyorsun?",
-    "pattern": "question",
-    "spoken_hook": "Kodunu yapay zekâya gösterirken kime güveniyorsun?",
-    "cta": "Kodlayan arkadaşına gönder."
-  },
-  {
-    "tool": "Exa 3.1",
-    "hook": "Ajanın güncel veriyi bulamıyor",
-    "pattern": "pain",
-    "spoken_hook": "Ajanın güncel veriyi hâlâ bulamıyor mu?",
-    "cta": "Yazılımcıya gönder."
-  },
-  {
-    "tool": "ElevenLabs",
-    "hook": "Toplantıdaki karar kayboluyor",
-    "pattern": "pain",
-    "spoken_hook": "Toplantıda alınan kararlar çoğu zaman kayboluyor.",
-    "cta": "Yorumlara yaz: hangi toplantıda lazım olurdu?"
-  },
-  {
-    "tool": "Tabifai",
-    "hook": "Veri için kod şart değil",
-    "pattern": "contrast",
-    "spoken_hook": "Veri toplamak için kod yazman şart değil.",
-    "cta": "Kaydet, veri işinde lazım olur."
-  },
-  {
-    "tool": "Weaver",
-    "hook": "Cevap taslağı hazır geliyor",
-    "pattern": "risk",
-    "spoken_hook": "Mail cevaplarını artık sıfırdan yazmıyorsun.",
-    "cta": "Kaydet, işine yarar."
-  },
-  {
     "tool": "OpenAI",
     "hook": "ChatGPT sadece cevap vermez",
     "pattern": "contrast",
@@ -68,5 +19,54 @@
     "pattern": "contrast",
     "spoken_hook": "Mobil testi için senaryo yazman gerekmiyor.",
     "cta": "Mobil ekibe gönder."
+  },
+  {
+    "tool": "Apple",
+    "hook": "Toplantı saati hep karışıyor",
+    "pattern": "pain",
+    "spoken_hook": "Toplantı saatleri yine mi birbirine girdi?",
+    "cta": "Kaydet, ayarlarken lazım olur."
+  },
+  {
+    "tool": "Lumier",
+    "hook": "Reklam videosu sohbetten çıkıyor",
+    "pattern": "curiosity",
+    "spoken_hook": "Reklam videolarını artık sohbetle üretenler var.",
+    "cta": "Yorumlara yaz: hangi videoyu yaptırırdın?"
+  },
+  {
+    "tool": "Lumier",
+    "hook": "Montaj ekranında üç imleç var",
+    "pattern": "curiosity",
+    "spoken_hook": "Bu montaj ekranında aynı projede üç isim görünüyor.",
+    "cta": "Kaydet, ekiple video yaparken lazım olur."
+  },
+  {
+    "tool": "Skydive",
+    "hook": "ChatGPT Mac'ini kullanıyor",
+    "pattern": "news",
+    "spoken_hook": "OpenAI'ın ChatGPT'si artık Mac'ini kullanabiliyor.",
+    "cta": "Mac'te çalışan tasarımcıya gönder."
+  },
+  {
+    "tool": "Doc2Doodle",
+    "hook": "PDF'ten anlatım videosu çıkıyor",
+    "pattern": "result",
+    "spoken_hook": "PDF'ini dakikalar içinde anlatım videosuna çevirebilirsin.",
+    "cta": "Sunum hazırlayana gönder."
+  },
+  {
+    "tool": "Doc2Doodle",
+    "hook": "Grafik için animatör şart değil",
+    "pattern": "contrast",
+    "spoken_hook": "Animasyonlu grafik için animatör şart değil.",
+    "cta": "Sunum hazırlayana gönder."
+  },
+  {
+    "tool": "Voyager",
+    "hook": "Node bağlamadan video yapıyorsun",
+    "pattern": "pain",
+    "spoken_hook": "Video için node bağlamak zorunda değilsin.",
+    "cta": "Montajcıya gönder."
   }
 ]

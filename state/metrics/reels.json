@@ -3106,5 +3106,44 @@
     "duration_sec": 10.0,
     "words": 17,
     "status": "produced"
+  },
+  {
+    "id": "2026-12-15_apple",
+    "date": "2026-12-15",
+    "kind": "guide",
+    "tool": "Apple",
+    "hook_pattern": "pain",
+    "headline": "Toplantı saati hep karışıyor",
+    "spoken_hook": "Toplantı saatleri yine mi birbirine girdi?",
+    "cta": "Kaydet, ayarlarken lazım olur.",
+    "duration_sec": 21.3,
+    "words": 37,
+    "status": "produced"
+  },
+  {
+    "id": "2026-12-15_skydive",
+    "date": "2026-12-15",
+    "kind": "tool",
+    "tool": "Skydive",
+    "hook_pattern": "news",
+    "headline": "ChatGPT Mac'ini kullanıyor",
+    "spoken_hook": "OpenAI'ın ChatGPT'si artık Mac'ini kullanabiliyor.",
+    "cta": "Mac'te çalışan tasarımcıya gönder.",
+    "duration_sec": 25.5,
+    "words": 38,
+    "status": "produced"
+  },
+  {
+    "id": "2026-12-15_voyager",
+    "date": "2026-12-15",
+    "kind": "tool",
+    "tool": "Voyager",
+    "hook_pattern": "pain",
+    "headline": "Sohbetle anlat, node bağlama",
+    "spoken_hook": "Video için node bağlamak zorunda değilsin.",
+    "cta": "Montajcıya gönder.",
+    "duration_sec": 11.2,
+    "words": 18,
+    "status": "produced"
   }
 ]

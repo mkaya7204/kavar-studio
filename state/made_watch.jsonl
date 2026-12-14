@@ -58,3 +58,9 @@
 {"at": "2026-12-14T01:21:25", "event": "start", "kind": "tool_reel", "topic": "Aucert", "url": "https://www.aucert.ai/", "why": "no clean product screen (1 product images, page crops refused)"}
 {"at": "2026-12-14T01:22:34", "event": "drawn", "kind": "tool_reel", "topic": "Aucert", "wanted": 2, "made": 2, "routes": "cloudflare OK 7s; cloudflare OK 6s; cloudflare OK 6s"}
 {"at": "2026-12-14T01:25:01", "event": "verdict", "kind": "tool_reel", "topic": "Aucert", "folder": "2026-12-14_aucert", "verdict": "publish", "problems": []}
+{"at": "2026-12-15T01:07:12", "event": "start", "kind": "tool_reel", "topic": "Skydive", "url": "https://openai.com/index/meet-skydive/", "why": "no clean product screen (0 product images, page crops refused)"}
+{"at": "2026-12-15T01:09:03", "event": "drawn", "kind": "tool_reel", "topic": "Skydive", "wanted": 3, "made": 3, "routes": "cloudflare OK 7s; cloudflare OK 6s; cloudflare OK 8s; cloudflare OK 7s"}
+{"at": "2026-12-15T01:11:33", "event": "verdict", "kind": "tool_reel", "topic": "Skydive", "folder": "2026-12-15_skydive", "verdict": "publish", "problems": ["Küçük not: sesli metinde kullanılabilirlik cümlesi kısa ve kesik ('Pro'da ... hariç'), Business Premium'un küresel erişimi yalnızca altyazıda/açıklamada var; reddedilecek bir sorun değil."]}
+{"at": "2026-12-15T01:17:24", "event": "start", "kind": "tool_reel", "topic": "Voyager", "url": "https://voyager.so/", "why": "no clean product screen (2 product images, page crops refused)"}
+{"at": "2026-12-15T01:18:44", "event": "drawn", "kind": "tool_reel", "topic": "Voyager", "wanted": 2, "made": 2, "routes": "cloudflare OK 7s; cloudflare OK 12s; cloudflare OK 6s"}
+{"at": "2026-12-15T01:22:02", "event": "verdict", "kind": "tool_reel", "topic": "Voyager", "folder": "2026-12-15_voyager", "verdict": "publish", "problems": []}

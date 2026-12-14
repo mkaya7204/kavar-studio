@@ -1,29 +1,5 @@
 [
  {
-  "date": "2026-10-15",
-  "stage": "reel",
-  "kind": "tool",
-  "item": "Pancake",
-  "rendered": true,
-  "host": "",
-  "outcome": "failed",
-  "categories": [
-   "facts"
-  ],
-  "detail": "rejected: 10.5. saniye karesinde \"TEK YERDEN\" yazı hapı ekran görüntüsünün metninin (\"From your website, Pancake learns who…\") üstüne biniyor ve metni kesiyor. Bu, üst üste binme/kesilme MUST ihlali.; 5. saniyede \"AJANINA PAZARA\" altyazısı kartın hemen altında duruyor ve alt %35 sınırına çok yakın. "
- },
- {
-  "date": "2026-10-15",
-  "stage": "reel",
-  "kind": "tool",
-  "item": "Retriever AI",
-  "rendered": true,
-  "host": "",
-  "outcome": "approved",
-  "categories": [],
-  "detail": ""
- },
- {
   "date": "2026-10-16",
   "stage": "reel",
   "kind": "tool",
@@ -5293,6 +5269,61 @@
   "item": "Aucert",
   "rendered": true,
   "host": "aucert.ai",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-12-15",
+  "stage": "reel",
+  "kind": "guide",
+  "item": "Apple",
+  "rendered": true,
+  "host": "apple.com",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-12-15",
+  "stage": "news",
+  "kind": "guide_carousel",
+  "item": "Apple expands Siri AI to be even more helpful with 27.3 software updates",
+  "rendered": true,
+  "host": "apple.com",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-12-15",
+  "stage": "news",
+  "kind": "news",
+  "item": "iOS 27.3 yayınlandı: Türkçe Siri AI sonunda geldi",
+  "rendered": true,
+  "host": "support.apple.com",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-12-15",
+  "stage": "reel",
+  "kind": "tool",
+  "item": "Skydive",
+  "rendered": true,
+  "host": "openai.com",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-12-15",
+  "stage": "reel",
+  "kind": "tool",
+  "item": "Voyager",
+  "rendered": true,
+  "host": "voyager.so",
   "outcome": "approved",
   "categories": [],
   "detail": ""

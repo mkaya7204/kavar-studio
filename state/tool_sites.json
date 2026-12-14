@@ -1,74 +1,4 @@
 {
- "mapgo": {
-  "url": "https://mapgo.app/",
-  "description": "MapGo, MAP & GO!, is the map go app. Map your day: tasks and events have a place, weather sits on the pin, and AI is one tap away.",
-  "date": "2026-11-15"
- },
- "kokonutui": {
-  "url": "https://kokonutui.com/",
-  "description": "Kokonut UI is a free, open-source library of React components for AI apps, built with Tailwind CSS, Motion and shadcn/ui. Install any of them with one command or one prompt.",
-  "date": "2026-11-15"
- },
- "dexsemantics": {
-  "url": "https://trydex.ai/",
-  "description": "Let your agent build your analytics. The agent-native analytics engine for Claude Code and any agent: explore your data, build dbt models and semantic layers, and keep them in sync as schemas change.",
-  "date": "2026-11-15"
- },
- "vbnotes": {
-  "url": "https://vbnotes.com/",
-  "description": "Markdown notes kept as plain files in a folder you choose, with search that understands what you mean. Free, no account.",
-  "date": "2026-11-15"
- },
- "valutorio": {
-  "url": "https://valutorio.com/",
-  "description": "Valutorio is a native knowledge base for Mac and iPhone. Markdown notes at native speed, free to download, readable by every AI you use. On the App Store.",
-  "date": "2026-11-15"
- },
- "uberparking": {
-  "url": "",
-  "description": null,
-  "date": "2026-11-15"
- },
- "thunder": {
-  "url": "",
-  "description": null,
-  "date": "2026-11-15"
- },
- "tacie": {
-  "url": "https://tacie.app/",
-  "description": "Tacie는 회의 중에 연결한 팀 자료에서 답과 근거를 찾고, 회의가 끝나면 결정과 할 일을 정리하는 맥용 회의 어시스턴트예요.",
-  "date": "2026-11-15"
- },
- "restorationscope": {
-  "url": "",
-  "description": null,
-  "date": "2026-11-15"
- },
- "codemesh": {
-  "url": "https://codemesh.cloud/",
-  "description": "Your codebase as a knowledge graph, synced from your editor and queryable by your agents over MCP.",
-  "date": "2026-11-15"
- },
- "defaulttamer": {
-  "url": "",
-  "description": null,
-  "date": "2026-11-15"
- },
- "aboardsign": {
-  "url": "https://sign.aboard.com/",
-  "description": "Digitally sign any document in minutes. Email the agreement, CC sign@aboard.com, and everyone gets a link to sign. Free.",
-  "date": "2026-11-15"
- },
- "drops": {
-  "url": "https://www.gotdrops.com/",
-  "description": "Drops - Find new music through short song clips.",
-  "date": "2026-11-15"
- },
- "replay": {
-  "url": "https://heyreplay.app/",
-  "description": "On-device meeting recorder for Mac. Records any call, transcribes it locally with speaker names, and makes it searchable and AI-ready.",
-  "date": "2026-11-15"
- },
  "tulvo": {
   "url": "https://tulvo.io/",
   "description": "Bring your projects, docs, forms, and records into one shared workspace. Use Tulvo AI to build your setup and make changes as your team",
@@ -903,5 +833,30 @@
   "url": "https://www.aucert.ai/",
   "description": "Aucert explores your mobile app, learns your standards, and returns evidence-backed verdicts before release.",
   "date": "2026-12-14"
+ },
+ "pixversev7": {
+  "url": "",
+  "description": null,
+  "date": "2026-12-15"
+ },
+ "ownpage20": {
+  "url": "",
+  "description": null,
+  "date": "2026-12-15"
+ },
+ "lumier": {
+  "url": "https://lumier.ai/",
+  "description": "Create ads, content and stories that feel studio-made. In minutes.",
+  "date": "2026-12-15"
+ },
+ "doc2doodle": {
+  "url": "https://doc2doodle.com/",
+  "description": "Discover how an AI explainer video can elevate your marketing strategy by boosting engagement and personalization. Turn any document into a narrated whiteboard video in minutes.",
+  "date": "2026-12-15"
+ },
+ "voyager": {
+  "url": "https://voyager.so/",
+  "description": "Voyager is the AI studio for high-precision video, animation, music and 3D.",
+  "date": "2026-12-15"
  }
 }
