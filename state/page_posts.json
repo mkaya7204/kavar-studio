@@ -716,5 +716,15 @@
   "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
   "date": "2026-12-10T00:00:00+00:00",
   "summary": "We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development."
+ },
+ "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia": {
+  "title": "Disrupting a deceptive recruitment operation",
+  "date": "2026-12-15T00:00:00+00:00",
+  "summary": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded."
+ },
+ "https://www.anthropic.com/news/policy-principles-embedded-evaluators": {
+  "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+  "date": "2026-12-15T00:00:00+00:00",
+  "summary": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action."
  }
 }

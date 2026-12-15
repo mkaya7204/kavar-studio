@@ -3145,5 +3145,44 @@
     "duration_sec": 11.2,
     "words": 18,
     "status": "produced"
+  },
+  {
+    "id": "2026-12-16_google",
+    "date": "2026-12-16",
+    "kind": "guide",
+    "tool": "Google",
+    "hook_pattern": "contrast",
+    "headline": "Sohbet değil, iş yapan asistan",
+    "spoken_hook": "Yapay zekâ sadece cevap vermez, iş de yapar.",
+    "cta": "Kaydet, açıldığında lazım olur.",
+    "duration_sec": 23.5,
+    "words": 37,
+    "status": "produced"
+  },
+  {
+    "id": "2026-12-16_klex-bots",
+    "date": "2026-12-16",
+    "kind": "tool",
+    "tool": "Klex Bots",
+    "hook_pattern": "curiosity",
+    "headline": "Botların kendi bilgisayarı var",
+    "spoken_hook": "Bu yapay zekâların kendi bilgisayarı var.",
+    "cta": "Yorumlara yaz: hangi işi verirdin?",
+    "duration_sec": 23.7,
+    "words": 40,
+    "status": "produced"
+  },
+  {
+    "id": "2026-12-16_postmote",
+    "date": "2026-12-16",
+    "kind": "tool",
+    "tool": "postmote",
+    "hook_pattern": "pain",
+    "headline": "Ajan kodu için seni bekliyor",
+    "spoken_hook": "Ajanın doğrulama kodu için seni mi bekliyor?",
+    "cta": "Ajan geliştirene gönder.",
+    "duration_sec": 11.3,
+    "words": 19,
+    "status": "produced"
   }
 ]

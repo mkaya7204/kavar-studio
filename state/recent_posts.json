@@ -1,40 +1,5 @@
 [
  {
-  "day": "2026-12-02",
-  "time": "07:30",
-  "kind": "reel",
-  "title": "Google Gemini",
-  "brand": "google"
- },
- {
-  "day": "2026-12-02",
-  "time": "11:45",
-  "kind": "reel",
-  "title": "DeskFit",
-  "brand": ""
- },
- {
-  "day": "2026-12-02",
-  "time": "12:30",
-  "kind": "carousel",
-  "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-  "brand": ""
- },
- {
-  "day": "2026-12-02",
-  "time": "18:00",
-  "kind": "carousel",
-  "title": "Get started with Claude Whiteboards",
-  "brand": "anthropic"
- },
- {
-  "day": "2026-12-02",
-  "time": "20:30",
-  "kind": "reel",
-  "title": "Amazon Quick",
-  "brand": "amazon"
- },
- {
   "day": "2026-12-03",
   "time": "07:30",
   "kind": "reel",
@@ -501,6 +466,41 @@
   "time": "20:30",
   "kind": "reel",
   "title": "Skydive",
+  "brand": ""
+ },
+ {
+  "day": "2026-12-17",
+  "time": "07:30",
+  "kind": "reel",
+  "title": "Google",
+  "brand": "google"
+ },
+ {
+  "day": "2026-12-17",
+  "time": "11:45",
+  "kind": "reel",
+  "title": "postmote",
+  "brand": ""
+ },
+ {
+  "day": "2026-12-17",
+  "time": "12:30",
+  "kind": "carousel",
+  "title": "Gemini Decision 2: A frontier decision model",
+  "brand": "google"
+ },
+ {
+  "day": "2026-12-17",
+  "time": "18:00",
+  "kind": "carousel",
+  "title": "Meet the new Gemini agent, built to stay steps ahead",
+  "brand": "google"
+ },
+ {
+  "day": "2026-12-17",
+  "time": "20:30",
+  "kind": "reel",
+  "title": "Klex Bots",
   "brand": ""
  }
 ]

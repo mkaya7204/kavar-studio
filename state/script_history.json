@@ -1,26 +1,5 @@
 [
   {
-    "tool": "OpenAI",
-    "hook": "ChatGPT sadece cevap vermez",
-    "pattern": "contrast",
-    "spoken_hook": "ChatGPT sadece cevap vermiyor, sana haber de verebilir.",
-    "cta": "Yorumlara yaz: hangi görevi ChatGPT'ye bırakırdın?"
-  },
-  {
-    "tool": "AI Era",
-    "hook": "Satranç makinesinde insan vardı",
-    "pattern": "curiosity",
-    "spoken_hook": "Napolyon'u yenen satranç makinesinin içinde bir insan vardı.",
-    "cta": "Yorumlara yaz: hangisini bilmiyordun?"
-  },
-  {
-    "tool": "Aucert",
-    "hook": "Test senaryosu yazmak şart değil",
-    "pattern": "contrast",
-    "spoken_hook": "Mobil testi için senaryo yazman gerekmiyor.",
-    "cta": "Mobil ekibe gönder."
-  },
-  {
     "tool": "Apple",
     "hook": "Toplantı saati hep karışıyor",
     "pattern": "pain",
@@ -68,5 +47,26 @@
     "pattern": "pain",
     "spoken_hook": "Video için node bağlamak zorunda değilsin.",
     "cta": "Montajcıya gönder."
+  },
+  {
+    "tool": "Google",
+    "hook": "Sohbet değil, iş yapan asistan",
+    "pattern": "contrast",
+    "spoken_hook": "Yapay zekâ sadece cevap vermez, iş de yapar.",
+    "cta": "Kaydet, açıldığında lazım olur."
+  },
+  {
+    "tool": "Klex Bots",
+    "hook": "Botların kendi bilgisayarı var",
+    "pattern": "curiosity",
+    "spoken_hook": "Bazı yapay zekâların artık kendi bilgisayarı var.",
+    "cta": "Yorumlara yaz: hangi işi verirdin?"
+  },
+  {
+    "tool": "postmote",
+    "hook": "Ajan kodu için seni bekliyor",
+    "pattern": "pain",
+    "spoken_hook": "Ajanın doğrulama kodu için seni mi bekliyor?",
+    "cta": "Ajan geliştirene gönder."
   }
 ]

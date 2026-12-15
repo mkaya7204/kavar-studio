@@ -1,30 +1,5 @@
 [
  {
-  "date": "2026-10-16",
-  "stage": "reel",
-  "kind": "tool",
-  "item": "Nemotron 3.5",
-  "rendered": true,
-  "host": "",
-  "outcome": "failed",
-  "categories": [
-   "no_proof",
-   "cut_text"
-  ],
-  "detail": "rejected: Kanıt kartındaki cevap metni kartın altında kesiliyor (3. karede \"büyük bir başarıya\" satırı yarım kesik), cevap cümlenin ortasında bitiyor.; Kart ve cevap metni ekranın alt ~%35 bandına taşıyor (ilk üç karede kartın alt kısmı yaklaşık %67-69 yüksekliğinde). Kural ihlali.; İzleyici cevabın"
- },
- {
-  "date": "2026-10-16",
-  "stage": "reel",
-  "kind": "tool",
-  "item": "GLM-Legal",
-  "rendered": true,
-  "host": "",
-  "outcome": "approved",
-  "categories": [],
-  "detail": ""
- },
- {
   "date": "2026-10-17",
   "stage": "reel",
   "kind": "tool",
@@ -5324,6 +5299,61 @@
   "item": "Voyager",
   "rendered": true,
   "host": "voyager.so",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-12-16",
+  "stage": "reel",
+  "kind": "guide",
+  "item": "Google",
+  "rendered": true,
+  "host": "blog.google",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-12-16",
+  "stage": "news",
+  "kind": "guide_carousel",
+  "item": "Meet the new Gemini agent, built to stay steps ahead",
+  "rendered": true,
+  "host": "blog.google",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-12-16",
+  "stage": "news",
+  "kind": "news",
+  "item": "Gemini Decision 2: A frontier decision model",
+  "rendered": true,
+  "host": "deepmind.google",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-12-16",
+  "stage": "reel",
+  "kind": "tool",
+  "item": "Klex Bots",
+  "rendered": true,
+  "host": "klex.bot",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-12-16",
+  "stage": "reel",
+  "kind": "tool",
+  "item": "postmote",
+  "rendered": true,
+  "host": "postmote.com",
   "outcome": "approved",
   "categories": [],
   "detail": ""
