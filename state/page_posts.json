@@ -726,5 +726,10 @@
   "title": "Policy principles for embedding independent evaluators in frontier AI companies",
   "date": "2026-12-15T00:00:00+00:00",
   "summary": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action."
+ },
+ "https://www.anthropic.com/news/model-hardware-standard-arm": {
+  "title": "Advancing the Model Hardware Standard with Arm",
+  "date": "2026-12-16T00:00:00+00:00",
+  "summary": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard."
  }
 }

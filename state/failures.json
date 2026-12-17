@@ -1,57 +1,5 @@
 [
  {
-  "date": "2026-10-17",
-  "stage": "reel",
-  "kind": "tool",
-  "item": "Earnote",
-  "rendered": true,
-  "host": "",
-  "outcome": "approved",
-  "categories": [],
-  "detail": ""
- },
- {
-  "date": "2026-10-17",
-  "stage": "reel",
-  "kind": "tool",
-  "item": "Train with Pasta",
-  "rendered": true,
-  "host": "",
-  "outcome": "failed",
-  "categories": [
-   "other"
-  ],
-  "detail": "rejected: 2,5 sn karesinde küçülen başlık etiketi (“ANTRENMANDA ELLER SERBEST Mİ?”) iki satır kalıyor ve ikinci satırı sonuç kutusunun üst kenarı kesiyor. Yazı üst üste biniyor ve okunmuyor. Bu, etiketin üstteki yasak ~270 px bandına da giriyor.; Hashtag yazım hatası: #applentelligence (doğrusu #app"
- },
- {
-  "date": "2026-10-17",
-  "stage": "reel",
-  "kind": "tool",
-  "item": "Craft Agents",
-  "rendered": true,
-  "host": "",
-  "outcome": "failed",
-  "categories": [
-   "no_proof",
-   "cut_text"
-  ],
-  "detail": "rejected: 2,5 sn karesinde küçülen başlık etiketi ('YÖNETİYORSUN?') kutunun üstüne biniyor ve ikinci satırı kesik/üst üste görünüyor.; 2,5 sn karesinde kaynak damgası (agents.craft.do) kutudaki 'OpenRouter... and more.' metninin üstüne biniyor; son satır kesik. Metin üst üste biniyor ve kesiliyor (M"
- },
- {
-  "date": "2026-10-17",
-  "stage": "reel",
-  "kind": "tool",
-  "item": "Ultracite v8",
-  "rendered": true,
-  "host": "",
-  "outcome": "failed",
-  "categories": [
-   "no_proof",
-   "cut_text"
-  ],
-  "detail": "rejected: 12.1. saniyede kart tamamen boş: içeriksiz, yarım yüklenmiş bir kutu görünüyor. Bu ölü hava gibi duruyor ve bozuk görünüyor.; Kanıt görseli (kapak ve 0-5. saniye) Ultracite sitesinin arayüzü ya da çıktısı değil. Rastgele bir değişiklik notu parçası: 'Fixing all 11: typing the users, adding"
- },
- {
   "date": "2026-10-18",
   "stage": "reel",
   "kind": "tool",
@@ -5354,6 +5302,61 @@
   "item": "postmote",
   "rendered": true,
   "host": "postmote.com",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-12-17",
+  "stage": "reel",
+  "kind": "guide",
+  "item": "ElevenLabs",
+  "rendered": true,
+  "host": "elevenlabs.io",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-12-17",
+  "stage": "news",
+  "kind": "guide_carousel",
+  "item": "The world's first dubbing model that can sing",
+  "rendered": true,
+  "host": "elevenlabs.io",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-12-17",
+  "stage": "news",
+  "kind": "news",
+  "item": "Photoshop and Lightroom will let you disable generative AI",
+  "rendered": true,
+  "host": "blog.adobe.com",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-12-17",
+  "stage": "reel",
+  "kind": "tool",
+  "item": "Motionmallow",
+  "rendered": true,
+  "host": "motionmallow.com",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-12-17",
+  "stage": "reel",
+  "kind": "tool",
+  "item": "Solid Labs",
+  "rendered": true,
+  "host": "solidlabs.com",
   "outcome": "approved",
   "categories": [],
   "detail": ""

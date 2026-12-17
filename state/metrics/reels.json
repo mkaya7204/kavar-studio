@@ -3184,5 +3184,44 @@
     "duration_sec": 11.3,
     "words": 19,
     "status": "produced"
+  },
+  {
+    "id": "2026-12-17_elevenlabs",
+    "date": "2026-12-17",
+    "kind": "guide",
+    "tool": "ElevenLabs",
+    "hook_pattern": "question",
+    "headline": "Dublaj hâlâ hatalı mı?",
+    "spoken_hook": "Dublajlı videolarda hâlâ hata mı görüyorsun?",
+    "cta": "Yorumlara yaz: hangi dile çevirirdin?",
+    "duration_sec": 23.9,
+    "words": 39,
+    "status": "produced"
+  },
+  {
+    "id": "2026-12-17_motionmallow",
+    "date": "2026-12-17",
+    "kind": "tool",
+    "tool": "Motionmallow",
+    "hook_pattern": "curiosity",
+    "headline": "Söylediğin grafiğe dönüşüyor",
+    "spoken_hook": "Konuşurken söylediğin kelime ekranda grafiğe dönüşüyor.",
+    "cta": "Kaydet, montaj bunaltınca lazım olur.",
+    "duration_sec": 24.2,
+    "words": 41,
+    "status": "produced"
+  },
+  {
+    "id": "2026-12-17_solid-labs",
+    "date": "2026-12-17",
+    "kind": "tool",
+    "tool": "Solid Labs",
+    "hook_pattern": "result",
+    "headline": "Tek cümleden video reklam",
+    "spoken_hook": "Tek cümleyle kendi videolarından reklam çıkarabilirsin.",
+    "cta": "Reklamcıya gönder.",
+    "duration_sec": 12.4,
+    "words": 22,
+    "status": "produced"
   }
 ]
