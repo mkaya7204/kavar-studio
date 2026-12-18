@@ -1,40 +1,5 @@
 [
  {
-  "day": "2026-12-04",
-  "time": "07:30",
-  "kind": "reel",
-  "title": "Google Photos",
-  "brand": "google"
- },
- {
-  "day": "2026-12-04",
-  "time": "11:45",
-  "kind": "reel",
-  "title": "Aera",
-  "brand": ""
- },
- {
-  "day": "2026-12-04",
-  "time": "12:30",
-  "kind": "carousel",
-  "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-  "brand": ""
- },
- {
-  "day": "2026-12-04",
-  "time": "18:00",
-  "kind": "carousel",
-  "title": "Create polished videos out of your everyday clips in Google Photos.",
-  "brand": "google"
- },
- {
-  "day": "2026-12-04",
-  "time": "20:30",
-  "kind": "reel",
-  "title": "athletedata MCP",
-  "brand": ""
- },
- {
   "day": "2026-12-05",
   "time": "12:30",
   "kind": "carousel",
@@ -502,5 +467,40 @@
   "kind": "reel",
   "title": "Motionmallow",
   "brand": ""
+ },
+ {
+  "day": "2026-12-19",
+  "time": "07:30",
+  "kind": "reel",
+  "title": "Gamma",
+  "brand": ""
+ },
+ {
+  "day": "2026-12-19",
+  "time": "11:45",
+  "kind": "reel",
+  "title": "Meta",
+  "brand": "meta"
+ },
+ {
+  "day": "2026-12-19",
+  "time": "12:30",
+  "kind": "carousel",
+  "title": "Thinking Machines launches a free US preview of Inkling Interaction, an AI model that can listen, watch, and talk in real time while running tools and agents (Thinking Machines Lab)",
+  "brand": ""
+ },
+ {
+  "day": "2026-12-19",
+  "time": "18:00",
+  "kind": "carousel",
+  "title": "What are slides in Gamma and how do they work?",
+  "brand": ""
+ },
+ {
+  "day": "2026-12-19",
+  "time": "20:30",
+  "kind": "reel",
+  "title": "ChatGPT Help",
+  "brand": "openai"
  }
 ]

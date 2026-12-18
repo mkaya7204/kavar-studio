@@ -3223,5 +3223,44 @@
     "duration_sec": 12.4,
     "words": 22,
     "status": "produced"
+  },
+  {
+    "id": "2026-12-18_gamma",
+    "date": "2026-12-18",
+    "kind": "guide",
+    "tool": "Gamma",
+    "hook_pattern": "result",
+    "headline": "Slayt tek cümleyle ekleniyor",
+    "spoken_hook": "İstediğin slayt tek cümleyle sunumuna ekleniyor.",
+    "cta": "Kaydet, sunum hazırlarken lazım olur.",
+    "duration_sec": 24.4,
+    "words": 38,
+    "status": "produced"
+  },
+  {
+    "id": "2026-12-18_chatgpt-help",
+    "date": "2026-12-18",
+    "kind": "guide",
+    "tool": "ChatGPT Help",
+    "hook_pattern": "pain",
+    "headline": "Sekme sekme gezmek bitiyor",
+    "spoken_hook": "Soru ayrı sekmede, iş ayrı sekmede mi?",
+    "cta": "Slayt hazırlayan arkadaşına gönder.",
+    "duration_sec": 23.4,
+    "words": 40,
+    "status": "produced"
+  },
+  {
+    "id": "2026-12-18_meta",
+    "date": "2026-12-18",
+    "kind": "guide",
+    "tool": "Meta",
+    "hook_pattern": "question",
+    "headline": "Hayalini yaz, görsele dönüşsün",
+    "spoken_hook": "Hayalini yazıp görsele çevirmek ister misin?",
+    "cta": "Yorumlara yaz: sen ilk ne üretirdin?",
+    "duration_sec": 21.2,
+    "words": 38,
+    "status": "produced"
   }
 ]

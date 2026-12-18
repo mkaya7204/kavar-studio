@@ -1,54 +1,5 @@
 [
   {
-    "tool": "Doc2Doodle",
-    "hook": "Grafik için animatör şart değil",
-    "pattern": "contrast",
-    "spoken_hook": "Animasyonlu grafik için animatör şart değil.",
-    "cta": "Sunum hazırlayana gönder."
-  },
-  {
-    "tool": "Voyager",
-    "hook": "Node bağlamadan video yapıyorsun",
-    "pattern": "pain",
-    "spoken_hook": "Video için node bağlamak zorunda değilsin.",
-    "cta": "Montajcıya gönder."
-  },
-  {
-    "tool": "Google",
-    "hook": "Sohbet değil, iş yapan asistan",
-    "pattern": "contrast",
-    "spoken_hook": "Yapay zekâ sadece cevap vermez, iş de yapar.",
-    "cta": "Kaydet, açıldığında lazım olur."
-  },
-  {
-    "tool": "Klex Bots",
-    "hook": "Botların kendi bilgisayarı var",
-    "pattern": "curiosity",
-    "spoken_hook": "Bazı yapay zekâların artık kendi bilgisayarı var.",
-    "cta": "Yorumlara yaz: hangi işi verirdin?"
-  },
-  {
-    "tool": "postmote",
-    "hook": "Ajan kodu için seni bekliyor",
-    "pattern": "pain",
-    "spoken_hook": "Ajanın doğrulama kodu için seni mi bekliyor?",
-    "cta": "Ajan geliştirene gönder."
-  },
-  {
-    "tool": "ElevenLabs",
-    "hook": "Dublaj hâlâ hatalı mı?",
-    "pattern": "question",
-    "spoken_hook": "Dublajlı videolarda hâlâ hata mı görüyorsun?",
-    "cta": "Yorumlara yaz: hangi dile çevirirdin?"
-  },
-  {
-    "tool": "Loosn",
-    "hook": "Sırtın ağrıyor, vaktin yok",
-    "pattern": "pain",
-    "spoken_hook": "Sırtın ağrıyor ama terapiste gidecek vaktin yok mu?",
-    "cta": "Kaydet, sırt tutulunca lazım olur."
-  },
-  {
     "tool": "Loosn",
     "hook": "13 dakikalık sırt programı",
     "pattern": "result",
@@ -68,5 +19,54 @@
     "pattern": "number",
     "spoken_hook": "Tek brief'ten 48 video reklam çıkıyor.",
     "cta": "Reklamcıya gönder."
+  },
+  {
+    "tool": "Gamma",
+    "hook": "Slayt tek cümleyle ekleniyor",
+    "pattern": "result",
+    "spoken_hook": "İstediğin slayt tek cümleyle sunumuna ekleniyor.",
+    "cta": "Kaydet, sunum hazırlarken lazım olur."
+  },
+  {
+    "tool": "Hermes Mobile",
+    "hook": "Acil mailleri hâlâ elle mi?",
+    "pattern": "question",
+    "spoken_hook": "Acil mailleri hâlâ tek tek mi arıyorsun?",
+    "cta": "Yorumlara yaz: gelen kutunda ne birikiyor?"
+  },
+  {
+    "tool": "Hermes Mobile",
+    "hook": "Tek ajan, tek hafıza",
+    "pattern": "result",
+    "spoken_hook": "Aynı ajan Slack'te, WhatsApp'ta, Telegram'da seninle.",
+    "cta": "Slack'te çalışan ekip arkadaşına gönder."
+  },
+  {
+    "tool": "gemlatch",
+    "hook": "Ajanı beklerken token gidiyor",
+    "pattern": "pain",
+    "spoken_hook": "Kodlama ajanı beklerken tokenların mı eriyor?",
+    "cta": "Kaydet, kurarken lazım olur."
+  },
+  {
+    "tool": "gemlatch",
+    "hook": "Gemini kodlama ajanına dönüşüyor",
+    "pattern": "result",
+    "spoken_hook": "Bu depo Gemini Web'i yerel kodlama ajanına çeviriyor.",
+    "cta": "Yorumlara yaz: hangi ajanı bağlardın?"
+  },
+  {
+    "tool": "ChatGPT Help",
+    "hook": "Sekme sekme gezmek bitiyor",
+    "pattern": "pain",
+    "spoken_hook": "Soru ayrı sekmede, iş ayrı sekmede mi?",
+    "cta": "Slayt hazırlayan arkadaşına gönder."
+  },
+  {
+    "tool": "Meta",
+    "hook": "Hayalini yaz, görsele dönüşsün",
+    "pattern": "question",
+    "spoken_hook": "Hayalini yazıp görsele çevirmek ister misin?",
+    "cta": "Yorumlara yaz: sen ilk ne üretirdin?"
   }
 ]
