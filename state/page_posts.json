@@ -731,5 +731,10 @@
   "title": "Advancing the Model Hardware Standard with Arm",
   "date": "2026-12-16T00:00:00+00:00",
   "summary": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard."
+ },
+ "https://www.anthropic.com/news/expanding-safeguards-ai-research": {
+  "title": "Expanding our safeguards on AI research",
+  "date": "2026-12-18T00:00:00+00:00",
+  "summary": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development."
  }
 }

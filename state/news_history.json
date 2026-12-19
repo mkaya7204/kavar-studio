@@ -1,8 +1,4 @@
 [
- "https://blogs.nvidia.com/blog/europe-earth-2-open-models-weather-climate-prediction/",
- "https://blogs.nvidia.com/blog/european-public-sector-open-models/",
- "https://openai.com/index/scaling-ai-research-for-complex-biological-data",
- "https://blog.google/company-news/inside-google/around-the-globe/google-asia/e-conomy-sea-report-2026/",
  "https://openai.com/index/cloudflare-cyber",
  "https://openai.com/index/empowering-cyber-defenders",
  "https://huggingface.co/blog/nvidia/kumo-relational",
@@ -298,5 +294,9 @@
  "https://www.techmeme.com/261217/p64#a261217p64",
  "https://thinkingmachines.ai/news/inkling-interaction/",
  "https://help.openai.com/en/articles/20001733-bringing-chat-and-work-together-in-chatgpt",
- "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/"
+ "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+ "https://help.openai.com/en/articles/8914046-temporary-chat-in-chatgpt",
+ "https://help.openai.com/en/articles/8914046-temporary-chat-in-chatgpt",
+ "https://suno.com/blog/start-a-spin-a-new-way-to-create-on-suno",
+ "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
 ]

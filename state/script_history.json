@@ -1,33 +1,5 @@
 [
   {
-    "tool": "Loosn",
-    "hook": "13 dakikalık sırt programı",
-    "pattern": "result",
-    "spoken_hook": "Sırt ağrın için günlük 13 dakikalık program çıkıyor.",
-    "cta": "Yorumlara yaz: en çok neren ağrıyor?"
-  },
-  {
-    "tool": "Motionmallow",
-    "hook": "Söylediğin grafiğe dönüşüyor",
-    "pattern": "curiosity",
-    "spoken_hook": "Konuşurken söylediğin kelime ekranda grafiğe dönüşüyor.",
-    "cta": "Kaydet, montaj bunaltınca lazım olur."
-  },
-  {
-    "tool": "Solid Labs",
-    "hook": "Bir brief, 48 reklam",
-    "pattern": "number",
-    "spoken_hook": "Tek brief'ten 48 video reklam çıkıyor.",
-    "cta": "Reklamcıya gönder."
-  },
-  {
-    "tool": "Gamma",
-    "hook": "Slayt tek cümleyle ekleniyor",
-    "pattern": "result",
-    "spoken_hook": "İstediğin slayt tek cümleyle sunumuna ekleniyor.",
-    "cta": "Kaydet, sunum hazırlarken lazım olur."
-  },
-  {
     "tool": "Hermes Mobile",
     "hook": "Acil mailleri hâlâ elle mi?",
     "pattern": "question",
@@ -68,5 +40,33 @@
     "pattern": "question",
     "spoken_hook": "Hayalini yazıp görsele çevirmek ister misin?",
     "cta": "Yorumlara yaz: sen ilk ne üretirdin?"
+  },
+  {
+    "tool": "OpenAI",
+    "hook": "Menüde aramana gerek yok",
+    "pattern": "contrast",
+    "spoken_hook": "Özelliği menüde aramana gerek yok.",
+    "cta": "Kaydet, lazım olunca tekrar bakarsın."
+  },
+  {
+    "tool": "ChatGPT",
+    "hook": "Bu sohbet geçmişe düşmüyor",
+    "pattern": "curiosity",
+    "spoken_hook": "Bazı sohbetler geçmişe hiç düşmüyor, bak nasıl.",
+    "cta": "Yorumlara yaz: hangi konuda kullanırdın?"
+  },
+  {
+    "tool": "Suzu Transcribe",
+    "hook": "Notayı kulaktan çıkarmak bitiyor",
+    "pattern": "pain",
+    "spoken_hook": "Şarkının notasını hâlâ kulaktan mı çıkarıyorsun?",
+    "cta": "Kaydet, nota çıkarırken lazım olur."
+  },
+  {
+    "tool": "Copostr",
+    "hook": "Tek röportaj, çok içerik",
+    "pattern": "result",
+    "spoken_hook": "Sosyal medya içeriğin tek röportajdan çıkıyor.",
+    "cta": "Kaydet, içerik planlarken lazım."
   }
 ]

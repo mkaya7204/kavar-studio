@@ -3262,5 +3262,57 @@
     "duration_sec": 21.2,
     "words": 38,
     "status": "produced"
+  },
+  {
+    "id": "2026-12-19_openai",
+    "date": "2026-12-19",
+    "kind": "guide",
+    "tool": "OpenAI",
+    "hook_pattern": "contrast",
+    "headline": "Özelliği yapay zekâya sor",
+    "spoken_hook": "Özelliği yapay zekâya sor.",
+    "cta": "Kaydet, lazım olunca tekrar bakarsın.",
+    "duration_sec": 21.7,
+    "words": 33,
+    "status": "rejected: Kaynak metin fiilen boş: elimizde sadece yardım sayfasının başlığı var, adım ya da ipucu yok. Reel 'sayfa anlatıyor' demekten öteye geçmiyor, izleyiciye hiçbir şey öğretmiyor. Rehber Reel için fazla ince.; Nokta 2 ('en iyi konuşma yolunu tarif ediyor') yolun ne olduğunu söylemiyor. Boş bir vaat bırakıyor.; Üç noktadan biri ('Görseller temsili') içerik değil, uyarı. Bu da Reel'in ne kadar ince olduğunu gösteriyor."
+  },
+  {
+    "id": "2026-12-19_chatgpt",
+    "date": "2026-12-19",
+    "kind": "guide",
+    "tool": "ChatGPT",
+    "hook_pattern": "curiosity",
+    "headline": "Bu sohbet geçmişe düşmüyor",
+    "spoken_hook": "Bazı sohbetler geçmişe hiç düşmüyor, bak nasıl.",
+    "cta": "Yorumlara yaz: hangi konuda kullanırdın?",
+    "duration_sec": 25.4,
+    "words": 37,
+    "status": "produced"
+  },
+  {
+    "id": "2026-12-19_suzu-transcribe",
+    "date": "2026-12-19",
+    "kind": "tool",
+    "tool": "Suzu Transcribe",
+    "hook_pattern": "pain",
+    "headline": "Orkestra şarkısı nota oluyor",
+    "spoken_hook": "Orkestra müziğinin notasını kulaktan mı çıkarıyorsun?",
+    "cta": "Kaydet, nota çıkarırken lazım olur.",
+    "duration_sec": 22.9,
+    "words": 40,
+    "status": "produced"
+  },
+  {
+    "id": "2026-12-19_copostr",
+    "date": "2026-12-19",
+    "kind": "tool",
+    "tool": "Copostr",
+    "hook_pattern": "result",
+    "headline": "Tek röportaj, çok içerik",
+    "spoken_hook": "Sosyal medya içeriğin tek röportajdan çıkıyor.",
+    "cta": "Kaydet, içerik planlarken lazım.",
+    "duration_sec": 11.7,
+    "words": 17,
+    "status": "produced"
   }
 ]
