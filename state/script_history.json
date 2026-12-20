@@ -1,33 +1,5 @@
 [
   {
-    "tool": "Hermes Mobile",
-    "hook": "Acil mailleri hâlâ elle mi?",
-    "pattern": "question",
-    "spoken_hook": "Acil mailleri hâlâ tek tek mi arıyorsun?",
-    "cta": "Yorumlara yaz: gelen kutunda ne birikiyor?"
-  },
-  {
-    "tool": "Hermes Mobile",
-    "hook": "Tek ajan, tek hafıza",
-    "pattern": "result",
-    "spoken_hook": "Aynı ajan Slack'te, WhatsApp'ta, Telegram'da seninle.",
-    "cta": "Slack'te çalışan ekip arkadaşına gönder."
-  },
-  {
-    "tool": "gemlatch",
-    "hook": "Ajanı beklerken token gidiyor",
-    "pattern": "pain",
-    "spoken_hook": "Kodlama ajanı beklerken tokenların mı eriyor?",
-    "cta": "Kaydet, kurarken lazım olur."
-  },
-  {
-    "tool": "gemlatch",
-    "hook": "Gemini kodlama ajanına dönüşüyor",
-    "pattern": "result",
-    "spoken_hook": "Bu depo Gemini Web'i yerel kodlama ajanına çeviriyor.",
-    "cta": "Yorumlara yaz: hangi ajanı bağlardın?"
-  },
-  {
     "tool": "ChatGPT Help",
     "hook": "Sekme sekme gezmek bitiyor",
     "pattern": "pain",
@@ -68,5 +40,33 @@
     "pattern": "result",
     "spoken_hook": "Sosyal medya içeriğin tek röportajdan çıkıyor.",
     "cta": "Kaydet, içerik planlarken lazım."
+  },
+  {
+    "tool": "ChatGPT Help",
+    "hook": "Projelerin alt çubukta durabilir",
+    "pattern": "curiosity",
+    "spoken_hook": "Projelerin telefonda alt çubukta durabilir.",
+    "cta": "Sürekli proje kullanan arkadaşına gönder."
+  },
+  {
+    "tool": "Muse Realtime Voice",
+    "hook": "Sesli ajan iş yaparken susmuyor",
+    "pattern": "contrast",
+    "spoken_hook": "Sesli ajan iş yaparken de konuşuyor.",
+    "cta": "Yorumlara yaz: sesli ajanla ne yaptırırdın?"
+  },
+  {
+    "tool": "Wring 2.0",
+    "hook": "Sırları önce temizle",
+    "pattern": "pain",
+    "spoken_hook": "Sırlarını yapay zekâya yapıştırma, önce temizle.",
+    "cta": "Yazılımcı arkadaşına gönder."
+  },
+  {
+    "tool": "ElevenLabs",
+    "hook": "Kurguyu yapay zekâ kuruyor",
+    "pattern": "result",
+    "spoken_hook": "Anlattığın videonun kurgusu kendiliğinden kuruluyor.",
+    "cta": "Kaydet, kurgu günü lazım olur."
   }
 ]

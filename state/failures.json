@@ -1,27 +1,5 @@
 [
  {
-  "date": "2026-10-20",
-  "stage": "reel",
-  "kind": "guide",
-  "item": "Gemini",
-  "rendered": true,
-  "host": "",
-  "outcome": "approved",
-  "categories": [],
-  "detail": ""
- },
- {
-  "date": "2026-10-20",
-  "stage": "reel",
-  "kind": "tool",
-  "item": "readywhen",
-  "rendered": true,
-  "host": "",
-  "outcome": "approved",
-  "categories": [],
-  "detail": ""
- },
- {
   "date": "2026-10-21",
   "stage": "reel",
   "kind": "guide",
@@ -5412,6 +5390,100 @@
   "item": "Copostr",
   "rendered": true,
   "host": "copostr.com",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-12-20",
+  "stage": "reel",
+  "kind": "guide",
+  "item": "ChatGPT Help",
+  "rendered": true,
+  "host": "help.openai.com",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-12-20",
+  "stage": "news",
+  "kind": "guide_carousel",
+  "item": "Using the new experience in the ChatGPT mobile app Learn how to use Home and More in the new ChatGPT mobile ex",
+  "rendered": true,
+  "host": "help.openai.com",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-12-20",
+  "stage": "news",
+  "kind": "news",
+  "item": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+  "rendered": true,
+  "host": "huggingface.co",
+  "outcome": "failed",
+  "categories": [
+   "other"
+  ],
+  "detail": "Kapak yanıltıcı: 'yüksek düzeyde %21 az çıktı' okuyucuya yüksek-yüksek kıyası gibi geliyor. Kaynakta kıyas, yüksek düzeydeki adaptör ile DÜŞÜK düzeydeki temel model arasında. Kapak bu sınırı söylemiyor.; Story kanca başlığı da aynı eksik kıyasla başlıyor ('yüksek düzeyde %21 az çıktı harcıyor'). Kıy"
+ },
+ {
+  "date": "2026-12-20",
+  "stage": "news",
+  "kind": "news",
+  "item": "ChatGPT’s Skydive voice control is now on Windows",
+  "rendered": true,
+  "host": "openai.com",
+  "outcome": "failed",
+  "categories": [
+   "no_proof"
+  ],
+  "detail": "Son slaytın altlığında 'Kaynak: OpenAI, 3 Eylül 2026' yazıyor. Sayfa ve slaytlar 14 Aralık 2026 diyor. 3 Eylül, sayfadaki 'Keep reading' bölümünden gelen yanlış tarih (feed 'published' alanı yanlış). Tarih kuralına göre reddedilir.; Slayt 3'teki görsel: yıldızlı karanlık video karesi, 'VİDEO' etiket"
+ },
+ {
+  "date": "2026-12-20",
+  "stage": "news",
+  "kind": "news",
+  "item": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+  "rendered": true,
+  "host": "anthropic.com",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-12-20",
+  "stage": "reel",
+  "kind": "tool",
+  "item": "Muse Realtime Voice",
+  "rendered": true,
+  "host": "research.meta.ai",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-12-20",
+  "stage": "reel",
+  "kind": "tool",
+  "item": "Wring 2.0",
+  "rendered": false,
+  "host": "",
+  "outcome": "failed",
+  "categories": [
+   "voice"
+  ],
+  "detail": "no voice / voiced Reel failed"
+ },
+ {
+  "date": "2026-12-20",
+  "stage": "reel",
+  "kind": "guide",
+  "item": "ElevenLabs",
+  "rendered": true,
+  "host": "elevenlabs.io",
   "outcome": "approved",
   "categories": [],
   "detail": ""

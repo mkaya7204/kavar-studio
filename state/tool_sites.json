@@ -1,14 +1,4 @@
 {
- "codedesignv3": {
-  "url": "https://codedesign.ai/",
-  "description": "Free AI website builder. Describe your business, edit by chat or drag and drop, host on your domain, publish to WordPress or export the code. 4M+ sites built, rated 4.7/5.",
-  "date": "2026-11-20"
- },
- "roomai": {
-  "url": "https://roomai.com/",
-  "description": "Upload a photo of your room and say what you'd change. An AI interior designer you talk to: every reply is a new photo of your room, layout kept. Free to try.",
-  "date": "2026-11-20"
- },
  "rox": {
   "url": "https://www.talktorox.com/",
   "description": "Track chronic illness symptoms and medications, view wearable data alongside your logs, and prepare reports for doctor visits with Rox.",
@@ -528,5 +518,25 @@
   "url": "https://copostr.com/",
   "description": "We take what's trending in your field and make it yours. With your story, your team, your community and your clients.",
   "date": "2026-12-19"
+ },
+ "muserealtimevoice": {
+  "url": "https://research.meta.ai/blog/muse-realtime-voice",
+  "description": "We're introducing Muse Realtime Voice, a speech-to-speech model that powers fluid and expressive conversations with your AI agent.",
+  "date": "2026-12-20"
+ },
+ "heygenidentityvault": {
+  "url": "",
+  "description": null,
+  "date": "2026-12-20"
+ },
+ "perplexityforengineering": {
+  "url": "",
+  "description": null,
+  "date": "2026-12-20"
+ },
+ "wring20": {
+  "url": "https://getwring.app/",
+  "description": "New in Wring 2.0: redact secrets before you paste into AI. Plus JWT, JSON, regex, hashes, .env and more, all offline in your Mac menu bar.",
+  "date": "2026-12-20"
  }
 }

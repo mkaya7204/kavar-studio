@@ -1,12 +1,4 @@
 [
- "https://openai.com/index/cloudflare-cyber",
- "https://openai.com/index/empowering-cyber-defenders",
- "https://huggingface.co/blog/nvidia/kumo-relational",
- "https://blogs.nvidia.com/blog/open-models-europe-industry/",
- "https://huggingface.co/blog/ibm-granite/granite-speech-5",
- "https://openai.com/index/ted-taylor-restaurant",
- "https://www.microsoft.com/en-us/research/blog/solving-a-31-year-old-grand-challenge-in-mathematics-the-kls-conjecture/",
- "http://workspaceupdates.googleblog.com/2026/10/create-structured-documents-using-just-your-voice-with-Docs-Live-in-Google-Docs-on-mobile.html",
  "http://workspaceupdates.googleblog.com/2026/10/real-time-speech-translation-in-google-Meet-expands-to-63-languages-with-automatic-language-detection.html",
  "https://openai.com/index/uber-chatgpt-work-rollout",
  "https://deepmind.google/blog/beyond-tree-cover-mapping-the-worlds-forest-types/",
@@ -298,5 +290,13 @@
  "https://help.openai.com/en/articles/8914046-temporary-chat-in-chatgpt",
  "https://help.openai.com/en/articles/8914046-temporary-chat-in-chatgpt",
  "https://suno.com/blog/start-a-spin-a-new-way-to-create-on-suno",
- "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+ "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+ "https://help.openai.com/en/articles/20001723-using-the-new-experience-in-the-chatgpt-mobile-app",
+ "https://help.openai.com/en/articles/20001723-using-the-new-experience-in-the-chatgpt-mobile-app",
+ "https://huggingface.co/blog/qwen4-harness-adapters",
+ "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+ "https://openai.com/index/meet-skydive/",
+ "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+ "https://www.anthropic.com/conjectures",
+ "https://elevenlabs.io/blog/whats-new-in-flows"
 ]

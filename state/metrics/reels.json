@@ -3314,5 +3314,57 @@
     "duration_sec": 11.7,
     "words": 17,
     "status": "produced"
+  },
+  {
+    "id": "2026-12-20_chatgpt-help",
+    "date": "2026-12-20",
+    "kind": "guide",
+    "tool": "ChatGPT Help",
+    "hook_pattern": "curiosity",
+    "headline": "Projelerin alt çubukta durabilir",
+    "spoken_hook": "Projelerin telefonda alt çubukta durabilir.",
+    "cta": "Sürekli proje kullanan arkadaşına gönder.",
+    "duration_sec": 22.8,
+    "words": 38,
+    "status": "produced"
+  },
+  {
+    "id": "2026-12-20_muse-realtime-voice",
+    "date": "2026-12-20",
+    "kind": "tool",
+    "tool": "Muse Realtime Voice",
+    "hook_pattern": "contrast",
+    "headline": "Sesli ajan iş yaparken susmuyor",
+    "spoken_hook": "Sesli ajan iş yaparken de konuşuyor.",
+    "cta": "Yorumlara yaz: sesli ajanla ne yaptırırdın?",
+    "duration_sec": 23.3,
+    "words": 41,
+    "status": "produced"
+  },
+  {
+    "id": "2026-12-20_wring-2-0",
+    "date": "2026-12-20",
+    "kind": "tool",
+    "tool": "Wring 2.0",
+    "hook_pattern": "pain",
+    "headline": "Sırları önce temizle",
+    "spoken_hook": "macOS 26'da sırlarını yapay zekâya yapıştırma, önce temizle.",
+    "cta": "Yazılımcıya gönder.",
+    "duration_sec": 0.0,
+    "words": 18,
+    "status": "approved draft, but the voiced Reel failed"
+  },
+  {
+    "id": "2026-12-20_elevenlabs",
+    "date": "2026-12-20",
+    "kind": "guide",
+    "tool": "ElevenLabs",
+    "hook_pattern": "result",
+    "headline": "Kurguyu yapay zekâ kuruyor",
+    "spoken_hook": "Anlattığın videonun kurgusu kendiliğinden kuruluyor.",
+    "cta": "Kaydet, kurgu günü lazım olur.",
+    "duration_sec": 23.6,
+    "words": 37,
+    "status": "produced"
   }
 ]

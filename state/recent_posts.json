@@ -1,40 +1,5 @@
 [
  {
-  "day": "2026-12-06",
-  "time": "07:30",
-  "kind": "reel",
-  "title": "Gamma",
-  "brand": ""
- },
- {
-  "day": "2026-12-06",
-  "time": "11:45",
-  "kind": "reel",
-  "title": "Google Gemini",
-  "brand": "google"
- },
- {
-  "day": "2026-12-06",
-  "time": "12:30",
-  "kind": "carousel",
-  "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-  "brand": ""
- },
- {
-  "day": "2026-12-06",
-  "time": "18:00",
-  "kind": "carousel",
-  "title": "How do I create a new presentation, document, or webpage in Gamma?",
-  "brand": ""
- },
- {
-  "day": "2026-12-06",
-  "time": "20:30",
-  "kind": "reel",
-  "title": "Google",
-  "brand": "google"
- },
- {
   "day": "2026-12-07",
   "time": "07:30",
   "kind": "reel",
@@ -515,6 +480,41 @@
   "time": "20:30",
   "kind": "reel",
   "title": "Suzu Transcribe",
+  "brand": ""
+ },
+ {
+  "day": "2026-12-21",
+  "time": "07:30",
+  "kind": "reel",
+  "title": "ChatGPT Help",
+  "brand": "openai"
+ },
+ {
+  "day": "2026-12-21",
+  "time": "11:45",
+  "kind": "reel",
+  "title": "ElevenLabs",
+  "brand": "elevenlabs"
+ },
+ {
+  "day": "2026-12-21",
+  "time": "12:30",
+  "kind": "carousel",
+  "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+  "brand": "anthropic"
+ },
+ {
+  "day": "2026-12-21",
+  "time": "18:00",
+  "kind": "carousel",
+  "title": "Using the new experience in the ChatGPT mobile app Learn how to use Home and More in the new ChatGPT mobile ex",
+  "brand": "openai"
+ },
+ {
+  "day": "2026-12-21",
+  "time": "20:30",
+  "kind": "reel",
+  "title": "Muse Realtime Voice",
   "brand": ""
  }
 ]
