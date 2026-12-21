@@ -1,19 +1,4 @@
 {
- "rox": {
-  "url": "https://www.talktorox.com/",
-  "description": "Track chronic illness symptoms and medications, view wearable data alongside your logs, and prepare reports for doctor visits with Rox.",
-  "date": "2026-11-21"
- },
- "storiara": {
-  "url": "",
-  "description": null,
-  "date": "2026-11-21"
- },
- "mailpipe": {
-  "url": "https://mailpipeai.com/",
-  "description": "Draft replies in Apple Mail with Codex CLI, DeepSeek Harness, Claude Code, OpenCode, OpenClaw, Hermes Agent. Open Mailpipe in the compose toolbar to generate, review and copy a reply.",
-  "date": "2026-11-21"
- },
  "promptpuncher": {
   "url": "https://www.promptpuncher.com/",
   "description": "Prompt Puncher is a free browser fighting game where AI CEOs throw hands. Fight as Elon Musk, Sam Altman, Mark Zuckerberg, and more. No downloads or signups required.",
@@ -538,5 +523,30 @@
   "url": "https://getwring.app/",
   "description": "New in Wring 2.0: redact secrets before you paste into AI. Plus JWT, JSON, regex, hashes, .env and more, all offline in your Mac menu bar.",
   "date": "2026-12-20"
+ },
+ "tarry": {
+  "url": "",
+  "description": null,
+  "date": "2026-12-21"
+ },
+ "morgenmcp": {
+  "url": "https://www.morgen.so/mcp",
+  "description": "Connect Claude, ChatGPT or Cursor to Morgen. Ask about your Google, Outlook and iCloud calendars, add tasks, and see your Todoist, Notion and ClickUp tasks.",
+  "date": "2026-12-21"
+ },
+ "fishaudiorealtime1mini": {
+  "url": "",
+  "description": null,
+  "date": "2026-12-21"
+ },
+ "perch": {
+  "url": "",
+  "description": null,
+  "date": "2026-12-21"
+ },
+ "notchone": {
+  "url": "https://notchone.app/",
+  "description": "Make the most of your Mac",
+  "date": "2026-12-21"
  }
 }

@@ -1,33 +1,5 @@
 [
   {
-    "tool": "ChatGPT Help",
-    "hook": "Sekme sekme gezmek bitiyor",
-    "pattern": "pain",
-    "spoken_hook": "Soru ayrı sekmede, iş ayrı sekmede mi?",
-    "cta": "Slayt hazırlayan arkadaşına gönder."
-  },
-  {
-    "tool": "Meta",
-    "hook": "Hayalini yaz, görsele dönüşsün",
-    "pattern": "question",
-    "spoken_hook": "Hayalini yazıp görsele çevirmek ister misin?",
-    "cta": "Yorumlara yaz: sen ilk ne üretirdin?"
-  },
-  {
-    "tool": "OpenAI",
-    "hook": "Menüde aramana gerek yok",
-    "pattern": "contrast",
-    "spoken_hook": "Özelliği menüde aramana gerek yok.",
-    "cta": "Kaydet, lazım olunca tekrar bakarsın."
-  },
-  {
-    "tool": "ChatGPT",
-    "hook": "Bu sohbet geçmişe düşmüyor",
-    "pattern": "curiosity",
-    "spoken_hook": "Bazı sohbetler geçmişe hiç düşmüyor, bak nasıl.",
-    "cta": "Yorumlara yaz: hangi konuda kullanırdın?"
-  },
-  {
     "tool": "Suzu Transcribe",
     "hook": "Notayı kulaktan çıkarmak bitiyor",
     "pattern": "pain",
@@ -68,5 +40,33 @@
     "pattern": "result",
     "spoken_hook": "Anlattığın videonun kurgusu kendiliğinden kuruluyor.",
     "cta": "Kaydet, kurgu günü lazım olur."
+  },
+  {
+    "tool": "ChatGPT",
+    "hook": "Formül yazmak şart değil",
+    "pattern": "contrast",
+    "spoken_hook": "Tabloyu düzenlemek için formül bilmen şart değil.",
+    "cta": "Yorumlara yaz: en çok hangi tabloyu temizlerdin?"
+  },
+  {
+    "tool": "Morgen MCP",
+    "hook": "Günün planı tek soruda",
+    "pattern": "result",
+    "spoken_hook": "Günün planını Claude'a sorman yetiyor.",
+    "cta": "Takvimi hep dolu olan freelancer arkadaşına gönder."
+  },
+  {
+    "tool": "NotchOne",
+    "hook": "Terminale dönmeden onay ver",
+    "pattern": "pain",
+    "spoken_hook": "Ajan onay beklerken terminale dönüp duruyor musun?",
+    "cta": "Yazılımcı arkadaşına gönder."
+  },
+  {
+    "tool": "NotchOne",
+    "hook": "Ajan onay bekliyor, sen yoksun",
+    "pattern": "pain",
+    "spoken_hook": "Ajan onay beklerken başka pencerede mi kalıyorsun?",
+    "cta": "Mac'li yazılımcıya gönder."
   }
 ]

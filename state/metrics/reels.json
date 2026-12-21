@@ -3366,5 +3366,44 @@
     "duration_sec": 23.6,
     "words": 37,
     "status": "produced"
+  },
+  {
+    "id": "2026-12-21_chatgpt",
+    "date": "2026-12-21",
+    "kind": "guide",
+    "tool": "ChatGPT",
+    "hook_pattern": "contrast",
+    "headline": "Formül yazmak şart değil",
+    "spoken_hook": "Tabloyu düzenlemek için formül bilmen şart değil.",
+    "cta": "Yorumlara yaz: en çok hangi tabloyu temizlerdin?",
+    "duration_sec": 23.3,
+    "words": 38,
+    "status": "produced"
+  },
+  {
+    "id": "2026-12-21_morgen-mcp",
+    "date": "2026-12-21",
+    "kind": "tool",
+    "tool": "Morgen MCP",
+    "hook_pattern": "result",
+    "headline": "Günün planı tek soruda",
+    "spoken_hook": "Günün planını Claude'a sorman yetiyor.",
+    "cta": "Takvimi hep dolu olan freelancer arkadaşına gönder.",
+    "duration_sec": 22.9,
+    "words": 39,
+    "status": "produced"
+  },
+  {
+    "id": "2026-12-21_notchone",
+    "date": "2026-12-21",
+    "kind": "tool",
+    "tool": "NotchOne",
+    "hook_pattern": "pain",
+    "headline": "Ajan onay bekliyor, sen yoksun",
+    "spoken_hook": "Ajan onay beklerken başka pencerede mi kalıyorsun?",
+    "cta": "Mac'li yazılımcıya gönder.",
+    "duration_sec": 11.9,
+    "words": 20,
+    "status": "produced"
   }
 ]
