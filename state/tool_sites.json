@@ -1,24 +1,4 @@
 {
- "promptpuncher": {
-  "url": "https://www.promptpuncher.com/",
-  "description": "Prompt Puncher is a free browser fighting game where AI CEOs throw hands. Fight as Elon Musk, Sam Altman, Mark Zuckerberg, and more. No downloads or signups required.",
-  "date": "2026-11-22"
- },
- "altercontacts": {
-  "url": "https://altercontacts.ai/",
-  "description": "A personal AI assistant for people whose business runs on client relationships. Talk to it after a meeting; it files what was said, notices who needs attention, and drafts the next move for you to approve.",
-  "date": "2026-11-22"
- },
- "glassmail": {
-  "url": "https://glassmail.app/",
-  "description": "A native Mac email app for Gmail, iCloud, Outlook, Yahoo and any IMAP account, with private AI that runs on your Mac. Free for 14 days, then pay once.",
-  "date": "2026-11-22"
- },
- "shipyard": {
-  "url": "https://www.shipyardmcp.com/",
-  "description": "Connect your stack once, then ship every product in an hour.",
-  "date": "2026-11-22"
- },
  "oovi": {
   "url": "",
   "description": null,
@@ -548,5 +528,25 @@
   "url": "https://notchone.app/",
   "description": "Make the most of your Mac",
   "date": "2026-12-21"
+ },
+ "lomra": {
+  "url": "",
+  "description": null,
+  "date": "2026-12-22"
+ },
+ "lakebrowser": {
+  "url": "",
+  "description": null,
+  "date": "2026-12-22"
+ },
+ "whatsup": {
+  "url": "https://www.satyx.dev/apps/whats-up",
+  "description": "Open source Activity Monitor for AI agents. Every process, traced to the harness, agent and model that started it.",
+  "date": "2026-12-22"
+ },
+ "tembobots": {
+  "url": "https://www.tembo.io/",
+  "description": "Bring your tools. Build your factory. Monitor your output. All in the cloud.",
+  "date": "2026-12-22"
  }
 }

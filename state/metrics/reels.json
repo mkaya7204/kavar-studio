@@ -3405,5 +3405,44 @@
     "duration_sec": 11.9,
     "words": 20,
     "status": "produced"
+  },
+  {
+    "id": "2026-12-22_google",
+    "date": "2026-12-22",
+    "kind": "guide",
+    "tool": "Google",
+    "hook_pattern": "question",
+    "headline": "Aramada yapay zekâ moduna gir",
+    "spoken_hook": "Google aramada yapay zekâ moduna nasıl girersin?",
+    "cta": "Yorumlara yaz: ilk ne sorardın?",
+    "duration_sec": 22.4,
+    "words": 38,
+    "status": "produced"
+  },
+  {
+    "id": "2026-12-22_whatsup",
+    "date": "2026-12-22",
+    "kind": "tool",
+    "tool": "WhatsUp",
+    "hook_pattern": "question",
+    "headline": "Hangi ajan ne kadar işlemci?",
+    "spoken_hook": "Hangi ajan ne kadar işlemci kullanıyor?",
+    "cta": "Kaydet, fan sesi artınca lazım olur.",
+    "duration_sec": 22.9,
+    "words": 41,
+    "status": "produced"
+  },
+  {
+    "id": "2026-12-22_tembo-bots",
+    "date": "2026-12-22",
+    "kind": "tool",
+    "tool": "Tembo Bots",
+    "hook_pattern": "contrast",
+    "headline": "Ajan kod yazar, sen onaylarsın",
+    "spoken_hook": "Kodu ajan yazıyor, sen sadece onaylıyorsun.",
+    "cta": "Ekip liderine gönder.",
+    "duration_sec": 11.1,
+    "words": 18,
+    "status": "produced"
   }
 ]

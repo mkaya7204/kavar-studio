@@ -1,33 +1,5 @@
 [
   {
-    "tool": "Suzu Transcribe",
-    "hook": "Notayı kulaktan çıkarmak bitiyor",
-    "pattern": "pain",
-    "spoken_hook": "Şarkının notasını hâlâ kulaktan mı çıkarıyorsun?",
-    "cta": "Kaydet, nota çıkarırken lazım olur."
-  },
-  {
-    "tool": "Copostr",
-    "hook": "Tek röportaj, çok içerik",
-    "pattern": "result",
-    "spoken_hook": "Sosyal medya içeriğin tek röportajdan çıkıyor.",
-    "cta": "Kaydet, içerik planlarken lazım."
-  },
-  {
-    "tool": "ChatGPT Help",
-    "hook": "Projelerin alt çubukta durabilir",
-    "pattern": "curiosity",
-    "spoken_hook": "Projelerin telefonda alt çubukta durabilir.",
-    "cta": "Sürekli proje kullanan arkadaşına gönder."
-  },
-  {
-    "tool": "Muse Realtime Voice",
-    "hook": "Sesli ajan iş yaparken susmuyor",
-    "pattern": "contrast",
-    "spoken_hook": "Sesli ajan iş yaparken de konuşuyor.",
-    "cta": "Yorumlara yaz: sesli ajanla ne yaptırırdın?"
-  },
-  {
     "tool": "Wring 2.0",
     "hook": "Sırları önce temizle",
     "pattern": "pain",
@@ -68,5 +40,33 @@
     "pattern": "pain",
     "spoken_hook": "Ajan onay beklerken başka pencerede mi kalıyorsun?",
     "cta": "Mac'li yazılımcıya gönder."
+  },
+  {
+    "tool": "Google",
+    "hook": "Aramada yapay zekâ moduna gir",
+    "pattern": "question",
+    "spoken_hook": "Google aramada yapay zekâ moduna nasıl girersin?",
+    "cta": "Yorumlara yaz: ilk ne sorardın?"
+  },
+  {
+    "tool": "WhatsUp",
+    "hook": "Mac'in fanı durmuyor mu?",
+    "pattern": "pain",
+    "spoken_hook": "Ajanlar çalışırken Mac'inin fanı durmuyor mu?",
+    "cta": "Kaydet, Mac ısındığında lazım olur."
+  },
+  {
+    "tool": "WhatsUp",
+    "hook": "Hangi ajan ne kadar işlemci?",
+    "pattern": "question",
+    "spoken_hook": "Hangi ajan ne kadar işlemci kullanıyor?",
+    "cta": "Kaydet, fan sesi artınca lazım olur."
+  },
+  {
+    "tool": "Tembo Bots",
+    "hook": "Ajan kod yazar, sen onaylarsın",
+    "pattern": "contrast",
+    "spoken_hook": "Kodu ajan yazıyor, sen sadece onaylıyorsun.",
+    "cta": "Ekip liderine gönder."
   }
 ]

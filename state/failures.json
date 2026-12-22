@@ -1,27 +1,5 @@
 [
  {
-  "date": "2026-10-22",
-  "stage": "reel",
-  "kind": "tool",
-  "item": "Dadan",
-  "rendered": true,
-  "host": "",
-  "outcome": "approved",
-  "categories": [],
-  "detail": ""
- },
- {
-  "date": "2026-10-22",
-  "stage": "reel",
-  "kind": "tool",
-  "item": "Archivist",
-  "rendered": true,
-  "host": "",
-  "outcome": "approved",
-  "categories": [],
-  "detail": ""
- },
- {
   "date": "2026-10-23",
   "stage": "reel",
   "kind": "guide",
@@ -5475,6 +5453,74 @@
   "item": "NotchOne",
   "rendered": true,
   "host": "notchone.app",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-12-22",
+  "stage": "reel",
+  "kind": "guide",
+  "item": "Google",
+  "rendered": true,
+  "host": "support.google.com",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-12-22",
+  "stage": "news",
+  "kind": "guide_carousel",
+  "item": "Get AI-powered responses with AI Mode in Google Search",
+  "rendered": true,
+  "host": "support.google.com",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-12-22",
+  "stage": "news",
+  "kind": "news",
+  "item": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning",
+  "rendered": true,
+  "host": "anthropic.com",
+  "outcome": "failed",
+  "categories": [
+   "other"
+  ],
+  "detail": "Slayt 3: görsel, '▶ VİDEO' rozetli bir video karesi. Oynamayan bir kare olduğu için yanlış görsel; slayt yalnızca metinle kalmalı.; Slayt 3 metni 'Devre kartı denemesi' videoya dayanıyor. Görsel kalkınca metin yine doğru kalıyor, kaynakla uyumlu."
+ },
+ {
+  "date": "2026-12-22",
+  "stage": "news",
+  "kind": "news",
+  "item": "Claude Opus 5.6 and Sonnet 5.6 come with artifacts called 3D Builds, which let users edit and share 3D models that can b",
+  "rendered": true,
+  "host": "support.claude.com",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-12-22",
+  "stage": "reel",
+  "kind": "tool",
+  "item": "WhatsUp",
+  "rendered": true,
+  "host": "satyx.dev",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-12-22",
+  "stage": "reel",
+  "kind": "tool",
+  "item": "Tembo Bots",
+  "rendered": true,
+  "host": "tembo.io",
   "outcome": "approved",
   "categories": [],
   "detail": ""
