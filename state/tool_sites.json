@@ -1,19 +1,4 @@
 {
- "oovi": {
-  "url": "",
-  "description": null,
-  "date": "2026-11-23"
- },
- "teaserkit": {
-  "url": "https://teaserkit.com/",
-  "description": "Your coding agent directs your launch video: a concept, a house style, a human-made song cut to the beat and a quality check, so it doesn",
-  "date": "2026-11-23"
- },
- "squint": {
-  "url": "https://heysquint.com/",
-  "description": "Press a hotkey, drag a box around anything on your screen, and the answer starts streaming in beside it within moments. No switching apps, no chat window.",
-  "date": "2026-11-23"
- },
  "gauthpersonalstudyagent": {
   "url": "",
   "description": null,
@@ -548,5 +533,15 @@
   "url": "https://www.tembo.io/",
   "description": "Bring your tools. Build your factory. Monitor your output. All in the cloud.",
   "date": "2026-12-22"
+ },
+ "pointy": {
+  "url": "https://trypointy.online/",
+  "description": "All day there are moments when you want to ask about something you're looking at. Now you can, right where it is, without switching apps or copy-pasting.",
+  "date": "2026-12-23"
+ },
+ "tinctai": {
+  "url": "https://www.tinct.ai/",
+  "description": "Tinct: the personalized pages that finally get built. An on-brand page for every ad, segment and account, from your campaigns.",
+  "date": "2026-12-23"
  }
 }

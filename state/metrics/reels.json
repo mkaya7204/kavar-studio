@@ -3444,5 +3444,44 @@
     "duration_sec": 11.1,
     "words": 18,
     "status": "produced"
+  },
+  {
+    "id": "2026-12-23_google-search",
+    "date": "2026-12-23",
+    "kind": "guide",
+    "tool": "Google Search",
+    "hook_pattern": "result",
+    "headline": "Shorts'ta gördüğünü hemen ara",
+    "spoken_hook": "Shorts'ta gördüğün şeyi hemen aratabilirsin.",
+    "cta": "Yorumlara yaz: neyi aratırdın?",
+    "duration_sec": 23.4,
+    "words": 36,
+    "status": "produced"
+  },
+  {
+    "id": "2026-12-23_pointy",
+    "date": "2026-12-23",
+    "kind": "tool",
+    "tool": "Pointy",
+    "hook_pattern": "pain",
+    "headline": "Her soru için ekran görüntüsü?",
+    "spoken_hook": "Yapay zekâya sormak için hâlâ ekran görüntüsü mü alıyorsun?",
+    "cta": "Kaydet, uzun sözleşme okurken lazım olur.",
+    "duration_sec": 25.0,
+    "words": 42,
+    "status": "produced"
+  },
+  {
+    "id": "2026-12-23_tinct-ai",
+    "date": "2026-12-23",
+    "kind": "tool",
+    "tool": "Tinct AI",
+    "hook_pattern": "result",
+    "headline": "Sayfa taslağı sohbetle geliyor",
+    "spoken_hook": "Reklamın açılış sayfasının ilk taslağını sohbetle isteyebilirsin.",
+    "cta": "Pazarlamacı arkadaşına gönder.",
+    "duration_sec": 12.8,
+    "words": 17,
+    "status": "produced"
   }
 ]

@@ -1,26 +1,5 @@
 [
   {
-    "tool": "Wring 2.0",
-    "hook": "Sırları önce temizle",
-    "pattern": "pain",
-    "spoken_hook": "Sırlarını yapay zekâya yapıştırma, önce temizle.",
-    "cta": "Yazılımcı arkadaşına gönder."
-  },
-  {
-    "tool": "ElevenLabs",
-    "hook": "Kurguyu yapay zekâ kuruyor",
-    "pattern": "result",
-    "spoken_hook": "Anlattığın videonun kurgusu kendiliğinden kuruluyor.",
-    "cta": "Kaydet, kurgu günü lazım olur."
-  },
-  {
-    "tool": "ChatGPT",
-    "hook": "Formül yazmak şart değil",
-    "pattern": "contrast",
-    "spoken_hook": "Tabloyu düzenlemek için formül bilmen şart değil.",
-    "cta": "Yorumlara yaz: en çok hangi tabloyu temizlerdin?"
-  },
-  {
     "tool": "Morgen MCP",
     "hook": "Günün planı tek soruda",
     "pattern": "result",
@@ -68,5 +47,26 @@
     "pattern": "contrast",
     "spoken_hook": "Kodu ajan yazıyor, sen sadece onaylıyorsun.",
     "cta": "Ekip liderine gönder."
+  },
+  {
+    "tool": "Google Search",
+    "hook": "Shorts'ta gördüğünü hemen ara",
+    "pattern": "result",
+    "spoken_hook": "Shorts'ta gördüğün şeyi hemen aratabilirsin.",
+    "cta": "Yorumlara yaz: neyi aratırdın?"
+  },
+  {
+    "tool": "Pointy",
+    "hook": "Her soru için ekran görüntüsü?",
+    "pattern": "pain",
+    "spoken_hook": "Yapay zekâya sormak için hâlâ ekran görüntüsü mü alıyorsun?",
+    "cta": "Kaydet, uzun sözleşme okurken lazım olur."
+  },
+  {
+    "tool": "Tinct AI",
+    "hook": "Reklam sayfan sohbetle hazır",
+    "pattern": "result",
+    "spoken_hook": "Reklamın açılış sayfasını sohbetle hazırlayabilirsin.",
+    "cta": "Pazarlamacı arkadaşına gönder."
   }
 ]
