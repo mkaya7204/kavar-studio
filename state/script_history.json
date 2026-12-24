@@ -1,72 +1,72 @@
 [
   {
-    "tool": "Morgen MCP",
-    "hook": "Günün planı tek soruda",
+    "tool": "ChatGPT",
+    "hook": "Resmin istediğin yeri değişiyor",
     "pattern": "result",
-    "spoken_hook": "Günün planını Claude'a sorman yetiyor.",
-    "cta": "Takvimi hep dolu olan freelancer arkadaşına gönder."
+    "spoken_hook": "Resimde istediğin noktayı yazıyla değiştirebilirsin.",
+    "cta": "Kaydet, lazım olur."
   },
   {
-    "tool": "NotchOne",
-    "hook": "Terminale dönmeden onay ver",
-    "pattern": "pain",
-    "spoken_hook": "Ajan onay beklerken terminale dönüp duruyor musun?",
-    "cta": "Yazılımcı arkadaşına gönder."
+    "tool": "Muse Glimmer 1.5",
+    "hook": "Meta yerel modeli açtı",
+    "pattern": "news",
+    "spoken_hook": "Meta, bilgisayarında çalışan bir yapay zekâ modeli yayımladı.",
+    "cta": "Yorumlara yaz: yerelde ne çalıştırırdın?"
   },
   {
-    "tool": "NotchOne",
-    "hook": "Ajan onay bekliyor, sen yoksun",
-    "pattern": "pain",
-    "spoken_hook": "Ajan onay beklerken başka pencerede mi kalıyorsun?",
-    "cta": "Mac'li yazılımcıya gönder."
-  },
-  {
-    "tool": "Google",
-    "hook": "Aramada yapay zekâ moduna gir",
+    "tool": "Muse Glimmer 1.5",
+    "hook": "Yapay zekâ internetsiz olur mu?",
     "pattern": "question",
-    "spoken_hook": "Google aramada yapay zekâ moduna nasıl girersin?",
-    "cta": "Yorumlara yaz: ilk ne sorardın?"
+    "spoken_hook": "Yapay zekâ internet olmadan çalışır mı?",
+    "cta": "Kod deneyen geliştiriciye gönder."
   },
   {
-    "tool": "WhatsUp",
-    "hook": "Mac'in fanı durmuyor mu?",
-    "pattern": "pain",
-    "spoken_hook": "Ajanlar çalışırken Mac'inin fanı durmuyor mu?",
-    "cta": "Kaydet, Mac ısındığında lazım olur."
+    "tool": "Inferrax",
+    "hook": "95B model, 23 GiB RAM'de",
+    "pattern": "number",
+    "spoken_hook": "95 milyarlık model, Mac'te yaklaşık 23 gigabayt RAM'e sığıyor.",
+    "cta": "Yorumlara yaz: hangi modeli çalıştırırdın?"
   },
   {
-    "tool": "WhatsUp",
-    "hook": "Hangi ajan ne kadar işlemci?",
-    "pattern": "question",
-    "spoken_hook": "Hangi ajan ne kadar işlemci kullanıyor?",
-    "cta": "Kaydet, fan sesi artınca lazım olur."
-  },
-  {
-    "tool": "Tembo Bots",
-    "hook": "Ajan kod yazar, sen onaylarsın",
+    "tool": "Inferrax",
+    "hook": "Model RAM'e komple yüklenmiyor",
     "pattern": "contrast",
-    "spoken_hook": "Kodu ajan yazıyor, sen sadece onaylıyorsun.",
-    "cta": "Ekip liderine gönder."
+    "spoken_hook": "Dev model RAM'e komple yüklenmeden çalışıyor.",
+    "cta": "Kaydet, Mac'inde denersen lazım olur."
   },
   {
-    "tool": "Google Search",
-    "hook": "Shorts'ta gördüğünü hemen ara",
-    "pattern": "result",
-    "spoken_hook": "Shorts'ta gördüğün şeyi hemen aratabilirsin.",
-    "cta": "Yorumlara yaz: neyi aratırdın?"
-  },
-  {
-    "tool": "Pointy",
-    "hook": "Her soru için ekran görüntüsü?",
+    "tool": "lowb",
+    "hook": "API sitesi kapalı çıkıyor",
     "pattern": "pain",
-    "spoken_hook": "Yapay zekâya sormak için hâlâ ekran görüntüsü mü alıyorsun?",
-    "cta": "Kaydet, uzun sözleşme okurken lazım olur."
+    "spoken_hook": "Seçtiğin API aktarım sitesi kapalı çıkıyor mu?",
+    "cta": "Kaydet, site seçerken lazım olur."
   },
   {
-    "tool": "Tinct AI",
-    "hook": "Reklam sayfan sohbetle hazır",
-    "pattern": "result",
-    "spoken_hook": "Reklamın açılış sayfasını sohbetle hazırlayabilirsin.",
-    "cta": "Pazarlamacı arkadaşına gönder."
+    "tool": "Osaurus for iPhone and iPad",
+    "hook": "Ajan dosyana izinsiz dokunmuyor",
+    "pattern": "contrast",
+    "spoken_hook": "Yapay zekâ ajanı dosyanı değiştirmeden önce sana soruyor.",
+    "cta": "Sözleşme okuyan avukat arkadaşına gönder."
+  },
+  {
+    "tool": "Things MCP",
+    "hook": "Görev eklemek için uygulama açma",
+    "pattern": "contrast",
+    "spoken_hook": "Görev eklemek için uygulamayı açman gerekmiyor.",
+    "cta": "Things kullanan arkadaşına gönder."
+  },
+  {
+    "tool": "Things MCP",
+    "hook": "Görevlerini AI düzenlesin mi?",
+    "pattern": "question",
+    "spoken_hook": "Görevlerini yapay zekâ düzenlese ister miydin?",
+    "cta": "Kaydet, lazım olur."
+  },
+  {
+    "tool": "Statefold",
+    "hook": "Kodu telefondan onaylıyorsun",
+    "pattern": "curiosity",
+    "spoken_hook": "Kod değişikliğini telefondan inceleyip onaylayabiliyorsun.",
+    "cta": "Geliştirici arkadaşına gönder."
   }
 ]

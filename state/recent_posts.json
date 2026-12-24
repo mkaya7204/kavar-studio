@@ -1,40 +1,5 @@
 [
  {
-  "day": "2026-12-10",
-  "time": "07:30",
-  "kind": "reel",
-  "title": "Microsoft",
-  "brand": "microsoft"
- },
- {
-  "day": "2026-12-10",
-  "time": "11:45",
-  "kind": "reel",
-  "title": "ChatGPT",
-  "brand": "openai"
- },
- {
-  "day": "2026-12-10",
-  "time": "12:30",
-  "kind": "carousel",
-  "title": "Nano Banana 3 brings precise creative control to your images",
-  "brand": ""
- },
- {
-  "day": "2026-12-10",
-  "time": "18:00",
-  "kind": "carousel",
-  "title": "When should I use web search, extended thinking, and research?",
-  "brand": "anthropic"
- },
- {
-  "day": "2026-12-10",
-  "time": "20:30",
-  "kind": "reel",
-  "title": "Aux Browser",
-  "brand": ""
- },
- {
   "day": "2026-12-11",
   "time": "11:45",
   "kind": "reel",
@@ -516,5 +481,40 @@
   "kind": "reel",
   "title": "Pointy",
   "brand": ""
+ },
+ {
+  "day": "2026-12-25",
+  "time": "07:30",
+  "kind": "reel",
+  "title": "ChatGPT",
+  "brand": "openai"
+ },
+ {
+  "day": "2026-12-25",
+  "time": "11:45",
+  "kind": "reel",
+  "title": "Statefold",
+  "brand": ""
+ },
+ {
+  "day": "2026-12-25",
+  "time": "12:30",
+  "kind": "carousel",
+  "title": "70 of our most helpful tips and prompts of 2026",
+  "brand": ""
+ },
+ {
+  "day": "2026-12-25",
+  "time": "18:00",
+  "kind": "carousel",
+  "title": "Introduction to the Gamma Dashboard",
+  "brand": ""
+ },
+ {
+  "day": "2026-12-25",
+  "time": "20:30",
+  "kind": "reel",
+  "title": "Osaurus for iPhone and iPad",
+  "brand": "apple"
  }
 ]

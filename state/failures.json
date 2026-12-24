@@ -1,236 +1,5 @@
 [
  {
-  "date": "2026-10-24",
-  "stage": "reel",
-  "kind": "guide",
-  "item": "Google",
-  "rendered": true,
-  "host": "workspaceupdates.googleblog.com",
-  "outcome": "approved",
-  "categories": [],
-  "detail": ""
- },
- {
-  "date": "2026-10-24",
-  "stage": "news",
-  "kind": "news",
-  "item": "See what 5 builders are making with Gemini 4 Argon",
-  "rendered": true,
-  "host": "blog.google",
-  "outcome": "approved",
-  "categories": [],
-  "detail": ""
- },
- {
-  "date": "2026-10-24",
-  "stage": "news",
-  "kind": "news",
-  "item": "Flint-interactive: A language for creating interactive data visualizations",
-  "rendered": true,
-  "host": "microsoft.com",
-  "outcome": "approved",
-  "categories": [],
-  "detail": ""
- },
- {
-  "date": "2026-10-24",
-  "stage": "reel",
-  "kind": "guide",
-  "item": "Google",
-  "rendered": true,
-  "host": "workspaceupdates.googleblog.com",
-  "outcome": "failed",
-  "categories": [
-   "no_proof"
-  ],
-  "detail": "Kanıt görseli sıradan bir Gmail gelen kutusu. Başlık 'Maillerden görev listesi çıkıyor' diyor ama ekranda görev listesi, AI Inbox ekranı ya da çıktısı yok. Kenar çubuğundaki küçük 'AI Inbox' satırı vaadi kanıtlamıyor. Kanıt, vaadi göstermiyor.; Kapak ve kanca yanıltıcı. Özellik yalnızca ABD'de, EN-U"
- },
- {
-  "date": "2026-10-24",
-  "stage": "reel",
-  "kind": "guide",
-  "item": "Google",
-  "rendered": true,
-  "host": "workspaceupdates.googleblog.com",
-  "outcome": "failed",
-  "categories": [
-   "cut_text"
-  ],
-  "detail": "görsel kenardan kesik (ölçüldü: [8.0, 8.25, 8.5, 8.75, 9.0, 12.0] s); kesik yazı kabul edilmez, görseli bütün gösteren başka bir görsel seç"
- },
- {
-  "date": "2026-10-24",
-  "stage": "reel",
-  "kind": "guide",
-  "item": "Google Workspace",
-  "rendered": true,
-  "host": "workspaceupdates.googleblog.com",
-  "outcome": "failed",
-  "categories": [
-   "no_proof",
-   "cut_text",
-   "facts"
-  ],
-  "detail": "Kanıt görseli vaadi göstermiyor: 'Instructions / Enter stock symbol in cell B4' ve 'GOOG' içeren bir hisse şablonu parçası. Gemini paneli, soru, cevap veya grafik yok; yalnızca araç çubuğunda küçük bir yıldız simgesi var.; Görsel kesik: 'Alphabet In' yazısı ve '<< optionally, enter' metni kenarda ya"
- },
- {
-  "date": "2026-10-24",
-  "stage": "reel",
-  "kind": "guide",
-  "item": "Google Workspace",
-  "rendered": true,
-  "host": "workspaceupdates.googleblog.com",
-  "outcome": "failed",
-  "categories": [
-   "cut_text"
-  ],
-  "detail": "görsel kenardan kesik (ölçüldü: [1.25, 8.25, 8.5, 8.75, 9.0, 9.25] s); kesik yazı kabul edilmez, görseli bütün gösteren başka bir görsel seç"
- },
- {
-  "date": "2026-10-24",
-  "stage": "reel",
-  "kind": "guide",
-  "item": "Google",
-  "rendered": true,
-  "host": "workspaceupdates.googleblog.com",
-  "outcome": "approved",
-  "categories": [],
-  "detail": ""
- },
- {
-  "date": "2026-10-24",
-  "stage": "news",
-  "kind": "news",
-  "item": "See what 5 builders are making with Gemini 4 Argon",
-  "rendered": true,
-  "host": "blog.google",
-  "outcome": "approved",
-  "categories": [],
-  "detail": ""
- },
- {
-  "date": "2026-10-24",
-  "stage": "news",
-  "kind": "news",
-  "item": "Flint-interactive: A language for creating interactive data visualizations",
-  "rendered": true,
-  "host": "microsoft.com",
-  "outcome": "approved",
-  "categories": [],
-  "detail": ""
- },
- {
-  "date": "2026-10-24",
-  "stage": "reel",
-  "kind": "tool",
-  "item": "MOVO AI",
-  "rendered": true,
-  "host": "movoai.pro",
-  "outcome": "failed",
-  "categories": [
-   "cut_text"
-  ],
-  "detail": "görsel kenardan kesik (ölçüldü: [7.25, 7.5, 7.75, 8.0, 8.25, 8.5] s); kesik yazı kabul edilmez, görseli bütün gösteren başka bir görsel seç"
- },
- {
-  "date": "2026-10-24",
-  "stage": "reel",
-  "kind": "tool",
-  "item": "ShogunAI",
-  "rendered": true,
-  "host": "shogunai.si",
-  "outcome": "approved",
-  "categories": [],
-  "detail": ""
- },
- {
-  "date": "2026-10-24",
-  "stage": "reel",
-  "kind": "tool",
-  "item": "DotMD",
-  "rendered": false,
-  "host": "getdotmd.com",
-  "outcome": "failed",
-  "categories": [
-   "claude_empty"
-  ],
-  "detail": "editor gave no verdict (success, is_error=True: You've hit your session limit · resets 11:10am (Europe/Istanbul))"
- },
- {
-  "date": "2026-10-24",
-  "stage": "reel",
-  "kind": "tool",
-  "item": "-",
-  "rendered": false,
-  "host": "",
-  "outcome": "failed",
-  "categories": [
-   "other"
-  ],
-  "detail": "  ✖ Product Hunt Visual Launch Editor — https://www.producthunt.com/products/producthunt    ✖ FLUX 3 Max — https://www.producthunt.com/products/fal-ai    ✖ Truffle — https://www.producthunt.com/products/truffle-music-tag-editor    ✖ Inyon — https://www.producthunt.com/products/inyon    ✖ Termi Proto"
- },
- {
-  "date": "2026-10-24",
-  "stage": "reel",
-  "kind": "guide",
-  "item": "-",
-  "rendered": false,
-  "host": "",
-  "outcome": "failed",
-  "categories": [
-   "claude_empty",
-   "off_concept"
-  ],
-  "detail": "o carousel (success, is_error=True, exit 1: You've hit your session limit · resets 11:10am (Europe/Istanbul)). [article] 'networkidle' not reached; continuing [carousel_writer] Writing with `claude -p`... [carousel_writer] claude -p returned no carousel (success, is_error=True, exit 1: You've hit yo"
- },
- {
-  "date": "2026-10-24",
-  "stage": "reel",
-  "kind": "guide",
-  "item": "-",
-  "rendered": false,
-  "host": "",
-  "outcome": "failed",
-  "categories": [
-   "claude_empty",
-   "off_concept"
-  ],
-  "detail": "10am (Europe/Istanbul)). [article] workspaceupdates.googleblog.com answered 429; reading it through the reader [article] 'networkidle' not reached; continuing [carousel_writer] Writing with `claude -p`... [carousel_writer] claude -p returned no carousel (success, is_error=True, exit 1: You've hit yo"
- },
- {
-  "date": "2026-10-24",
-  "stage": "reel",
-  "kind": "tool",
-  "item": "myPip",
-  "rendered": true,
-  "host": "mypip.dev",
-  "outcome": "approved",
-  "categories": [],
-  "detail": ""
- },
- {
-  "date": "2026-10-24",
-  "stage": "reel",
-  "kind": "tool",
-  "item": "Canva Craft",
-  "rendered": true,
-  "host": "canva.com",
-  "outcome": "approved",
-  "categories": [],
-  "detail": ""
- },
- {
-  "date": "2026-10-24",
-  "stage": "reel",
-  "kind": "guide",
-  "item": "Google Workspace",
-  "rendered": true,
-  "host": "workspaceupdates.googleblog.com",
-  "outcome": "approved",
-  "categories": [],
-  "detail": ""
- },
- {
   "date": "2026-10-25",
   "stage": "reel",
   "kind": "guide",
@@ -5510,6 +5279,101 @@
   "item": "Tinct AI",
   "rendered": true,
   "host": "tinct.ai",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-12-24",
+  "stage": "reel",
+  "kind": "guide",
+  "item": "Suno",
+  "rendered": true,
+  "host": "suno.com",
+  "outcome": "failed",
+  "categories": [
+   "no_proof",
+   "price"
+  ],
+  "detail": "Kapak başlığı \"Premier'a yeni Actions menüsü\" belirsiz ve yanıltıcı: Premier bir Suno planı, ama başlık Adobe Premiere gibi bir ürün adı okunuyor. Plan adı tek başına başlığın öznesi olmuş, ürün/ne işe yaradığı yok.; Kanca zayıf: vaat bir fayda değil, plan duyurusu. Seçilen kanca, hook_candidates iç"
+ },
+ {
+  "date": "2026-12-24",
+  "stage": "reel",
+  "kind": "guide",
+  "item": "ChatGPT",
+  "rendered": true,
+  "host": "help.openai.com",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-12-24",
+  "stage": "news",
+  "kind": "guide_carousel",
+  "item": "Images in ChatGPT Learn how to create, edit, save, and manage images with ChatGPT Images.",
+  "rendered": false,
+  "host": "help.openai.com",
+  "outcome": "failed",
+  "categories": [
+   "other"
+  ],
+  "detail": "CaptureError: no Claude source wrote a valid news carousel (news mode has no mock)"
+ },
+ {
+  "date": "2026-12-24",
+  "stage": "news",
+  "kind": "guide_carousel",
+  "item": "Introduction to the Gamma Dashboard",
+  "rendered": true,
+  "host": "help.gamma.app",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-12-24",
+  "stage": "news",
+  "kind": "news",
+  "item": "70 of our most helpful tips and prompts of 2026",
+  "rendered": true,
+  "host": "blog.google",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-12-24",
+  "stage": "reel",
+  "kind": "tool",
+  "item": "lowb",
+  "rendered": true,
+  "host": "lowb.cc",
+  "outcome": "failed",
+  "categories": [
+   "price"
+  ],
+  "detail": "Aracın asıl işi fiyat karşılaştırması: kaynakta kart/hesap fiyatları, en düşük fiyat ve 90 günlük fiyat geçmişi öne çıkıyor. Sayfa politikası fiyatı yasakladığı için Reel bu işi çıkarıp aracı 'API aktarım sitesi izleyen panel' diye sunuyor. Bu, aracı eksik ve yanıltıcı anlatıyor.; Konu yapay zekâ ar"
+ },
+ {
+  "date": "2026-12-24",
+  "stage": "reel",
+  "kind": "tool",
+  "item": "Osaurus for iPhone and iPad",
+  "rendered": true,
+  "host": "osaurus.ai",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-12-24",
+  "stage": "reel",
+  "kind": "tool",
+  "item": "Statefold",
+  "rendered": true,
+  "host": "statefold.sh",
   "outcome": "approved",
   "categories": [],
   "detail": ""

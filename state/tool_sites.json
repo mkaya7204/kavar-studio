@@ -1,29 +1,4 @@
 {
- "gauthpersonalstudyagent": {
-  "url": "",
-  "description": null,
-  "date": "2026-11-24"
- },
- "maiimage27": {
-  "url": "https://microsoft.ai/models/mai-image-2-7/",
-  "description": null,
-  "date": "2026-11-24"
- },
- "hydrilla": {
-  "url": "https://www.hydrilla.ai/",
-  "description": "Hydrilla is built for creators, studios, and teams who need fast generation of production-ready 3D assets for games, film, architecture, and digital products.",
-  "date": "2026-11-24"
- },
- "ashwa": {
-  "url": "",
-  "description": null,
-  "date": "2026-11-24"
- },
- "plango": {
-  "url": "https://installplango.com/",
-  "description": "Plango checks your computer's security settings, installed apps, internet connections, and AI agents, MCP servers, plugins, and skills in plain English.",
-  "date": "2026-11-24"
- },
  "willowios20": {
   "url": "",
   "description": null,
@@ -543,5 +518,50 @@
   "url": "https://www.tinct.ai/",
   "description": "Tinct: the personalized pages that finally get built. An on-brand page for every ad, segment and account, from your campaigns.",
   "date": "2026-12-23"
+ },
+ "playyy": {
+  "url": "",
+  "description": null,
+  "date": "2026-12-24"
+ },
+ "yolearnlivetutor": {
+  "url": "",
+  "description": null,
+  "date": "2026-12-24"
+ },
+ "devinforiphoneandipad": {
+  "url": "",
+  "description": null,
+  "date": "2026-12-24"
+ },
+ "museglimmer15": {
+  "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+  "description": "Muse Glimmer 1.5 is a 30-billion-parameter dense multimodal language model that achieves best-in-class agentic and coding performance on a Mac or PC with a single consumer GPU.",
+  "date": "2026-12-24"
+ },
+ "osaurusforiphoneandipad": {
+  "url": "https://osaurus.ai/",
+  "description": "Osaurus brings AI agents, memory, tools, and workflows to your Mac or Windows PC. Run local models or connect to the cloud. Own your AI.",
+  "date": "2026-12-24"
+ },
+ "thingsmcp": {
+  "url": "https://culturedcode.com/things/support/articles/8842121/",
+  "description": "Connect AI apps to Things so that they can create and manage your to-dos. A powerful local MCP is available for Mac, and a cloud MCP is available for iOS and AI assistants.",
+  "date": "2026-12-24"
+ },
+ "bob": {
+  "url": "",
+  "description": null,
+  "date": "2026-12-24"
+ },
+ "axiommcp": {
+  "url": "",
+  "description": null,
+  "date": "2026-12-24"
+ },
+ "statefold": {
+  "url": "https://statefold.sh/",
+  "description": "Run Claude Code, Codex and other coding agents in the cloud, on the plan you already pay for.",
+  "date": "2026-12-24"
  }
 }

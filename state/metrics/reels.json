@@ -3483,5 +3483,70 @@
     "duration_sec": 12.8,
     "words": 17,
     "status": "produced"
+  },
+  {
+    "id": "2026-12-24_suno",
+    "date": "2026-12-24",
+    "kind": "guide",
+    "tool": "Suno",
+    "hook_pattern": "result",
+    "headline": "Premier'a yeni Actions menüsü",
+    "spoken_hook": "Premier ve Platinum kullanıcılarına yeni bir menü geldi.",
+    "cta": "Yorumlara yaz: hangi sesi ayırırdın?",
+    "duration_sec": 23.1,
+    "words": 36,
+    "status": "rejected: Kapak başlığı \"Premier'a yeni Actions menüsü\" belirsiz ve yanıltıcı: Premier bir Suno planı, ama başlık Adobe Premiere gibi bir ürün adı okunuyor. Plan adı tek başına başlığın öznesi olmuş, ürün/ne işe yaradığı yok.; Kanca zayıf: vaat bir fayda değil, plan duyurusu. Seçilen kanca, hook_candidates içindeki en iyi adayla (\"Şarkıyı parçalarına ayır\") uyuşmuyor. Kanıt görseli (Extract / parça ayırma paneli) başlıktan çok bu adayı kanıtlıyor.; Üçlü kanca: konuşulan ilk cümle (\"yeni bir menü geldi\") ile başlık aynı şeyi söylüyor ama ikisi de neyin geldiğini (Suno Studio, parça ayırma) söylemiyor. İzleyici ilk 3 saniyede konuyu anlamıyor."
+  },
+  {
+    "id": "2026-12-24_chatgpt",
+    "date": "2026-12-24",
+    "kind": "guide",
+    "tool": "ChatGPT",
+    "hook_pattern": "result",
+    "headline": "Resmin istediğin yeri değişiyor",
+    "spoken_hook": "Resimde istediğin noktayı yazıyla değiştirebilirsin.",
+    "cta": "Kaydet, lazım olur.",
+    "duration_sec": 23.9,
+    "words": 36,
+    "status": "produced"
+  },
+  {
+    "id": "2026-12-24_lowb",
+    "date": "2026-12-24",
+    "kind": "tool",
+    "tool": "lowb",
+    "hook_pattern": "pain",
+    "headline": "API sitesi kapalı çıkıyor",
+    "spoken_hook": "Seçtiğin API aktarım sitesi kapalı çıkıyor mu?",
+    "cta": "Kaydet, site seçerken lazım olur.",
+    "duration_sec": 22.6,
+    "words": 40,
+    "status": "rejected: Aracın asıl işi fiyat karşılaştırması: kaynakta kart/hesap fiyatları, en düşük fiyat ve 90 günlük fiyat geçmişi öne çıkıyor. Sayfa politikası fiyatı yasakladığı için Reel bu işi çıkarıp aracı 'API aktarım sitesi izleyen panel' diye sunuyor. Bu, aracı eksik ve yanıltıcı anlatıyor.; Konu yapay zekâ aracı değil. Bu bir fiyat ve stok takip sitesi. Kaynağı ChatGPT/Claude hesaplarını ve kodlarını satan küçük mağazalara, yani 'hazır hesap', 'şarj' ve 'CDK' satışlarına bağlanıyor. #yapayzeka ve #aitools etiketleri bu yüzden hatalı.; Kalan içerik ince: tek bir sayaç (235 / 272) ve 'izleniyor' cümleleri. Cover'ın vaadi 'API sitesi kapalı çıkıyor' ama Reel hangi sitenin kapalı olduğunu ya da ne yapılacağını göstermiyor."
+  },
+  {
+    "id": "2026-12-24_osaurus-for-iphone-and-ipad",
+    "date": "2026-12-24",
+    "kind": "tool",
+    "tool": "Osaurus for iPhone and iPad",
+    "hook_pattern": "contrast",
+    "headline": "Ajan dosyana izinsiz dokunmuyor",
+    "spoken_hook": "Yapay zekâ ajanı dosyanı değiştirmeden önce sana soruyor.",
+    "cta": "Sözleşme okuyan avukat arkadaşına gönder.",
+    "duration_sec": 24.5,
+    "words": 40,
+    "status": "produced"
+  },
+  {
+    "id": "2026-12-24_statefold",
+    "date": "2026-12-24",
+    "kind": "tool",
+    "tool": "Statefold",
+    "hook_pattern": "curiosity",
+    "headline": "Kodu telefondan onaylıyorsun",
+    "spoken_hook": "Kod değişikliğini telefondan inceleyip onaylayabiliyorsun.",
+    "cta": "Geliştirici arkadaşına gönder.",
+    "duration_sec": 12.0,
+    "words": 15,
+    "status": "produced"
   }
 ]
