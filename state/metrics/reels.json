@@ -3548,5 +3548,44 @@
     "duration_sec": 12.0,
     "words": 15,
     "status": "produced"
+  },
+  {
+    "id": "2026-12-25_suno",
+    "date": "2026-12-25",
+    "kind": "guide",
+    "tool": "Suno",
+    "hook_pattern": "result",
+    "headline": "Stem ayırma artık menüde",
+    "spoken_hook": "Stem ayırma artık menüde.",
+    "cta": "Yorumlara yaz: hangi şarkıyı ayırırdın?",
+    "duration_sec": 20.2,
+    "words": 38,
+    "status": "produced"
+  },
+  {
+    "id": "2026-12-25_fastdive",
+    "date": "2026-12-25",
+    "kind": "tool",
+    "tool": "Fastdive",
+    "hook_pattern": "question",
+    "headline": "Mac'in yanlış şey silerse?",
+    "spoken_hook": "Sesle yönettiğin Mac yanlış şeyi silerse ne olur?",
+    "cta": "Kaydet, Mac'te denerken lazım olur.",
+    "duration_sec": 21.5,
+    "words": 40,
+    "status": "produced"
+  },
+  {
+    "id": "2026-12-25_21st",
+    "date": "2026-12-25",
+    "kind": "tool",
+    "tool": "21st",
+    "hook_pattern": "contrast",
+    "headline": "Tasarım tarifi yerine yorum",
+    "spoken_hook": "Uzun tarif yazma, tasarıma yorum bırak.",
+    "cta": "Tasarımcı arkadaşına gönder.",
+    "duration_sec": 11.8,
+    "words": 18,
+    "status": "produced"
   }
 ]

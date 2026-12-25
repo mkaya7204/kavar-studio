@@ -1,33 +1,5 @@
 [
  {
-  "day": "2026-12-11",
-  "time": "11:45",
-  "kind": "reel",
-  "title": "Muse",
-  "brand": ""
- },
- {
-  "day": "2026-12-11",
-  "time": "12:30",
-  "kind": "carousel",
-  "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
-  "brand": ""
- },
- {
-  "day": "2026-12-11",
-  "time": "18:00",
-  "kind": "carousel",
-  "title": "7 ways to take the stress out of wedding planning with Gemini",
-  "brand": "google"
- },
- {
-  "day": "2026-12-11",
-  "time": "20:30",
-  "kind": "reel",
-  "title": "MRNote",
-  "brand": ""
- },
- {
   "day": "2026-12-12",
   "time": "07:30",
   "kind": "reel",
@@ -516,5 +488,40 @@
   "kind": "reel",
   "title": "Osaurus for iPhone and iPad",
   "brand": "apple"
+ },
+ {
+  "day": "2026-12-26",
+  "time": "07:30",
+  "kind": "reel",
+  "title": "Suno",
+  "brand": ""
+ },
+ {
+  "day": "2026-12-26",
+  "time": "11:45",
+  "kind": "reel",
+  "title": "21st",
+  "brand": ""
+ },
+ {
+  "day": "2026-12-26",
+  "time": "12:30",
+  "kind": "carousel",
+  "title": "How Claude Code's creator Boris Cherny changed the way he works with his own tool",
+  "brand": "anthropic"
+ },
+ {
+  "day": "2026-12-26",
+  "time": "18:00",
+  "kind": "carousel",
+  "title": "Animating worlds",
+  "brand": ""
+ },
+ {
+  "day": "2026-12-26",
+  "time": "20:30",
+  "kind": "reel",
+  "title": "Fastdive",
+  "brand": ""
  }
 ]

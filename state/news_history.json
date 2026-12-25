@@ -1,15 +1,4 @@
 [
- "https://openai.com/index/introducing-gpt-6-1-terra",
- "https://openai.com/index/chatgpt-expanding-world-of-work",
- "https://blog.google/products-and-platforms/products/gemini/gemini-4-argon-in-action/",
- "https://huggingface.co/blog/LiquidAI/lfm3",
- "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/",
- "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/",
- "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/",
- "https://about.fb.com/news/2026/10/muse-is-now-available-in-singapore-the-worlds-first-personal-ai-agent-built-for-everyone/",
- "https://openai.com/index/the-future-of-the-firm",
- "https://huggingface.co/blog/nvidia/nemotron-transcribe-granary",
- "http://workspaceupdates.googleblog.com/2026/10/fill-with-gemini-now-provides-cell-level-citations-for-web-sources-and-supports-larger-requests.html",
  "https://blog.google/innovation-and-ai/products/gemini-app/update-resume-with-gemini/",
  "http://workspaceupdates.googleblog.com/2026/10/create-preview-and-edit-files-directly-in-the-Gemini-app.html",
  "https://huggingface.co/blog/mistral-large4",
@@ -298,5 +287,16 @@
  "https://help.openai.com/en/articles/11084440-images-in-chatgpt",
  "https://help.openai.com/en/articles/11084440-images-in-chatgpt",
  "https://help.gamma.app/en/articles/11016390-introduction-to-the-gamma-dashboard",
- "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/"
+ "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+ "https://suno.com/blog/studio-2-1",
+ "https://suno.com/blog/studio-2-1",
+ "https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt",
+ "https://www.donanimhaber.com/anthropic-rekor-seviyelere-ulasti--214632",
+ "https://www.techmeme.com/261224/p19#a261224p19",
+ "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+ "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/",
+ "https://claude.dev/blog/solving-code-review-at-anthropic/",
+ "https://www.techmeme.com/261224/p26#a261224p26",
+ "https://blog.character.ai/answers-to-frequently-asked-questions-from-smirks-and-pangs/",
+ "https://openai.com/index/animating-worlds"
 ]

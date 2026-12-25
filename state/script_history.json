@@ -1,26 +1,5 @@
 [
   {
-    "tool": "ChatGPT",
-    "hook": "Resmin istediğin yeri değişiyor",
-    "pattern": "result",
-    "spoken_hook": "Resimde istediğin noktayı yazıyla değiştirebilirsin.",
-    "cta": "Kaydet, lazım olur."
-  },
-  {
-    "tool": "Muse Glimmer 1.5",
-    "hook": "Meta yerel modeli açtı",
-    "pattern": "news",
-    "spoken_hook": "Meta, bilgisayarında çalışan bir yapay zekâ modeli yayımladı.",
-    "cta": "Yorumlara yaz: yerelde ne çalıştırırdın?"
-  },
-  {
-    "tool": "Muse Glimmer 1.5",
-    "hook": "Yapay zekâ internetsiz olur mu?",
-    "pattern": "question",
-    "spoken_hook": "Yapay zekâ internet olmadan çalışır mı?",
-    "cta": "Kod deneyen geliştiriciye gönder."
-  },
-  {
     "tool": "Inferrax",
     "hook": "95B model, 23 GiB RAM'de",
     "pattern": "number",
@@ -68,5 +47,26 @@
     "pattern": "curiosity",
     "spoken_hook": "Kod değişikliğini telefondan inceleyip onaylayabiliyorsun.",
     "cta": "Geliştirici arkadaşına gönder."
+  },
+  {
+    "tool": "Suno",
+    "hook": "Şarkı tek tıkla ayrışıyor",
+    "pattern": "result",
+    "spoken_hook": "Şarkın tek tıkla parçalarına ayrılıyor.",
+    "cta": "Yorumlara yaz: hangi şarkıyı ayırırdın?"
+  },
+  {
+    "tool": "Fastdive",
+    "hook": "Mac'in yanlış şey silerse?",
+    "pattern": "question",
+    "spoken_hook": "Sesle yönettiğin Mac yanlış şeyi silerse ne olur?",
+    "cta": "Kaydet, Mac'te denerken lazım olur."
+  },
+  {
+    "tool": "21st",
+    "hook": "Tasarım tarifi yerine yorum",
+    "pattern": "contrast",
+    "spoken_hook": "Uzun tarif yazma, tasarıma yorum bırak.",
+    "cta": "Tasarımcı arkadaşına gönder."
   }
 ]
