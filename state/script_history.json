@@ -1,61 +1,5 @@
 [
   {
-    "tool": "Inferrax",
-    "hook": "95B model, 23 GiB RAM'de",
-    "pattern": "number",
-    "spoken_hook": "95 milyarlık model, Mac'te yaklaşık 23 gigabayt RAM'e sığıyor.",
-    "cta": "Yorumlara yaz: hangi modeli çalıştırırdın?"
-  },
-  {
-    "tool": "Inferrax",
-    "hook": "Model RAM'e komple yüklenmiyor",
-    "pattern": "contrast",
-    "spoken_hook": "Dev model RAM'e komple yüklenmeden çalışıyor.",
-    "cta": "Kaydet, Mac'inde denersen lazım olur."
-  },
-  {
-    "tool": "lowb",
-    "hook": "API sitesi kapalı çıkıyor",
-    "pattern": "pain",
-    "spoken_hook": "Seçtiğin API aktarım sitesi kapalı çıkıyor mu?",
-    "cta": "Kaydet, site seçerken lazım olur."
-  },
-  {
-    "tool": "Osaurus for iPhone and iPad",
-    "hook": "Ajan dosyana izinsiz dokunmuyor",
-    "pattern": "contrast",
-    "spoken_hook": "Yapay zekâ ajanı dosyanı değiştirmeden önce sana soruyor.",
-    "cta": "Sözleşme okuyan avukat arkadaşına gönder."
-  },
-  {
-    "tool": "Things MCP",
-    "hook": "Görev eklemek için uygulama açma",
-    "pattern": "contrast",
-    "spoken_hook": "Görev eklemek için uygulamayı açman gerekmiyor.",
-    "cta": "Things kullanan arkadaşına gönder."
-  },
-  {
-    "tool": "Things MCP",
-    "hook": "Görevlerini AI düzenlesin mi?",
-    "pattern": "question",
-    "spoken_hook": "Görevlerini yapay zekâ düzenlese ister miydin?",
-    "cta": "Kaydet, lazım olur."
-  },
-  {
-    "tool": "Statefold",
-    "hook": "Kodu telefondan onaylıyorsun",
-    "pattern": "curiosity",
-    "spoken_hook": "Kod değişikliğini telefondan inceleyip onaylayabiliyorsun.",
-    "cta": "Geliştirici arkadaşına gönder."
-  },
-  {
-    "tool": "Suno",
-    "hook": "Şarkı tek tıkla ayrışıyor",
-    "pattern": "result",
-    "spoken_hook": "Şarkın tek tıkla parçalarına ayrılıyor.",
-    "cta": "Yorumlara yaz: hangi şarkıyı ayırırdın?"
-  },
-  {
     "tool": "Fastdive",
     "hook": "Mac'in yanlış şey silerse?",
     "pattern": "question",
@@ -68,5 +12,61 @@
     "pattern": "contrast",
     "spoken_hook": "Uzun tarif yazma, tasarıma yorum bırak.",
     "cta": "Tasarımcı arkadaşına gönder."
+  },
+  {
+    "tool": "OpenAI",
+    "hook": "Muhasebede yapay zekâ rehberi",
+    "pattern": "result",
+    "spoken_hook": "Muhasebede yapay zekâ kullanmak istiyorsan bunu bil.",
+    "cta": "Yorumlara yaz: muhasebede ChatGPT'den ne isterdin?"
+  },
+  {
+    "tool": "HeyMint",
+    "hook": "Toplantı notu hep sana kalıyor",
+    "pattern": "pain",
+    "spoken_hook": "Toplantı notunu hâlâ elle mi yazıyorsun?",
+    "cta": "Yorumlara yaz: hangi bölümü kullanırdın?"
+  },
+  {
+    "tool": "HeyMint",
+    "hook": "Çentik sadece süs mü?",
+    "pattern": "question",
+    "spoken_hook": "Mac'indeki çentik hâlâ sadece süs mü?",
+    "cta": "Kaydet, Mac'te lazım olur."
+  },
+  {
+    "tool": "Airgen",
+    "hook": "Ajan kararı sana bırakıyor",
+    "pattern": "risk",
+    "spoken_hook": "Ajan kritik kararda durup sana soruyor.",
+    "cta": "Kaydet, ajan kurarken lazım olur."
+  },
+  {
+    "tool": "Airgen",
+    "hook": "Satış ajanı 11 araçla çalışıyor",
+    "pattern": "number",
+    "spoken_hook": "Bir satış ajanı on bir araçla çalışıyor.",
+    "cta": "Yorumlara yaz: hangi işi ajana verirdin?"
+  },
+  {
+    "tool": "Gemini",
+    "hook": "Grafik çizmek vakit yiyor",
+    "pattern": "pain",
+    "spoken_hook": "Tablodan grafik çizmek hâlâ vaktini mi yiyor?",
+    "cta": "Tabloyla boğuşan bir ofis arkadaşına gönder."
+  },
+  {
+    "tool": "Apple",
+    "hook": "Şarkı sözleri kamerada akıyor",
+    "pattern": "result",
+    "spoken_hook": "Şarkı sözleri ön kamerada karşında akıyor.",
+    "cta": "Kaydet, söylemek isteyince lazım olur."
+  },
+  {
+    "tool": "OpenAI",
+    "hook": "Videoyu yapay zekâya sor",
+    "pattern": "result",
+    "spoken_hook": "Videoda ne olduğunu yapay zekâya sorabilirsin.",
+    "cta": "Video izleyip not çıkaran birine gönder."
   }
 ]

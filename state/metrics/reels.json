@@ -3587,5 +3587,57 @@
     "duration_sec": 11.8,
     "words": 18,
     "status": "produced"
+  },
+  {
+    "id": "2026-12-26_openai",
+    "date": "2026-12-26",
+    "kind": "guide",
+    "tool": "OpenAI",
+    "hook_pattern": "result",
+    "headline": "Muhasebede yapay zekâ rehberi",
+    "spoken_hook": "Muhasebede yapay zekâ kullanmak istiyorsan bunu bil.",
+    "cta": "Yorumlara yaz: muhasebede ChatGPT'den ne isterdin?",
+    "duration_sec": 24.1,
+    "words": 38,
+    "status": "produced"
+  },
+  {
+    "id": "2026-12-26_gemini",
+    "date": "2026-12-26",
+    "kind": "guide",
+    "tool": "Gemini",
+    "hook_pattern": "pain",
+    "headline": "Grafik çizmek vakit yiyor",
+    "spoken_hook": "Tablodan grafik çizmek hâlâ vaktini mi yiyor?",
+    "cta": "Tabloyla boğuşan bir ofis arkadaşına gönder.",
+    "duration_sec": 23.7,
+    "words": 39,
+    "status": "produced"
+  },
+  {
+    "id": "2026-12-26_apple",
+    "date": "2026-12-26",
+    "kind": "guide",
+    "tool": "Apple",
+    "hook_pattern": "result",
+    "headline": "Şarkı sözleri kamerada akıyor",
+    "spoken_hook": "Şarkı sözleri ön kamerada karşında akıyor.",
+    "cta": "Kaydet, söylemek isteyince lazım olur.",
+    "duration_sec": 22.8,
+    "words": 37,
+    "status": "rejected: Konu yapay zekâ değil: Selfie Sing, Apple Music'te ön kamerayı açıp sözleri gösteren bir kayıt/paylaşım özelliği. Kaynak makalede onun için model, asistan veya üretim anlamında AI geçmiyor. Makalede makine öğrenmesi yalnızca Lyrics Translation ve Pronunciation için geçiyor, Reel ise onlardan söz etmiyor. Rehber Reel yalnızca AI özelliklerini kabul eder (18 Ekim dersi).; Bu yüzden Reel sayfanın AI ve teknoloji çizgisine uymuyor. Metni yeniden yazmak konuyu AI yapmaz.; Küçük sorun: 'Hemen paylaşırsın' ve 'Herkesin telefonunda çalışmıyor' kaynağa dayanıyor ama abartılı bir dil taşıyor. Asıl neden yukarıdaki AI eksikliği."
+  },
+  {
+    "id": "2026-12-26_openai-2",
+    "date": "2026-12-26",
+    "kind": "guide",
+    "tool": "OpenAI",
+    "hook_pattern": "result",
+    "headline": "Videoyu yapay zekâya sor",
+    "spoken_hook": "Videoda ne olduğunu yapay zekâya sorabilirsin.",
+    "cta": "Video izleyip not çıkaran birine gönder.",
+    "duration_sec": 22.8,
+    "words": 36,
+    "status": "produced"
   }
 ]

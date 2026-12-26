@@ -1,34 +1,4 @@
 {
- "canvamcp": {
-  "url": "",
-  "description": null,
-  "date": "2026-11-26"
- },
- "qube": {
-  "url": "",
-  "description": null,
-  "date": "2026-11-26"
- },
- "myclaw30": {
-  "url": "",
-  "description": null,
-  "date": "2026-11-26"
- },
- "airbot": {
-  "url": "https://airbots.ai/",
-  "description": "One text away from your inbox, calendar, calls and CRM. Airbot keeps on top of the busywork so you don",
-  "date": "2026-11-26"
- },
- "magi2": {
-  "url": "https://sand.ai/",
-  "description": "Discover Sand.ai's Magi-1, an autoregressive video model delivering top-tier AI solutions for everyone. Join us in advancing AI technology. Advance AI to Benefit Everyone.",
-  "date": "2026-11-26"
- },
- "coderabbitverify": {
-  "url": "https://www.coderabbit.ai/verify",
-  "description": "Generate scenarios from PR changes, discover user journeys from your codebase and test the running application. Inspect evidence and send bugs to a coding agent.",
-  "date": "2026-11-26"
- },
  "iwantmyapp": {
   "url": "https://iwantmy.app/",
   "description": "Tell iwantmy.app what your app is for and who uses it. About a minute later it is running on a phone, with bookings, accounts, photos, maps and chat built in. Free to start, no code.",
@@ -543,5 +513,25 @@
   "url": "https://21st.dev/",
   "description": "Find real screens, save what you like with a reason, and compare what your agent makes on a canvas.",
   "date": "2026-12-25"
+ },
+ "appsinelevencreative": {
+  "url": "",
+  "description": null,
+  "date": "2026-12-26"
+ },
+ "heymint": {
+  "url": "https://hey-mint.pages.dev/",
+  "description": "Hey Mint is a free (with a free Gemini API key), open-source alternative to OpenAI Skydive for the Mac, and a notch app too. It talks back, clicks and types in your apps, takes meeting notes, and asks before risky steps.",
+  "date": "2026-12-26"
+ },
+ "airgen": {
+  "url": "https://airgen.ai/",
+  "description": "The enterprise agents platform. Agents that do real work across your business, learn from every run, and take on more as they prove themselves. In your cloud, under your rules.",
+  "date": "2026-12-26"
+ },
+ "pusharyforpartners": {
+  "url": "",
+  "description": null,
+  "date": "2026-12-26"
  }
 }

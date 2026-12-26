@@ -1,119 +1,5 @@
 [
  {
-  "date": "2026-10-26",
-  "stage": "reel",
-  "kind": "guide",
-  "item": "-",
-  "rendered": false,
-  "host": "",
-  "outcome": "failed",
-  "categories": [
-   "off_concept"
-  ],
-  "detail": "[carousel_writer] Writing with `claude -p`...    rank 30 [Google Workspace Updates] An easier way to customize how Gemini works for you (Customizing how Gemini works for you is a usable Gemini feature with a clear how)    rank 26 [Google Workspace Updates] An update on the launch of skills in the Ge"
- },
- {
-  "date": "2026-10-26",
-  "stage": "news",
-  "kind": "news",
-  "item": "Rapidly scaling online storage to serve over 1 billion ChatGPT users (Part II)",
-  "rendered": true,
-  "host": "openai.com",
-  "outcome": "approved",
-  "categories": [],
-  "detail": ""
- },
- {
-  "date": "2026-10-26",
-  "stage": "reel",
-  "kind": "tool",
-  "item": "Llama Windows",
-  "rendered": true,
-  "host": "llama.app",
-  "outcome": "approved",
-  "categories": [],
-  "detail": ""
- },
- {
-  "date": "2026-10-26",
-  "stage": "reel",
-  "kind": "tool",
-  "item": "AgentGrid.io",
-  "rendered": true,
-  "host": "agentgrid.io",
-  "outcome": "failed",
-  "categories": [
-   "no_proof",
-   "cut_text"
-  ],
-  "detail": "Kapak ve ilk karelerdeki kanıt görselinde 'Market Expansion Brief' kartında para birimli tutarlar var (€280M, €4.2M). Sayfa politikası para birimi ve tutar göstermeyi yasaklıyor; görseldeki küçük tutar da kabul edilmez.; Kanıt görseli kapakta ve 0-5 sn boyunca duruyor, yani tutarlar ilk saniyelerde "
- },
- {
-  "date": "2026-10-26",
-  "stage": "reel",
-  "kind": "tool",
-  "item": "Papermark Data Rooms",
-  "rendered": true,
-  "host": "papermark.com",
-  "outcome": "failed",
-  "categories": [
-   "no_proof",
-   "off_concept",
-   "facts"
-  ],
-  "detail": "Kanıt görseli ('Business Plan.pdf' redaksiyon/Auto-redact ekranı) vaadi göstermiyor: hook 'kimin baktığını bilmiyorsun', ses 'hangi sayfaya kimin baktığını görüyorsun' diyor, ekranda ise kimin baktığını gösteren hiçbir analiz yok. Bu, kanıt olmayan bir kanıt (ders: 'Proof that does not prove the hoo"
- },
- {
-  "date": "2026-10-26",
-  "stage": "reel",
-  "kind": "tool",
-  "item": "Specsight",
-  "rendered": true,
-  "host": "specsight.app",
-  "outcome": "failed",
-  "categories": [
-   "no_proof"
-  ],
-  "detail": "Kaynak metin Specsight'ın kendisinin yapay zekâ olduğunu söylemiyor. 'AI' ifadesi yalnızca 'AI ile hızlı yayın yapan ekipler' için geçiyor. Araç ürün gözlemlenebilirliği ve değişiklik özetleme aracı. Oysa #yapayzeka ve #aitools etiketleri gönderiyi yapay zekâ haberi gibi gösteriyor. Rehber Reel ders"
- },
- {
-  "date": "2026-10-26",
-  "stage": "reel",
-  "kind": "guide",
-  "item": "Google Workspace",
-  "rendered": true,
-  "host": "workspaceupdates.googleblog.com",
-  "outcome": "failed",
-  "categories": [
-   "other"
-  ],
-  "detail": "Plan bilgisi kaynaktan geniş: kaynak yalnızca Business Standard ve Plus, Enterprise Standard ve Plus (ve Education eklentisi Google AI Pro for Education) diyor. Seslendirme (\"Business ve Enterprise'da açılıyor\"), why_it_matters ve caption (\"Business ve Enterprise planlarında\") tüm Business/Enterpris"
- },
- {
-  "date": "2026-10-26",
-  "stage": "reel",
-  "kind": "guide",
-  "item": "Google Workspace",
-  "rendered": true,
-  "host": "workspaceupdates.googleblog.com",
-  "outcome": "approved",
-  "categories": [],
-  "detail": ""
- },
- {
-  "date": "2026-10-26",
-  "stage": "reel",
-  "kind": "guide",
-  "item": "-",
-  "rendered": false,
-  "host": "",
-  "outcome": "failed",
-  "categories": [
-   "off_concept"
-  ],
-  "detail": "[carousel_writer] Writing with `claude -p`...    rank 29 [Google Workspace Updates] An easier way to customize how Gemini works for you (Customising how Gemini works for you is a usable AI feature with a clear how-to.)    rank 26 [Google Workspace Updates] An update on the launch of skills in the Ge"
- },
- {
   "date": "2026-10-27",
   "stage": "reel",
   "kind": "guide",
@@ -5411,6 +5297,128 @@
   "item": "21st",
   "rendered": true,
   "host": "21st.dev",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-12-26",
+  "stage": "reel",
+  "kind": "guide",
+  "item": "OpenAI",
+  "rendered": true,
+  "host": "help.openai.com",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-12-26",
+  "stage": "news",
+  "kind": "guide_carousel",
+  "item": "Using ChatGPT for accounting work Learn how to set up ChatGPT for accounting work and review the results.",
+  "rendered": false,
+  "host": "help.openai.com",
+  "outcome": "failed",
+  "categories": [
+   "other"
+  ],
+  "detail": "CaptureError: no Claude source wrote a valid news carousel (news mode has no mock)"
+ },
+ {
+  "date": "2026-12-26",
+  "stage": "news",
+  "kind": "guide_carousel",
+  "item": "Why is my ChatGPT taking so long to respond? Troubleshoot slow ChatGPT responses by checking browser settings,",
+  "rendered": false,
+  "host": "help.openai.com",
+  "outcome": "failed",
+  "categories": [
+   "source_refused"
+  ],
+  "detail": "CaptureError: article has no cover image or too little text"
+ },
+ {
+  "date": "2026-12-26",
+  "stage": "news",
+  "kind": "news",
+  "item": "Updating Claude’s constitution",
+  "rendered": true,
+  "host": "anthropic.com",
+  "outcome": "failed",
+  "categories": [
+   "other"
+  ],
+  "detail": "Tarih çelişkisi: Kaynak sayfa 'May 8, 2026' gösteriyor ve metin '8 Mayıs'ta' diyor, ama 7. slayt alt yazısı ve feed tarihi '21 Aralık 2026'. Kural: metin/alt yazı tarihi kaynak sayfadaki tarihle uyuşmalı, uyuşmuyorsa reddedilir.; Haber güncel değil: Yazı sayfaya göre 8 Mayıs'ta yayımlanmış, bugün 26"
+ },
+ {
+  "date": "2026-12-26",
+  "stage": "news",
+  "kind": "news",
+  "item": "The next generation of game development",
+  "rendered": true,
+  "host": "openai.com",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-12-26",
+  "stage": "news",
+  "kind": "news",
+  "item": "Piloting a speed limit on AI self-improvement",
+  "rendered": true,
+  "host": "anthropic.com",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-12-26",
+  "stage": "reel",
+  "kind": "tool",
+  "item": "-",
+  "rendered": false,
+  "host": "",
+  "outcome": "failed",
+  "categories": [
+   "off_concept",
+   "facts"
+  ],
+  "detail": "1 karakter, 7 kelime), ürün adını söylemiyor ve son Reels'te kullanılmamış bir kalıptan (number) geliyor; soru ve acı kalıpları son Reels'te zaten vardı, aday 4 ise net bir vaat vermiyor.    [gate] script 2 refused before voicing: 'Ekranda Gmail'e bağlı akış var' is not in the source: remove it or u"
+ },
+ {
+  "date": "2026-12-26",
+  "stage": "reel",
+  "kind": "guide",
+  "item": "Gemini",
+  "rendered": true,
+  "host": "support.google.com",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-12-26",
+  "stage": "reel",
+  "kind": "guide",
+  "item": "Apple",
+  "rendered": true,
+  "host": "apple.com",
+  "outcome": "failed",
+  "categories": [
+   "off_concept",
+   "facts"
+  ],
+  "detail": "Konu yapay zekâ değil: Selfie Sing, Apple Music'te ön kamerayı açıp sözleri gösteren bir kayıt/paylaşım özelliği. Kaynak makalede onun için model, asistan veya üretim anlamında AI geçmiyor. Makalede makine öğrenmesi yalnızca Lyrics Translation ve Pronunciation için geçiyor, Reel ise onlardan söz etm"
+ },
+ {
+  "date": "2026-12-26",
+  "stage": "reel",
+  "kind": "guide",
+  "item": "OpenAI",
+  "rendered": true,
+  "host": "help.openai.com",
   "outcome": "approved",
   "categories": [],
   "detail": ""
