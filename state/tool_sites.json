@@ -1,24 +1,4 @@
 {
- "iwantmyapp": {
-  "url": "https://iwantmy.app/",
-  "description": "Tell iwantmy.app what your app is for and who uses it. About a minute later it is running on a phone, with bookings, accounts, photos, maps and chat built in. Free to start, no code.",
-  "date": "2026-11-27"
- },
- "superframes": {
-  "url": "",
-  "description": null,
-  "date": "2026-11-27"
- },
- "whipdesk": {
-  "url": "",
-  "description": null,
-  "date": "2026-11-27"
- },
- "transeptai": {
-  "url": "https://transept.ai/",
-  "description": "AI translation for writers. Translate your novel, essays or newsletter and keep your voice: Transept remembers your names, tone and style.",
-  "date": "2026-11-27"
- },
  "chickytutor": {
   "url": "https://www.chickytutor.com/",
   "description": "AI language tutor for speaking practice in 70+ languages. Get instant feedback and real conversations with native-quality voices.",
@@ -533,5 +513,20 @@
   "url": "",
   "description": null,
   "date": "2026-12-26"
+ },
+ "vercelracingclub": {
+  "url": "",
+  "description": null,
+  "date": "2026-12-27"
+ },
+ "comilla": {
+  "url": "",
+  "description": null,
+  "date": "2026-12-27"
+ },
+ "solidcraft": {
+  "url": "https://solidcraft.io/",
+  "description": "Parametric 3D CAD for mechanical design: constrained sketches, an editable feature history, assemblies, sheet metal, drawings, and STEP import and export. Free and open source, for desktop and browser.",
+  "date": "2026-12-27"
  }
 }

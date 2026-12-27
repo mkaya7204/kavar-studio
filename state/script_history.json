@@ -1,40 +1,5 @@
 [
   {
-    "tool": "Fastdive",
-    "hook": "Mac'in yanlış şey silerse?",
-    "pattern": "question",
-    "spoken_hook": "Sesle yönettiğin Mac yanlış şeyi silerse ne olur?",
-    "cta": "Kaydet, Mac'te denerken lazım olur."
-  },
-  {
-    "tool": "21st",
-    "hook": "Tasarım tarifi yerine yorum",
-    "pattern": "contrast",
-    "spoken_hook": "Uzun tarif yazma, tasarıma yorum bırak.",
-    "cta": "Tasarımcı arkadaşına gönder."
-  },
-  {
-    "tool": "OpenAI",
-    "hook": "Muhasebede yapay zekâ rehberi",
-    "pattern": "result",
-    "spoken_hook": "Muhasebede yapay zekâ kullanmak istiyorsan bunu bil.",
-    "cta": "Yorumlara yaz: muhasebede ChatGPT'den ne isterdin?"
-  },
-  {
-    "tool": "HeyMint",
-    "hook": "Toplantı notu hep sana kalıyor",
-    "pattern": "pain",
-    "spoken_hook": "Toplantı notunu hâlâ elle mi yazıyorsun?",
-    "cta": "Yorumlara yaz: hangi bölümü kullanırdın?"
-  },
-  {
-    "tool": "HeyMint",
-    "hook": "Çentik sadece süs mü?",
-    "pattern": "question",
-    "spoken_hook": "Mac'indeki çentik hâlâ sadece süs mü?",
-    "cta": "Kaydet, Mac'te lazım olur."
-  },
-  {
     "tool": "Airgen",
     "hook": "Ajan kararı sana bırakıyor",
     "pattern": "risk",
@@ -68,5 +33,40 @@
     "pattern": "result",
     "spoken_hook": "Videoda ne olduğunu yapay zekâya sorabilirsin.",
     "cta": "Video izleyip not çıkaran birine gönder."
+  },
+  {
+    "tool": "Apple",
+    "hook": "Şarkıyı kamerada söyler misin?",
+    "pattern": "question",
+    "spoken_hook": "Şarkıyı kameraya karşı söylemek ister misin?",
+    "cta": "Yorumlara yaz: hangi şarkıyı söylerdin?"
+  },
+  {
+    "tool": "Gemini",
+    "hook": "Telefon taksiyi kendisi çağırsa?",
+    "pattern": "question",
+    "spoken_hook": "Telefonun taksiyi senin yerine çağırsa ne olur?",
+    "cta": "Kaydet, ileride lazım olur."
+  },
+  {
+    "tool": "SolidCraft",
+    "hook": "Rover'ı yapay zekâ modelledi",
+    "pattern": "result",
+    "spoken_hook": "Bu rover'ı bir yapay zekâ ajanı modelledi.",
+    "cta": "Makine tasarlayan arkadaşına gönder."
+  },
+  {
+    "tool": "SolidCraft",
+    "hook": "Bu rover'ı hangi program çizdi?",
+    "pattern": "question",
+    "spoken_hook": "Bu rover modeli hangi programda duruyor, biliyor musun?",
+    "cta": "Yorumlara yaz: hangi parçayı tasarlardın?"
+  },
+  {
+    "tool": "ChatGPT",
+    "hook": "Her şeyi yazmana gerek yok",
+    "pattern": "contrast",
+    "spoken_hook": "Yapay zekâya her şeyi yazarak anlatmana gerek yok.",
+    "cta": "Yorumlara yaz: ilk hangi fotoğrafı sorardın?"
   }
 ]

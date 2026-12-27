@@ -3639,5 +3639,44 @@
     "duration_sec": 22.8,
     "words": 36,
     "status": "produced"
+  },
+  {
+    "id": "2026-12-27_apple",
+    "date": "2026-12-27",
+    "kind": "guide",
+    "tool": "Apple",
+    "hook_pattern": "question",
+    "headline": "Şarkıyı kamerada söyler misin?",
+    "spoken_hook": "Şarkıyı kameraya karşı söylemek ister misin?",
+    "cta": "Yorumlara yaz: hangi şarkıyı söylerdin?",
+    "duration_sec": 20.8,
+    "words": 36,
+    "status": "rejected: Konu yapay zekâ değil: Selfie Sing, Apple Music'te şarkı söylerken ön kamerayla klip kaydetme özelliği. Kaynak bu özellik için model, asistan veya üretim gibi bir yapay zekâ işlevi söylemiyor. Yapay zekâ/makine öğrenmesi sadece sözlerin çevirisi için geçiyor ve Reel bunu anlatmıyor. 18 Ekim 2026 dersine göre rehber Reel'in özelliği AI olmalı.; Sayfa AI ve teknoloji haberi sayfası, bu içerik genel bir müzik uygulaması ipucu. Hashtag'ler (#applemusic #selfiesing #iphone) de AI'dan söz etmiyor. Yazıyı yeniden yazmak konuyu AI yapmaz.; Küçük eksik: abonelik şartı (kaynakta 'abonelerde') sesli metinde ve ekranda yok, sadece altyazıda var. Bu tek başına ret nedeni değil."
+  },
+  {
+    "id": "2026-12-27_gemini",
+    "date": "2026-12-27",
+    "kind": "guide",
+    "tool": "Gemini",
+    "hook_pattern": "question",
+    "headline": "Telefon taksiyi kendisi çağırsa?",
+    "spoken_hook": "Telefonun taksiyi senin yerine çağırsa ne olur?",
+    "cta": "Kaydet, ileride lazım olur.",
+    "duration_sec": 22.3,
+    "words": 37,
+    "status": "produced"
+  },
+  {
+    "id": "2026-12-27_chatgpt",
+    "date": "2026-12-27",
+    "kind": "guide",
+    "tool": "ChatGPT",
+    "hook_pattern": "contrast",
+    "headline": "Her şeyi yazmana gerek yok",
+    "spoken_hook": "Yapay zekâya her şeyi yazarak anlatmana gerek yok.",
+    "cta": "Yorumlara yaz: ilk hangi fotoğrafı sorardın?",
+    "duration_sec": 23.1,
+    "words": 40,
+    "status": "produced"
   }
 ]
