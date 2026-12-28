@@ -3678,5 +3678,70 @@
     "duration_sec": 23.1,
     "words": 40,
     "status": "produced"
+  },
+  {
+    "id": "2026-12-28_chatgpt",
+    "date": "2026-12-28",
+    "kind": "guide",
+    "tool": "ChatGPT",
+    "hook_pattern": "contrast",
+    "headline": "Model değil, seviye değişiyor",
+    "spoken_hook": "Daha iyi cevap için model değiştirmen şart değil.",
+    "cta": "Kaydet, ağır işte lazım olur.",
+    "duration_sec": 22.6,
+    "words": 41,
+    "status": "produced"
+  },
+  {
+    "id": "2026-12-28_learning-loop-lab",
+    "date": "2026-12-28",
+    "kind": "tool",
+    "tool": "Learning Loop Lab",
+    "hook_pattern": "pain",
+    "headline": "Ajan döngüsünü hareketli izle",
+    "spoken_hook": "Yapay zekâ ajanının döngüsünü hareketli diyagramla izleyebilirsin.",
+    "cta": "Ajan öğrenen bir arkadaşına gönder, sonra kaydet.",
+    "duration_sec": 22.5,
+    "words": 41,
+    "status": "rejected: Gerçek hata: Seslendirme ve kart \"Üç kursta 71 ders var\" / \"3 kurs, 71 ders\" diyor. Kaynakta 3 kurs ve 71 ders yalnızca yapay zekâ bölümü için geçiyor. Sitenin tamamında bu bölümün dışında 9 kurs ve 205 ders daha var. Rakam siteyi olduğundan küçük gösteriyor.; Açıklama (caption) \"veritabanı ve sistem tasarımı\" konularını sayıyor. Bunlar \"3 kurs, 71 ders\" dışındaki kurslarda. Ses ile caption birbirini tutmuyor.; 5 s civarındaki kart (\"01 Dersler\") neredeyse boş. Altyazıda \"ADI LEARNİNG\" yazıyor. 12-13 s kartları aynı İngilizce site metnini (\"The prompt does not travel alone\") gösteriyor, hareketli diyagramı göstermiyor. En uzun durağan an 5,37 s. Bu madde (SHOULD) tek başına ret sebebi değil."
+  },
+  {
+    "id": "2026-12-28_google",
+    "date": "2026-12-28",
+    "kind": "guide",
+    "tool": "Google",
+    "hook_pattern": "result",
+    "headline": "Zor konuyu rap ile öğren",
+    "spoken_hook": "Yapay zekâ zor konuyu rap yaparak anlatabilir.",
+    "cta": "Sınava hazırlanan öğrenci arkadaşına gönder.",
+    "duration_sec": 23.1,
+    "words": 38,
+    "status": "produced"
+  },
+  {
+    "id": "2026-12-28_anthropic",
+    "date": "2026-12-28",
+    "kind": "guide",
+    "tool": "Anthropic",
+    "hook_pattern": "pain",
+    "headline": "Rakamlı sunumda bunu bil",
+    "spoken_hook": "Sunumuna rakam koyuyorsan, bunu bilmelisin.",
+    "cta": "Yorumlara yaz: hesaplarını nasıl kontrol edersin?",
+    "duration_sec": 22.3,
+    "words": 37,
+    "status": "rejected: Kanıt görseli PowerPoint'ta bir kampanya raporu slaytı. Kaynak makale matematik denklemleri ve hesaplarla ilgili, görsel bunu göstermiyor. Görsel, 'Dosya oluştur ve düzenle' gibi başka bir özelliğe ait.; Kanca ('Rakamlı sunumda bunu bil' / 'Sunumuna rakam koyuyorsan...') kaynakta olmayan bir sunum bağlamı uyduruyor. Makale sunumdan hiç söz etmiyor. Başlık da belirsiz ('bunu bil').; Kaynak çok ince: tek cümle ('Claude denklemleri işleyip hesap yapabiliyor, karmaşık veya kritik hesaplar doğrulanmalı'). 22 saniyelik bir Reel'e yetmiyor. Üç noktanın ikisi aynı uyarıyı tekrar ediyor."
+  },
+  {
+    "id": "2026-12-28_gemini",
+    "date": "2026-12-28",
+    "kind": "guide",
+    "tool": "Gemini",
+    "hook_pattern": "question",
+    "headline": "Aynı şeyi tekrar anlatma",
+    "spoken_hook": "Yapay zekâya hep aynı şeyi mi anlatıyorsun?",
+    "cta": "Kaydet, lazım olur.",
+    "duration_sec": 23.4,
+    "words": 36,
+    "status": "produced"
   }
 ]

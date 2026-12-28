@@ -1,61 +1,5 @@
 [
   {
-    "tool": "Airgen",
-    "hook": "Ajan kararı sana bırakıyor",
-    "pattern": "risk",
-    "spoken_hook": "Ajan kritik kararda durup sana soruyor.",
-    "cta": "Kaydet, ajan kurarken lazım olur."
-  },
-  {
-    "tool": "Airgen",
-    "hook": "Satış ajanı 11 araçla çalışıyor",
-    "pattern": "number",
-    "spoken_hook": "Bir satış ajanı on bir araçla çalışıyor.",
-    "cta": "Yorumlara yaz: hangi işi ajana verirdin?"
-  },
-  {
-    "tool": "Gemini",
-    "hook": "Grafik çizmek vakit yiyor",
-    "pattern": "pain",
-    "spoken_hook": "Tablodan grafik çizmek hâlâ vaktini mi yiyor?",
-    "cta": "Tabloyla boğuşan bir ofis arkadaşına gönder."
-  },
-  {
-    "tool": "Apple",
-    "hook": "Şarkı sözleri kamerada akıyor",
-    "pattern": "result",
-    "spoken_hook": "Şarkı sözleri ön kamerada karşında akıyor.",
-    "cta": "Kaydet, söylemek isteyince lazım olur."
-  },
-  {
-    "tool": "OpenAI",
-    "hook": "Videoyu yapay zekâya sor",
-    "pattern": "result",
-    "spoken_hook": "Videoda ne olduğunu yapay zekâya sorabilirsin.",
-    "cta": "Video izleyip not çıkaran birine gönder."
-  },
-  {
-    "tool": "Apple",
-    "hook": "Şarkıyı kamerada söyler misin?",
-    "pattern": "question",
-    "spoken_hook": "Şarkıyı kameraya karşı söylemek ister misin?",
-    "cta": "Yorumlara yaz: hangi şarkıyı söylerdin?"
-  },
-  {
-    "tool": "Gemini",
-    "hook": "Telefon taksiyi kendisi çağırsa?",
-    "pattern": "question",
-    "spoken_hook": "Telefonun taksiyi senin yerine çağırsa ne olur?",
-    "cta": "Kaydet, ileride lazım olur."
-  },
-  {
-    "tool": "SolidCraft",
-    "hook": "Rover'ı yapay zekâ modelledi",
-    "pattern": "result",
-    "spoken_hook": "Bu rover'ı bir yapay zekâ ajanı modelledi.",
-    "cta": "Makine tasarlayan arkadaşına gönder."
-  },
-  {
     "tool": "SolidCraft",
     "hook": "Bu rover'ı hangi program çizdi?",
     "pattern": "question",
@@ -68,5 +12,61 @@
     "pattern": "contrast",
     "spoken_hook": "Yapay zekâya her şeyi yazarak anlatmana gerek yok.",
     "cta": "Yorumlara yaz: ilk hangi fotoğrafı sorardın?"
+  },
+  {
+    "tool": "ChatGPT",
+    "hook": "Model değil, seviye değişiyor",
+    "pattern": "contrast",
+    "spoken_hook": "Daha iyi cevap için model değiştirmen şart değil.",
+    "cta": "Kaydet, ağır işte lazım olur."
+  },
+  {
+    "tool": "Learning Loop Lab",
+    "hook": "205 ders, hepsi hareketli",
+    "pattern": "number",
+    "spoken_hook": "Yazılım derslerinin hepsi hareketli diyagramla anlatılıyor.",
+    "cta": "Kaydet, ajan kurarken lazım olur."
+  },
+  {
+    "tool": "Learning Loop Lab",
+    "hook": "Ajanın içini hiç göremedin",
+    "pattern": "pain",
+    "spoken_hook": "Yapay zekâ ajanının içinde ne döndüğünü hiç göremedin mi?",
+    "cta": "Yorumlara yaz: önce hangi dersi açardın?"
+  },
+  {
+    "tool": "skyfall",
+    "hook": "Ekranın buluta gitmiyor",
+    "pattern": "result",
+    "spoken_hook": "Mac'ini yöneten yapay zekâ ekranını buluta göndermiyor.",
+    "cta": "Mac kullanan yazılımcı arkadaşına gönder."
+  },
+  {
+    "tool": "skyfall",
+    "hook": "Yanlış tıklamadan korkuyorsun",
+    "pattern": "pain",
+    "spoken_hook": "Yapay zekâ Mac'inde yanlış yere tıklarsa ne olur?",
+    "cta": "Kaydet, denemeden önce lazım olur."
+  },
+  {
+    "tool": "Google",
+    "hook": "Zor konuyu rap ile öğren",
+    "pattern": "result",
+    "spoken_hook": "Yapay zekâ zor konuyu rap yaparak anlatabilir.",
+    "cta": "Sınava hazırlanan öğrenci arkadaşına gönder."
+  },
+  {
+    "tool": "Anthropic",
+    "hook": "Rakamlı sunumda bunu bil",
+    "pattern": "pain",
+    "spoken_hook": "Sunumuna rakam koyuyorsan, bunu bilmelisin.",
+    "cta": "Yorumlara yaz: hesaplarını nasıl kontrol edersin?"
+  },
+  {
+    "tool": "Gemini",
+    "hook": "Aynı şeyi tekrar anlatma",
+    "pattern": "question",
+    "spoken_hook": "Yapay zekâya hep aynı şeyi mi anlatıyorsun?",
+    "cta": "Kaydet, lazım olur."
   }
 ]

@@ -1,101 +1,5 @@
 [
  {
-  "date": "2026-10-28",
-  "stage": "reel",
-  "kind": "guide",
-  "item": "Google",
-  "rendered": true,
-  "host": "blog.google",
-  "outcome": "approved",
-  "categories": [],
-  "detail": ""
- },
- {
-  "date": "2026-10-28",
-  "stage": "news",
-  "kind": "news",
-  "item": "Build specialized multimodal models with LFM3",
-  "rendered": true,
-  "host": "huggingface.co",
-  "outcome": "approved",
-  "categories": [],
-  "detail": ""
- },
- {
-  "date": "2026-10-28",
-  "stage": "news",
-  "kind": "news",
-  "item": "Genie 4: A new generation of world simulation",
-  "rendered": true,
-  "host": "deepmind.google",
-  "outcome": "approved",
-  "categories": [],
-  "detail": ""
- },
- {
-  "date": "2026-10-28",
-  "stage": "reel",
-  "kind": "tool",
-  "item": "SavorApp_AI",
-  "rendered": true,
-  "host": "savorapp.ai",
-  "outcome": "failed",
-  "categories": [
-   "no_proof",
-   "cut_text",
-   "off_concept"
-  ],
-  "detail": "Kaynak veride (açıklama, slogan) yapay zekâ yok: Savor sesle/foto/yazıyla not alan, hatırlatıcı kuran bir not uygulaması. KAVAR yapay zekâ sayfası; konu yapay zekâ değil (2026-10-18 dersi).; #yapayzeka ve #aitools etiketleri yanlış: gönderi YZ özelliği göstermiyor, okuyucuyu yanıltır.; Kanıt görseli"
- },
- {
-  "date": "2026-10-28",
-  "stage": "reel",
-  "kind": "tool",
-  "item": "Spacesheep",
-  "rendered": true,
-  "host": "spacesheep.dev",
-  "outcome": "failed",
-  "categories": [
-   "no_proof"
-  ],
-  "detail": "Kanıt görseli ürünün arayüzü ya da çıktısı değil: sitenin İngilizce slogan/açıklama paragrafı ('Spaces are the place your teams and agents can be productive...') ve bir komut kutusu. Bu, 'Craft Agents' dersindeki slogan kartıyla aynı durum. Başlık 'Belgeyi yapay zekâ hazırlıyor' diyor ama ekranda ha"
- },
- {
-  "date": "2026-10-28",
-  "stage": "reel",
-  "kind": "tool",
-  "item": "Notra",
-  "rendered": true,
-  "host": "usenotra.com",
-  "outcome": "approved",
-  "categories": [],
-  "detail": ""
- },
- {
-  "date": "2026-10-28",
-  "stage": "reel",
-  "kind": "tool",
-  "item": "NINX",
-  "rendered": true,
-  "host": "nin.in",
-  "outcome": "failed",
-  "categories": [
-   "no_proof"
-  ],
-  "detail": "Kanıt görseli ürünün arayüzü, çıktısı ya da iş akışı değil; sitedeki dekoratif 3B kâğıt-kesim illüstrasyonu (mikrofon, dağlar). 'Gizli işin buluta gitmesin' vaadini (cihaz üstünde çalışma) hiçbir şekilde göstermiyor. Ders: süs/slogan görseli kanıt sayılmaz.; İllüstrasyonda Slack logosu gibi başka ma"
- },
- {
-  "date": "2026-10-28",
-  "stage": "reel",
-  "kind": "tool",
-  "item": "PulseDev",
-  "rendered": true,
-  "host": "pulsedev.app",
-  "outcome": "approved",
-  "categories": [],
-  "detail": ""
- },
- {
   "date": "2026-10-29",
   "stage": "reel",
   "kind": "guide",
@@ -5463,5 +5367,129 @@
    "facts"
   ],
   "detail": "or.    [gate] script 2 refused before voicing: the headline 'Aynı işi elle yapma' promises something no picture shows. Write the headline and spoken hook about what picture 0 shows (0: The Google Workspace Studio home screen with the headline 'Automate your work with Gemini' and a prompt box, which "
+ },
+ {
+  "date": "2026-12-28",
+  "stage": "reel",
+  "kind": "guide",
+  "item": "ChatGPT",
+  "rendered": true,
+  "host": "help.openai.com",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-12-28",
+  "stage": "news",
+  "kind": "guide_carousel",
+  "item": "Choosing a model in ChatGPT Learn how to choose a model and thinking level in ChatGPT, use Intelligent UI, and",
+  "rendered": false,
+  "host": "help.openai.com",
+  "outcome": "failed",
+  "categories": [
+   "other"
+  ],
+  "detail": "CaptureError: no Claude source wrote a valid news carousel (news mode has no mock)"
+ },
+ {
+  "date": "2026-12-28",
+  "stage": "news",
+  "kind": "guide_carousel",
+  "item": "Use Explore to find and make your own artifacts",
+  "rendered": true,
+  "host": "support.claude.com",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-12-28",
+  "stage": "news",
+  "kind": "news",
+  "item": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+  "rendered": true,
+  "host": "huggingface.co",
+  "outcome": "failed",
+  "categories": [
+   "facts"
+  ],
+  "detail": "Kapak görseli kullanılamaz: eğik baskıdaki ekran bomboş siyah bir kutu (yalnızca köşede 'huggingface.co' etiketi var). Kapakta ve hikâye ilk karesinde aynı boş kutu görünüyor. Kapak görseli metin düzeltmesiyle ya da slaytı yazıya çevirerek kurtarılamaz.; Kapak 'Telefondaki model 4,5 kat' diyor ama k"
+ },
+ {
+  "date": "2026-12-28",
+  "stage": "news",
+  "kind": "news",
+  "item": "Mistral Discovery: Frontier AI in the hands of scientists",
+  "rendered": true,
+  "host": "mistral.ai",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-12-28",
+  "stage": "reel",
+  "kind": "tool",
+  "item": "Learning Loop Lab",
+  "rendered": true,
+  "host": "lllab.space",
+  "outcome": "failed",
+  "categories": [
+   "no_proof",
+   "price"
+  ],
+  "detail": "Gerçek hata: Seslendirme ve kart \"Üç kursta 71 ders var\" / \"3 kurs, 71 ders\" diyor. Kaynakta 3 kurs ve 71 ders yalnızca yapay zekâ bölümü için geçiyor. Sitenin tamamında bu bölümün dışında 9 kurs ve 205 ders daha var. Rakam siteyi olduğundan küçük gösteriyor.; Açıklama (caption) \"veritabanı ve siste"
+ },
+ {
+  "date": "2026-12-28",
+  "stage": "reel",
+  "kind": "tool",
+  "item": "-",
+  "rendered": false,
+  "host": "",
+  "outcome": "failed",
+  "categories": [
+   "source_refused",
+   "off_concept",
+   "facts"
+  ],
+  "detail": " on the Mac moving through rules, Gemma model steps and a screenshot check to one proposed action, all running on the Mac.); 'Kullanıcı yorumu GitHub Issues'ta, kullanıcı jwerby' is not in the source: remove it or use the source's own words ✖ [3/5] Writing script for skyfall failed after 100.9s: the"
+ },
+ {
+  "date": "2026-12-28",
+  "stage": "reel",
+  "kind": "guide",
+  "item": "Google",
+  "rendered": true,
+  "host": "support.google.com",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-12-28",
+  "stage": "reel",
+  "kind": "guide",
+  "item": "Anthropic",
+  "rendered": true,
+  "host": "support.claude.com",
+  "outcome": "failed",
+  "categories": [
+   "no_proof",
+   "facts"
+  ],
+  "detail": "Kanıt görseli PowerPoint'ta bir kampanya raporu slaytı. Kaynak makale matematik denklemleri ve hesaplarla ilgili, görsel bunu göstermiyor. Görsel, 'Dosya oluştur ve düzenle' gibi başka bir özelliğe ait.; Kanca ('Rakamlı sunumda bunu bil' / 'Sunumuna rakam koyuyorsan...') kaynakta olmayan bir sunum b"
+ },
+ {
+  "date": "2026-12-28",
+  "stage": "reel",
+  "kind": "guide",
+  "item": "Gemini",
+  "rendered": true,
+  "host": "support.google.com",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
  }
 ]

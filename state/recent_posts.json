@@ -1,40 +1,5 @@
 [
  {
-  "day": "2026-12-14",
-  "time": "07:30",
-  "kind": "reel",
-  "title": "ElevenLabs",
-  "brand": "elevenlabs"
- },
- {
-  "day": "2026-12-14",
-  "time": "11:45",
-  "kind": "reel",
-  "title": "Weaver",
-  "brand": ""
- },
- {
-  "day": "2026-12-14",
-  "time": "12:30",
-  "kind": "carousel",
-  "title": "Researchers derailed AI cyberattacks with video games",
-  "brand": ""
- },
- {
-  "day": "2026-12-14",
-  "time": "18:00",
-  "kind": "carousel",
-  "title": "Memory in ChatGPT Learn how ChatGPT uses memory to personalize responses and how to review, change, or remove ",
-  "brand": "openai"
- },
- {
-  "day": "2026-12-14",
-  "time": "20:30",
-  "kind": "reel",
-  "title": "Tabifai",
-  "brand": ""
- },
- {
   "day": "2026-12-15",
   "time": "07:30",
   "kind": "reel",
@@ -516,5 +481,40 @@
   "kind": "reel",
   "title": "ChatGPT",
   "brand": "openai"
+ },
+ {
+  "day": "2026-12-29",
+  "time": "07:30",
+  "kind": "reel",
+  "title": "ChatGPT",
+  "brand": "openai"
+ },
+ {
+  "day": "2026-12-29",
+  "time": "11:45",
+  "kind": "reel",
+  "title": "Gemini",
+  "brand": "google"
+ },
+ {
+  "day": "2026-12-29",
+  "time": "12:30",
+  "kind": "carousel",
+  "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+  "brand": "mistral"
+ },
+ {
+  "day": "2026-12-29",
+  "time": "18:00",
+  "kind": "carousel",
+  "title": "Use Explore to find and make your own artifacts",
+  "brand": "anthropic"
+ },
+ {
+  "day": "2026-12-29",
+  "time": "20:30",
+  "kind": "reel",
+  "title": "Google",
+  "brand": "google"
  }
 ]
