@@ -1,40 +1,5 @@
 [
  {
-  "day": "2026-12-15",
-  "time": "07:30",
-  "kind": "reel",
-  "title": "OpenAI",
-  "brand": "openai"
- },
- {
-  "day": "2026-12-15",
-  "time": "11:45",
-  "kind": "reel",
-  "title": "Aucert",
-  "brand": ""
- },
- {
-  "day": "2026-12-15",
-  "time": "12:30",
-  "kind": "carousel",
-  "title": "People worry they'll forget how to think for themselves, Anthropic survey finds",
-  "brand": "anthropic"
- },
- {
-  "day": "2026-12-15",
-  "time": "18:00",
-  "kind": "carousel",
-  "title": "Scheduled tasks in ChatGPT Automate your work with tasks in ChatGPT.",
-  "brand": "openai"
- },
- {
-  "day": "2026-12-15",
-  "time": "20:30",
-  "kind": "reel",
-  "title": "AI Era",
-  "brand": ""
- },
- {
   "day": "2026-12-16",
   "time": "07:30",
   "kind": "reel",
@@ -516,5 +481,40 @@
   "kind": "reel",
   "title": "Google",
   "brand": "google"
+ },
+ {
+  "day": "2026-12-30",
+  "time": "07:30",
+  "kind": "reel",
+  "title": "Gemini",
+  "brand": "google"
+ },
+ {
+  "day": "2026-12-30",
+  "time": "11:45",
+  "kind": "reel",
+  "title": "visiongrep",
+  "brand": ""
+ },
+ {
+  "day": "2026-12-30",
+  "time": "12:30",
+  "kind": "carousel",
+  "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+  "brand": "openai"
+ },
+ {
+  "day": "2026-12-30",
+  "time": "18:00",
+  "kind": "carousel",
+  "title": "Custom visuals in chat and Cowork",
+  "brand": "anthropic"
+ },
+ {
+  "day": "2026-12-30",
+  "time": "20:30",
+  "kind": "reel",
+  "title": "NotClass",
+  "brand": ""
  }
 ]

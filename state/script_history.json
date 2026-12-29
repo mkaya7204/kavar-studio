@@ -1,40 +1,5 @@
 [
   {
-    "tool": "SolidCraft",
-    "hook": "Bu rover'ı hangi program çizdi?",
-    "pattern": "question",
-    "spoken_hook": "Bu rover modeli hangi programda duruyor, biliyor musun?",
-    "cta": "Yorumlara yaz: hangi parçayı tasarlardın?"
-  },
-  {
-    "tool": "ChatGPT",
-    "hook": "Her şeyi yazmana gerek yok",
-    "pattern": "contrast",
-    "spoken_hook": "Yapay zekâya her şeyi yazarak anlatmana gerek yok.",
-    "cta": "Yorumlara yaz: ilk hangi fotoğrafı sorardın?"
-  },
-  {
-    "tool": "ChatGPT",
-    "hook": "Model değil, seviye değişiyor",
-    "pattern": "contrast",
-    "spoken_hook": "Daha iyi cevap için model değiştirmen şart değil.",
-    "cta": "Kaydet, ağır işte lazım olur."
-  },
-  {
-    "tool": "Learning Loop Lab",
-    "hook": "205 ders, hepsi hareketli",
-    "pattern": "number",
-    "spoken_hook": "Yazılım derslerinin hepsi hareketli diyagramla anlatılıyor.",
-    "cta": "Kaydet, ajan kurarken lazım olur."
-  },
-  {
-    "tool": "Learning Loop Lab",
-    "hook": "Ajanın içini hiç göremedin",
-    "pattern": "pain",
-    "spoken_hook": "Yapay zekâ ajanının içinde ne döndüğünü hiç göremedin mi?",
-    "cta": "Yorumlara yaz: önce hangi dersi açardın?"
-  },
-  {
     "tool": "skyfall",
     "hook": "Ekranın buluta gitmiyor",
     "pattern": "result",
@@ -68,5 +33,40 @@
     "pattern": "question",
     "spoken_hook": "Yapay zekâya hep aynı şeyi mi anlatıyorsun?",
     "cta": "Kaydet, lazım olur."
+  },
+  {
+    "tool": "Gemini",
+    "hook": "Herkese aynı yanıt şart değil",
+    "pattern": "contrast",
+    "spoken_hook": "Yapay zekâ herkese aynı yanıtı vermek zorunda değil.",
+    "cta": "Yapay zekâya hep baştan anlatan arkadaşına gönder."
+  },
+  {
+    "tool": "NotClass",
+    "hook": "Cevaptan bir adım önce durur",
+    "pattern": "curiosity",
+    "spoken_hook": "Bu yapay zekâ cevabı vermeden bir adım önce duruyor.",
+    "cta": "Yorumlara yaz: önce hangi konuyu öğrenirdin?"
+  },
+  {
+    "tool": "AI Engineering from Scratch",
+    "hook": "Tokenizer'ı hiç yazdın mı?",
+    "pattern": "question",
+    "spoken_hook": "Bir tokenizer'ı hiç sıfırdan yazdın mı?",
+    "cta": "Yazılımcı arkadaşına gönder."
+  },
+  {
+    "tool": "AI Engineering from Scratch",
+    "hook": "Kara kutuyu açıp bakamıyorsun",
+    "pattern": "pain",
+    "spoken_hook": "Yapay zekâ kodunun içine bakamıyor musun?",
+    "cta": "Kaydet, sonra lazım olur."
+  },
+  {
+    "tool": "visiongrep",
+    "hook": "Dosya adı artık şart değil",
+    "pattern": "contrast",
+    "spoken_hook": "Görseli bulmak için dosya adı bilmen şart değil.",
+    "cta": "Yazılımcı arkadaşına gönder."
   }
 ]

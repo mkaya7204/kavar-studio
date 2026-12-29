@@ -1,19 +1,4 @@
 {
- "tano": {
-  "url": "https://www.tanokorean.com/",
-  "description": "Learn Korean vocabulary on iPhone: a short level check, a few new words every day and reviews at the right time. Words for real situations, from ordering coffee to a job interview.",
-  "date": "2026-11-29"
- },
- "airoom": {
-  "url": "https://airoom.dev/",
-  "description": "Every project is a room. Every Claude session is a robot at a desk. See everything, steer anything.",
-  "date": "2026-11-29"
- },
- "graypass": {
-  "url": "https://graypass.com/",
-  "description": "GrayPass checks whether the expected person is still in control before sensitive digital actions and returns an enforceable decision.",
-  "date": "2026-11-29"
- },
  "mellow": {
   "url": "https://www.mellowcall.com/en",
   "description": "Real-time phone calls with AI friends to practise English, Japanese, Chinese, Spanish, Korean, French, German and Portuguese, and a face-to-face translator for travel.",
@@ -513,5 +498,25 @@
   "url": "",
   "description": null,
   "date": "2026-12-28"
+ },
+ "notclass": {
+  "url": "https://notclass.com/",
+  "description": "A whiteboard with an AI teacher that wonât think for you.",
+  "date": "2026-12-29"
+ },
+ "willownotetakerforios": {
+  "url": "",
+  "description": null,
+  "date": "2026-12-29"
+ },
+ "aiengineeringfromscratch": {
+  "url": "https://aiengineeringfromscratch.com/",
+  "description": "542 lessons. 20 phases. Write the backprop, the tokenizer, the attention mechanism, and the agent loop by hand before any framework gets imported. Code in Python, TypeScript, Rust, Julia and Go.",
+  "date": "2026-12-29"
+ },
+ "visiongrep": {
+  "url": "https://github.com/udayj/visiongrep",
+  "description": "Agent-first fast, private semantic image search from the command line, powered by CLIP, single binary and written in Rust.  - udayj/visiongrep",
+  "date": "2026-12-29"
  }
 }

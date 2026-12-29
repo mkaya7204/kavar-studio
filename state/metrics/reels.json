@@ -3743,5 +3743,44 @@
     "duration_sec": 23.4,
     "words": 36,
     "status": "produced"
+  },
+  {
+    "id": "2026-12-29_gemini",
+    "date": "2026-12-29",
+    "kind": "guide",
+    "tool": "Gemini",
+    "hook_pattern": "contrast",
+    "headline": "Herkese aynı yanıt şart değil",
+    "spoken_hook": "Yapay zekâ herkese aynı yanıtı vermek zorunda değil.",
+    "cta": "Yapay zekâya hep baştan anlatan arkadaşına gönder.",
+    "duration_sec": 24.2,
+    "words": 39,
+    "status": "produced"
+  },
+  {
+    "id": "2026-12-29_notclass",
+    "date": "2026-12-29",
+    "kind": "tool",
+    "tool": "NotClass",
+    "hook_pattern": "curiosity",
+    "headline": "Cevaptan bir adım önce durur",
+    "spoken_hook": "Bu yapay zekâ cevabı vermeden bir adım önce duruyor.",
+    "cta": "Yorumlara yaz: önce hangi konuyu öğrenirdin?",
+    "duration_sec": 23.9,
+    "words": 41,
+    "status": "produced"
+  },
+  {
+    "id": "2026-12-29_visiongrep",
+    "date": "2026-12-29",
+    "kind": "tool",
+    "tool": "visiongrep",
+    "hook_pattern": "contrast",
+    "headline": "Dosya adı artık şart değil",
+    "spoken_hook": "Görseli bulmak için dosya adı bilmen şart değil.",
+    "cta": "Yazılımcı arkadaşına gönder.",
+    "duration_sec": 11.9,
+    "words": 20,
+    "status": "produced"
   }
 ]
