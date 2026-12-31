@@ -1,44 +1,4 @@
 {
- "mellow": {
-  "url": "https://www.mellowcall.com/en",
-  "description": "Real-time phone calls with AI friends to practise English, Japanese, Chinese, Spanish, Korean, French, German and Portuguese, and a face-to-face translator for travel.",
-  "date": "2026-11-30"
- },
- "tscriptorforiphoneipad": {
-  "url": "https://t-scriptor.app/",
-  "description": "On-device lecture and meeting transcription for Mac and iPhone. Transcripts, AI summaries and citations without sending audio to the cloud. Free to start.",
-  "date": "2026-11-30"
- },
- "contentinforagents": {
-  "url": "https://contentin.io/",
-  "description": "The AI ghostwriter that writes LinkedIn posts for founders. Bring the substance — we handle the rhythm. Schedule a week of posts in one session, in your voice.",
-  "date": "2026-11-30"
- },
- "adsgroom": {
-  "url": "https://adsgroom.pyratz.com/",
-  "description": "Start with your website. AdsGroom plans your Meta and Google Search ads, makes the creatives, and launches campaigns only after you review and approve them.",
-  "date": "2026-11-30"
- },
- "glm54": {
-  "url": "",
-  "description": null,
-  "date": "2026-11-30"
- },
- "not24getme": {
-  "url": "https://not24get.me/",
-  "description": "A bookmark manager with a memory: a note on why each link was saved, search by any word remembered, link health, EU hosting, export at any time.",
-  "date": "2026-12-01"
- },
- "nobodyknowsmyapp": {
-  "url": "https://nobodyknowsmyapp.com/",
-  "description": "nykma is the AI-first video tool for builders who want a launch video, demo or ad for their product, that can be self-hosted. Describe what you want, and a team of agents reads your app, pitches you an idea with a storyboard, then builds the video in code with voiceover, music, stock footage, generated footage or 3D, so every frame can be changed and rendered again.",
-  "date": "2026-12-01"
- },
- "deskfit": {
-  "url": "https://www.deskfit.ai/",
-  "description": "DeskFit is an AI movement tracker and accountability app designed for desk workers. Preventing issues from sitting all day, one desk worker at a time.",
-  "date": "2026-12-01"
- },
  "hopeyoucome": {
   "url": "https://hopeyoucome.com/",
   "description": "Create beautiful birthday and party invitations in minutes, with your own photo and animations. Share one link, track who’s coming, and keep guests updated. Free.",
@@ -518,5 +478,15 @@
   "url": "https://github.com/udayj/visiongrep",
   "description": "Agent-first fast, private semantic image search from the command line, powered by CLIP, single binary and written in Rust.  - udayj/visiongrep",
   "date": "2026-12-29"
+ },
+ "actionmeshv2bymeta": {
+  "url": "https://huggingface.co/facebook/ActionMeshV2",
+  "description": "Image-to-3D model. Download, explore files and run it on Hugging Face.",
+  "date": "2026-12-31"
+ },
+ "notioncustomblocks": {
+  "url": "https://www.notion.com/help/custom-blocks",
+  "description": "Learn how to build custom blocks, views, and pages in Notion.",
+  "date": "2026-12-31"
  }
 }

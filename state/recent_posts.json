@@ -446,5 +446,40 @@
   "kind": "reel",
   "title": "NotClass",
   "brand": ""
+ },
+ {
+  "day": "2027-01-01",
+  "time": "07:30",
+  "kind": "reel",
+  "title": "NotebookLM",
+  "brand": "google"
+ },
+ {
+  "day": "2027-01-01",
+  "time": "11:45",
+  "kind": "reel",
+  "title": "Notion Custom Blocks",
+  "brand": ""
+ },
+ {
+  "day": "2027-01-01",
+  "time": "12:30",
+  "kind": "carousel",
+  "title": "Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits",
+  "brand": "qwen"
+ },
+ {
+  "day": "2027-01-01",
+  "time": "18:00",
+  "kind": "carousel",
+  "title": "6 ways to stick to your 2027 resolutions with Search",
+  "brand": "google"
+ },
+ {
+  "day": "2027-01-01",
+  "time": "20:30",
+  "kind": "reel",
+  "title": "ActionMeshV2 by Meta",
+  "brand": "meta"
  }
 ]

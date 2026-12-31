@@ -3782,5 +3782,44 @@
     "duration_sec": 11.9,
     "words": 20,
     "status": "produced"
+  },
+  {
+    "id": "2026-12-31_actionmeshv2-by-meta",
+    "date": "2026-12-31",
+    "kind": "tool",
+    "tool": "ActionMeshV2 by Meta",
+    "hook_pattern": "result",
+    "headline": "Videodaki hareket 3D'ye geçiyor",
+    "spoken_hook": "Videodaki hareketi bir 3D modele aktarabiliyorsun.",
+    "cta": "Yorumlara yaz: hangi videoyu 3D yapardın?",
+    "duration_sec": 25.7,
+    "words": 41,
+    "status": "produced"
+  },
+  {
+    "id": "2026-12-31_notion-custom-blocks",
+    "date": "2026-12-31",
+    "kind": "tool",
+    "tool": "Notion Custom Blocks",
+    "hook_pattern": "contrast",
+    "headline": "Business planında araç tarif et",
+    "spoken_hook": "Business planında kodsuz araç kurabilirsin.",
+    "cta": "Notion'cu arkadaşına gönder.",
+    "duration_sec": 12.5,
+    "words": 17,
+    "status": "produced"
+  },
+  {
+    "id": "2026-12-31_notebooklm",
+    "date": "2026-12-31",
+    "kind": "guide",
+    "tool": "NotebookLM",
+    "hook_pattern": "question",
+    "headline": "Kaynakların tek haritada",
+    "spoken_hook": "Kaynaklarını tek bakışta görmek ister misin?",
+    "cta": "Kaydet, uzun kaynakta lazım olur.",
+    "duration_sec": 22.4,
+    "words": 36,
+    "status": "produced"
   }
 ]

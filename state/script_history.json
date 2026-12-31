@@ -1,26 +1,5 @@
 [
   {
-    "tool": "skyfall",
-    "hook": "Ekranın buluta gitmiyor",
-    "pattern": "result",
-    "spoken_hook": "Mac'ini yöneten yapay zekâ ekranını buluta göndermiyor.",
-    "cta": "Mac kullanan yazılımcı arkadaşına gönder."
-  },
-  {
-    "tool": "skyfall",
-    "hook": "Yanlış tıklamadan korkuyorsun",
-    "pattern": "pain",
-    "spoken_hook": "Yapay zekâ Mac'inde yanlış yere tıklarsa ne olur?",
-    "cta": "Kaydet, denemeden önce lazım olur."
-  },
-  {
-    "tool": "Google",
-    "hook": "Zor konuyu rap ile öğren",
-    "pattern": "result",
-    "spoken_hook": "Yapay zekâ zor konuyu rap yaparak anlatabilir.",
-    "cta": "Sınava hazırlanan öğrenci arkadaşına gönder."
-  },
-  {
     "tool": "Anthropic",
     "hook": "Rakamlı sunumda bunu bil",
     "pattern": "pain",
@@ -68,5 +47,26 @@
     "pattern": "contrast",
     "spoken_hook": "Görseli bulmak için dosya adı bilmen şart değil.",
     "cta": "Yazılımcı arkadaşına gönder."
+  },
+  {
+    "tool": "ActionMeshV2 by Meta",
+    "hook": "Videodaki hareket 3D'ye geçiyor",
+    "pattern": "result",
+    "spoken_hook": "Videodaki hareketi bir 3D modele aktarabiliyorsun.",
+    "cta": "Yorumlara yaz: hangi videoyu 3D yapardın?"
+  },
+  {
+    "tool": "Notion Custom Blocks",
+    "hook": "Araç için kod şart değil",
+    "pattern": "contrast",
+    "spoken_hook": "Araç kurmak için kod yazmak şart değil.",
+    "cta": "Notion'cu arkadaşına gönder."
+  },
+  {
+    "tool": "NotebookLM",
+    "hook": "Kaynakların tek haritada",
+    "pattern": "question",
+    "spoken_hook": "Kaynaklarını tek bakışta görmek ister misin?",
+    "cta": "Kaydet, uzun kaynakta lazım olur."
   }
 ]

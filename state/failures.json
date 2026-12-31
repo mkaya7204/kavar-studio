@@ -5343,5 +5343,60 @@
    "off_concept"
   ],
   "detail": "o carousel (success, is_error=True, exit 1: You've hit your weekly limit · resets 1pm (Europe/Istanbul)).    [pictures] no usable picture on the company's page: trying the next source (D-93)    [pictures] App Store 'Google': 4 screens    [gate] no picture check (no answer): the page's order is kept "
+ },
+ {
+  "date": "2026-12-31",
+  "stage": "news",
+  "kind": "guide_carousel",
+  "item": "6 ways to stick to your 2027 resolutions with Search",
+  "rendered": true,
+  "host": "blog.google",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-12-31",
+  "stage": "news",
+  "kind": "news",
+  "item": "Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits",
+  "rendered": true,
+  "host": "qwen.ai",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-12-31",
+  "stage": "reel",
+  "kind": "tool",
+  "item": "ActionMeshV2 by Meta",
+  "rendered": true,
+  "host": "huggingface.co",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-12-31",
+  "stage": "reel",
+  "kind": "tool",
+  "item": "Notion Custom Blocks",
+  "rendered": true,
+  "host": "notion.com",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2026-12-31",
+  "stage": "reel",
+  "kind": "guide",
+  "item": "NotebookLM",
+  "rendered": true,
+  "host": "support.google.com",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
  }
 ]
