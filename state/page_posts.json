@@ -746,5 +746,10 @@
   "title": "Piloting a speed limit on AI self-improvement",
   "date": "2026-12-21T00:00:00+00:00",
   "summary": "What we learned from holding a new frontier model back from capabilities research for 14 days."
+ },
+ "https://x.ai/news/grok-5": {
+  "title": "Introducing Grok 5",
+  "date": "2026-12-31T00:00:00+00:00",
+  "summary": "Our new frontier model for coding and knowledge work."
  }
 }

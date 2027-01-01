@@ -1,14 +1,4 @@
 {
- "hopeyoucome": {
-  "url": "https://hopeyoucome.com/",
-  "description": "Create beautiful birthday and party invitations in minutes, with your own photo and animations. Share one link, track who’s coming, and keep guests updated. Free.",
-  "date": "2026-12-02"
- },
- "human": {
-  "url": "https://gethumanplus.ai/",
-  "description": "Human+ gives every employee a live practice partner with a real face and voice. Learn, rehearse, get scored and see who is ready, in 70+ languages.",
-  "date": "2026-12-02"
- },
  "eevi": {
   "url": "https://eevi.ai/",
   "description": "Practice real conversations with AI-powered instant feedback. Learn Spanish, French, German, and more languages naturally.",
@@ -488,5 +478,30 @@
   "url": "https://www.notion.com/help/custom-blocks",
   "description": "Learn how to build custom blocks, views, and pages in Notion.",
   "date": "2026-12-31"
+ },
+ "ideogramcanvas": {
+  "url": "",
+  "description": null,
+  "date": "2027-01-01"
+ },
+ "unslothcreativestudio": {
+  "url": "https://unsloth.ai/",
+  "description": "Unsloth is an open-source, no-code desktop UI for training and running open models on your local hardware.",
+  "date": "2027-01-01"
+ },
+ "0security": {
+  "url": "https://0.security/",
+  "description": "0security automatically tests your code, AI models and agents. Catch security flaws and see which prompts and models pass your tests at a lower cost.",
+  "date": "2027-01-01"
+ },
+ "workflou": {
+  "url": "https://workflou.com/",
+  "description": "AI wrote your app. Read in plain English what it does when someone signs up or pays, why that can fail and which lines of code to send to your AI.",
+  "date": "2027-01-01"
+ },
+ "yapshelf": {
+  "url": "https://yapshelf.pranaybathini.com/",
+  "description": "A free Chrome extension that saves your chats from ChatGPT, Claude, Gemini and more, shows how they connect and lets any AI app use them.",
+  "date": "2027-01-01"
  }
 }

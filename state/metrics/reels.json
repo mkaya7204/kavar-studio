@@ -3821,5 +3821,44 @@
     "duration_sec": 22.4,
     "words": 36,
     "status": "produced"
+  },
+  {
+    "id": "2027-01-01_openai",
+    "date": "2027-01-01",
+    "kind": "guide",
+    "tool": "OpenAI",
+    "hook_pattern": "result",
+    "headline": "Word'de ChatGPT ile yaz",
+    "spoken_hook": "Word'ün içinde ChatGPT kullanabilirsin.",
+    "cta": "Kaydet, Word'de denerken lazım olur.",
+    "duration_sec": 23.9,
+    "words": 35,
+    "status": "produced"
+  },
+  {
+    "id": "2027-01-01_workflou",
+    "date": "2027-01-01",
+    "kind": "tool",
+    "tool": "workflou",
+    "hook_pattern": "number",
+    "headline": "Uygulaman düz dille okunuyor",
+    "spoken_hook": "Uygulamanın ne yaptığını düz dille okuyabiliyorsun.",
+    "cta": "Vibecoder arkadaşına gönder.",
+    "duration_sec": 22.9,
+    "words": 37,
+    "status": "produced"
+  },
+  {
+    "id": "2027-01-01_yapshelf",
+    "date": "2027-01-01",
+    "kind": "tool",
+    "tool": "YapShelf",
+    "hook_pattern": "pain",
+    "headline": "Eski sohbetin nerede?",
+    "spoken_hook": "Eski yapay zekâ sohbetini bulamıyor musun?",
+    "cta": "Kaydet, lazım olur.",
+    "duration_sec": 11.3,
+    "words": 17,
+    "status": "produced"
   }
 ]

@@ -1,54 +1,5 @@
 [
   {
-    "tool": "Anthropic",
-    "hook": "Rakamlı sunumda bunu bil",
-    "pattern": "pain",
-    "spoken_hook": "Sunumuna rakam koyuyorsan, bunu bilmelisin.",
-    "cta": "Yorumlara yaz: hesaplarını nasıl kontrol edersin?"
-  },
-  {
-    "tool": "Gemini",
-    "hook": "Aynı şeyi tekrar anlatma",
-    "pattern": "question",
-    "spoken_hook": "Yapay zekâya hep aynı şeyi mi anlatıyorsun?",
-    "cta": "Kaydet, lazım olur."
-  },
-  {
-    "tool": "Gemini",
-    "hook": "Herkese aynı yanıt şart değil",
-    "pattern": "contrast",
-    "spoken_hook": "Yapay zekâ herkese aynı yanıtı vermek zorunda değil.",
-    "cta": "Yapay zekâya hep baştan anlatan arkadaşına gönder."
-  },
-  {
-    "tool": "NotClass",
-    "hook": "Cevaptan bir adım önce durur",
-    "pattern": "curiosity",
-    "spoken_hook": "Bu yapay zekâ cevabı vermeden bir adım önce duruyor.",
-    "cta": "Yorumlara yaz: önce hangi konuyu öğrenirdin?"
-  },
-  {
-    "tool": "AI Engineering from Scratch",
-    "hook": "Tokenizer'ı hiç yazdın mı?",
-    "pattern": "question",
-    "spoken_hook": "Bir tokenizer'ı hiç sıfırdan yazdın mı?",
-    "cta": "Yazılımcı arkadaşına gönder."
-  },
-  {
-    "tool": "AI Engineering from Scratch",
-    "hook": "Kara kutuyu açıp bakamıyorsun",
-    "pattern": "pain",
-    "spoken_hook": "Yapay zekâ kodunun içine bakamıyor musun?",
-    "cta": "Kaydet, sonra lazım olur."
-  },
-  {
-    "tool": "visiongrep",
-    "hook": "Dosya adı artık şart değil",
-    "pattern": "contrast",
-    "spoken_hook": "Görseli bulmak için dosya adı bilmen şart değil.",
-    "cta": "Yazılımcı arkadaşına gönder."
-  },
-  {
     "tool": "ActionMeshV2 by Meta",
     "hook": "Videodaki hareket 3D'ye geçiyor",
     "pattern": "result",
@@ -68,5 +19,54 @@
     "pattern": "question",
     "spoken_hook": "Kaynaklarını tek bakışta görmek ister misin?",
     "cta": "Kaydet, uzun kaynakta lazım olur."
+  },
+  {
+    "tool": "OpenAI",
+    "hook": "Word'de ChatGPT nerede?",
+    "pattern": "pain",
+    "spoken_hook": "Word'de ChatGPT'yi nereden bulacağını arıyor musun?",
+    "cta": "Kaydet, Word'de denerken lazım olur."
+  },
+  {
+    "tool": "Unsloth Creative Studio",
+    "hook": "Resim, video, ses yerelde",
+    "pattern": "result",
+    "spoken_hook": "Resim, video ve sesi kendi bilgisayarında üretebiliyorsun.",
+    "cta": "Yorumlara yaz: önce hangisini üretirdin?"
+  },
+  {
+    "tool": "Unsloth Creative Studio",
+    "hook": "Birkaç kelime şarkıya dönüyor",
+    "pattern": "curiosity",
+    "spoken_hook": "Birkaç kelimeyi şarkıya çeviren bir uygulama buldum.",
+    "cta": "Kaydet, yerelde üretirken lazım olur."
+  },
+  {
+    "tool": "0security",
+    "hook": "Prompt değişti, ne bozuldu?",
+    "pattern": "pain",
+    "spoken_hook": "Prompt'u değiştirdin ama neyin bozulduğunu bilmiyor musun?",
+    "cta": "Yorumlara yaz: hangi ajanı test ederdin?"
+  },
+  {
+    "tool": "0security",
+    "hook": "Kullanıcı bulmadan sen bul",
+    "pattern": "risk",
+    "spoken_hook": "Güvensiz cevabı kullanıcın bulmadan yakalamak ister misin?",
+    "cta": "Yorumlara yaz: neyi test ederdin?"
+  },
+  {
+    "tool": "workflou",
+    "hook": "Tek tuş 13 tür veri siliyor",
+    "pattern": "number",
+    "spoken_hook": "Bir Reset tuşu 13 tür veriyi siliyor.",
+    "cta": "Vibecoder arkadaşına gönder."
+  },
+  {
+    "tool": "YapShelf",
+    "hook": "Eski sohbetin nerede?",
+    "pattern": "pain",
+    "spoken_hook": "Eski yapay zekâ sohbetini bulamıyor musun?",
+    "cta": "Kaydet, lazım olur."
   }
 ]
