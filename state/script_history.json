@@ -1,26 +1,5 @@
 [
   {
-    "tool": "ActionMeshV2 by Meta",
-    "hook": "Videodaki hareket 3D'ye geçiyor",
-    "pattern": "result",
-    "spoken_hook": "Videodaki hareketi bir 3D modele aktarabiliyorsun.",
-    "cta": "Yorumlara yaz: hangi videoyu 3D yapardın?"
-  },
-  {
-    "tool": "Notion Custom Blocks",
-    "hook": "Araç için kod şart değil",
-    "pattern": "contrast",
-    "spoken_hook": "Araç kurmak için kod yazmak şart değil.",
-    "cta": "Notion'cu arkadaşına gönder."
-  },
-  {
-    "tool": "NotebookLM",
-    "hook": "Kaynakların tek haritada",
-    "pattern": "question",
-    "spoken_hook": "Kaynaklarını tek bakışta görmek ister misin?",
-    "cta": "Kaydet, uzun kaynakta lazım olur."
-  },
-  {
     "tool": "OpenAI",
     "hook": "Word'de ChatGPT nerede?",
     "pattern": "pain",
@@ -68,5 +47,26 @@
     "pattern": "pain",
     "spoken_hook": "Eski yapay zekâ sohbetini bulamıyor musun?",
     "cta": "Kaydet, lazım olur."
+  },
+  {
+    "tool": "OpenAI",
+    "hook": "Tek model, altı ayrı ton",
+    "pattern": "contrast",
+    "spoken_hook": "Aynı yapay zekâ, farklı tonda konuşabiliyor.",
+    "cta": "Uzun cevaptan şikâyet eden arkadaşına gönder."
+  },
+  {
+    "tool": "DoTell",
+    "hook": "Bir cümle, komple fikir haritası",
+    "pattern": "result",
+    "spoken_hook": "Tek cümleyle fikrin komple bir haritaya dönüşüyor.",
+    "cta": "Yorumlara yaz: hangi fikri haritalardın?"
+  },
+  {
+    "tool": "Omi TeamUp",
+    "hook": "Onaysız hiçbir şey gitmiyor",
+    "pattern": "risk",
+    "spoken_hook": "Yapay zekâ onayın olmadan hiçbir şey göndermiyor.",
+    "cta": "Ekibine gönder."
   }
 ]

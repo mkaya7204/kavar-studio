@@ -1,39 +1,4 @@
 {
- "eevi": {
-  "url": "https://eevi.ai/",
-  "description": "Practice real conversations with AI-powered instant feedback. Learn Spanish, French, German, and more languages naturally.",
-  "date": "2026-12-03"
- },
- "darkstudio": {
-  "url": "https://darkstud.io/",
-  "description": "Turn raw footage into polished videos with notes, not a timeline. Your own AI agent edits. First project free. Download for Mac.",
-  "date": "2026-12-03"
- },
- "wiroai": {
-  "url": "https://wiro.ai/",
-  "description": "Run AI models for image, video, audio and text through one API, plus agents and workflows. Per-run pricing, a browser playground and code for every model.",
-  "date": "2026-12-03"
- },
- "wakuagent": {
-  "url": "",
-  "description": null,
-  "date": "2026-12-03"
- },
- "athletedatamcp": {
-  "url": "https://www.athletedata.health/",
-  "description": "Reads every workout from your Garmin, Whoop and Strava. Tracks your real fitness and fatigue. Sends the right session to your watch.",
-  "date": "2026-12-03"
- },
- "backdrop": {
-  "url": "https://www.backdropagent.com/",
-  "description": "Create AI coworkers for any workflow. Give them access to the right tools and context, and let them research, create, coordinate, follow up, and get work done.",
-  "date": "2026-12-03"
- },
- "aera": {
-  "url": "https://getaera.app/",
-  "description": "Aera takes ongoing work off your plate. Describe the job once, and a Manager builds the team and the schedule, works in the accounts you already use and reports back.",
-  "date": "2026-12-03"
- },
  "voxfusioncommandmode": {
   "url": "",
   "description": null,
@@ -503,5 +468,20 @@
   "url": "https://yapshelf.pranaybathini.com/",
   "description": "A free Chrome extension that saves your chats from ChatGPT, Claude, Gemini and more, shows how they connect and lets any AI app use them.",
   "date": "2027-01-01"
+ },
+ "dotell": {
+  "url": "https://dotell.eu/",
+  "description": "Tell DoTell what’s on your mind. Its AI assistant maps it out with notes, photos and diagrams, then you draw, move and make it yours.",
+  "date": "2027-01-02"
+ },
+ "meadow": {
+  "url": "https://meadow.page/",
+  "description": "make a game, a card or a small app for a friend and send it as a link. they play, change a word and pass it on. it runs in the browser. no account needed.",
+  "date": "2027-01-02"
+ },
+ "omiteamup": {
+  "url": "https://teamup.builditomi.com/",
+  "description": "AI teammates with their own computer. They work on a routine, hand work to each other and ask for your yes before anything is sent, paid or published.",
+  "date": "2027-01-02"
  }
 }

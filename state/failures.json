@@ -1,60 +1,5 @@
 [
  {
-  "date": "2026-11-02",
-  "stage": "reel",
-  "kind": "guide",
-  "item": "Google",
-  "rendered": true,
-  "host": "blog.google",
-  "outcome": "approved",
-  "categories": [],
-  "detail": ""
- },
- {
-  "date": "2026-11-02",
-  "stage": "news",
-  "kind": "news",
-  "item": "How we detect frontier model misalignment",
-  "rendered": true,
-  "host": "openai.com",
-  "outcome": "approved",
-  "categories": [],
-  "detail": ""
- },
- {
-  "date": "2026-11-02",
-  "stage": "news",
-  "kind": "news",
-  "item": "Build and manage Connected Apps in one place",
-  "rendered": true,
-  "host": "blog.google",
-  "outcome": "approved",
-  "categories": [],
-  "detail": ""
- },
- {
-  "date": "2026-11-02",
-  "stage": "reel",
-  "kind": "tool",
-  "item": "ClawsGO Science",
-  "rendered": true,
-  "host": "clawsgo.ai",
-  "outcome": "approved",
-  "categories": [],
-  "detail": ""
- },
- {
-  "date": "2026-11-02",
-  "stage": "reel",
-  "kind": "tool",
-  "item": "Modelpeers",
-  "rendered": true,
-  "host": "modelpeers.com",
-  "outcome": "approved",
-  "categories": [],
-  "detail": ""
- },
- {
   "date": "2026-11-03",
   "stage": "reel",
   "kind": "guide",
@@ -5365,6 +5310,74 @@
   "item": "YapShelf",
   "rendered": true,
   "host": "yapshelf.pranaybathini.com",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2027-01-02",
+  "stage": "reel",
+  "kind": "guide",
+  "item": "OpenAI",
+  "rendered": true,
+  "host": "help.openai.com",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2027-01-02",
+  "stage": "news",
+  "kind": "guide_carousel",
+  "item": "Customizing your ChatGPT personality Choose a ChatGPT personality and understand how it shapes response style ",
+  "rendered": false,
+  "host": "help.openai.com",
+  "outcome": "failed",
+  "categories": [
+   "source_refused"
+  ],
+  "detail": "CaptureError: article has no cover image or too little text"
+ },
+ {
+  "date": "2027-01-02",
+  "stage": "news",
+  "kind": "guide_carousel",
+  "item": "Use the cloud browser in Claude",
+  "rendered": true,
+  "host": "support.claude.com",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2027-01-02",
+  "stage": "news",
+  "kind": "news",
+  "item": "AI notetaking startup Plaud says an unauthorized actor accessed some customers' recordings, transcriptions, and AI summa",
+  "rendered": true,
+  "host": "security.plaud.ai",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2027-01-02",
+  "stage": "reel",
+  "kind": "tool",
+  "item": "DoTell",
+  "rendered": true,
+  "host": "dotell.eu",
+  "outcome": "approved",
+  "categories": [],
+  "detail": ""
+ },
+ {
+  "date": "2027-01-02",
+  "stage": "reel",
+  "kind": "tool",
+  "item": "Omi TeamUp",
+  "rendered": true,
+  "host": "teamup.builditomi.com",
   "outcome": "approved",
   "categories": [],
   "detail": ""
